@@ -1,0 +1,4 @@
+FROM wspnest-codex:0.175.0@sha256:9ec12886003504486ec59ba361e7197003b1b4e3d64664ae72aa56be18565a5a
+RUN npm install -g node@22.16.0 && npm install -g @anthropic-ai/claude-code@2.1.337
+ENV PATH=/usr/local/bin:/root/.local/bin:$PATH OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+WORKDIR /app

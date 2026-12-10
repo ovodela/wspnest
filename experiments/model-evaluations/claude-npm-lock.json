@@ -1,0 +1,54 @@
+{
+  "name": "lib",
+  "dependencies": {
+    "@anthropic-ai/claude-code": {
+      "version": "2.1.337",
+      "overridden": false,
+      "dependencies": {
+        "@anthropic-ai/claude-code-darwin-arm64": {},
+        "@anthropic-ai/claude-code-darwin-x64": {},
+        "@anthropic-ai/claude-code-linux-arm64-musl": {
+          "version": "2.1.337",
+          "overridden": false
+        },
+        "@anthropic-ai/claude-code-linux-arm64": {
+          "version": "2.1.337",
+          "overridden": false
+        },
+        "@anthropic-ai/claude-code-linux-x64-musl": {},
+        "@anthropic-ai/claude-code-linux-x64": {},
+        "@anthropic-ai/claude-code-win32-arm64": {},
+        "@anthropic-ai/claude-code-win32-x64": {}
+      }
+    },
+    "@openai/codex": {
+      "version": "0.175.0",
+      "overridden": false,
+      "dependencies": {
+        "@openai/codex-darwin-arm64": {},
+        "@openai/codex-darwin-x64": {},
+        "@openai/codex-linux-arm64": {
+          "version": "0.175.0-linux-arm64",
+          "overridden": false
+        },
+        "@openai/codex-linux-x64": {},
+        "@openai/codex-win32-arm64": {},
+        "@openai/codex-win32-x64": {}
+      }
+    },
+    "node": {
+      "version": "22.16.0",
+      "overridden": false,
+      "dependencies": {
+        "node-bin-setup": {
+          "version": "1.1.4",
+          "overridden": false
+        },
+        "node-linux-arm64": {
+          "version": "v22.16.0",
+          "overridden": false
+        }
+      }
+    }
+  }
+}
