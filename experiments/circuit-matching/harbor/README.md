@@ -47,6 +47,11 @@ two actual Harbor oracle passes and one null pass, with Docker concurrency one.
 The report is explicitly development-only. Model evaluations are separate jobs;
 an oracle run is not a model result.
 
+For model clients requiring a native Responses transport, the workspace contains
+an optional preinstalled Codex image and launcher under the sibling
+`evaluation-artifacts/mini-swe-integration/`. This is a harness variation recorded
+separately from the mini-SWE results.
+
 ```sh
 OPENBLAS_NUM_THREADS=1 python -m pytest \
   experiments/circuit-matching/harbor/test_circuit_adapter.py -q

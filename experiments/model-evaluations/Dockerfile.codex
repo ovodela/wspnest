@@ -1,0 +1,5 @@
+FROM wspnest-miniswe:2.4.6
+RUN apt-get update && apt-get install -y --no-install-recommends nodejs npm && rm -rf /var/lib/apt/lists/*
+RUN npm install -g @openai/codex@0.175.0
+ENV PATH=/usr/local/bin:/root/.local/bin:$PATH OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+WORKDIR /app
