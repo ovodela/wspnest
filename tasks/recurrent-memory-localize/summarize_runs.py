@@ -51,6 +51,7 @@ def summarize(job, expected_names, protocol="direct", max_tokens=None, retry_job
             "task": trial["task_name"],
             "trial": trial["trial_name"],
             "task_checksum": trial.get("task_checksum"),
+            "reader_version": (trial.get("agent_info") or {}).get("version"),
             "request_settings": {"agent": config.get("name") or config.get("import_path"),
                                  "model": kwargs.get("model") or config.get("model_name"),
                                  "max_tokens": kwargs.get("max_tokens"),

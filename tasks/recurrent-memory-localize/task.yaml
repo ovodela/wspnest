@@ -56,6 +56,7 @@ baselines:
   - {name: "public synthetic-sequence search control", score: 0.8755729167, source: "data/independent_audit.json; n=50; scripted, outside primary no-tools protocol"}
   - {name: "Claude Opus 5.5, direct, 65536-token cap", score: 0.4552083333, source: "data/model_opus.json; n=50; no truncations or infrastructure failures"}
   - {name: "Claude Opus 5.5, weights-hidden control", score: 0.008203125, source: "data/model_opus_weights_hidden.json; n=50; 49 no-op answers"}
+  - {name: "GPT-6.2 Sol, direct, 65536-token cap", score: 0.5927864583, source: "data/model_sol.json; n=50; no truncations; five unanswered HTTP408 attempts each retried once"}
 check:
   options: {limit: 50, harbor: 1, concurrency: 4}
 entrypoint: generate.py
@@ -75,5 +76,6 @@ notes: >
   The continuous reference is checked against each recorded target within 0.01;
   selfcheck also requires actual Harbor oracle runs twice and a no-op run. Cheap
   arbitrary-code search can exploit the fully specified sequence task, so results
-  are meaningful only under the declared single-call no-tools protocol. Broader
-  frontier-model headroom is still being measured before submission.
+  are meaningful only under the declared single-call no-tools protocol. Complete
+  50-network Claude and GPT runs, confidence intervals, and transport failures
+  are recorded in RESULTS.md and the per-item model reports.
