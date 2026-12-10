@@ -1,0 +1,20 @@
+{
+  "name": "lib",
+  "dependencies": {
+    "@openai/codex": {
+      "version": "0.175.0",
+      "overridden": false,
+      "dependencies": {
+        "@openai/codex-darwin-arm64": {},
+        "@openai/codex-darwin-x64": {},
+        "@openai/codex-linux-arm64": {
+          "version": "0.175.0-linux-arm64",
+          "overridden": false
+        },
+        "@openai/codex-linux-x64": {},
+        "@openai/codex-win32-arm64": {},
+        "@openai/codex-win32-x64": {}
+      }
+    }
+  }
+}

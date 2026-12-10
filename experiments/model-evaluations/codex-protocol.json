@@ -1,0 +1,22 @@
+{
+  "harness": "native Codex",
+  "version": "0.175.0",
+  "model": "openai/gpt-6.2-sol",
+  "transport": "openai_responses streaming",
+  "base_url": "http://host.docker.internal:8317/v1",
+  "reasoning_effort": "high",
+  "agent_timeout_seconds": 1800,
+  "cpus": 2,
+  "memory_mb": 4096,
+  "blas_threads": 1,
+  "step_limit": null,
+  "max_output_tokens_per_call": null,
+  "harness_difference": "Native Codex has no exposed matching 100-step/16384-per-call limit in the standard Harbor adapter; wall-clock and container compute limits match. Report separately from Opus mini-SWE.",
+  "image_id": "sha256:9ec12886003504486ec59ba361e7197003b1b4e3d64664ae72aa56be18565a5a",
+  "payload_differences_excluding_dockerfile": [],
+  "dockerfile_sha256": "aaa92f31c3ae45b8e6e00d88d625cf42bfefed85973343f4462550193d611f6e",
+  "completed_smoke_job": "sol-codex-circuit0-smoke",
+  "smoke_reward": 1.0,
+  "remaining_queue_job": "sol-codex-fullmatrix-v1",
+  "remaining_tasks": 37
+}

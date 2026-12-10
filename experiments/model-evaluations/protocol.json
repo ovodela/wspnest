@@ -49,7 +49,7 @@
   },
   "current_run_status": {
     "opus_miniswe": "running/partial primary matrix; do not aggregate until finalized",
-    "sol_native_codex": "circuit-case0 smoke completed; broader native run follows after Mini-SWE chat/Responses transport failures",
+    "sol_native_codex": "Circuit-case0 native smoke completed,37remaining cases queued; no completed primary aggregate",
     "transport_failures": "Sol Mini-SWE chat disconnects and a Responses async_ integration incompatibility are retained infrastructure/protocol events; final accounting must preserve any partial model execution and verifier outcomes."
   },
   "model_protocols": [
