@@ -27,13 +27,28 @@ mean gap is only 0.029609375. This ratio is a headroom warning, not proof that t
 literal 0.9-of-maximum rule in `QUALITY.md` has been violated: the public control
 is below 0.9 on the nominal reward scale.
 
+The five-case native Claude Code diagnostic is complete. With `claude-opus-5-5`
+at high effort, it scored **0.85** against the same five networks' exhaustive
+reference mean of **0.8861979167**. The descriptive 95% percentile bootstrap
+interval is **[0.7763020833, 0.9260416667]**, enumerating all 3,125 resamples of
+the five network instances. All five trusted scorer reruns exactly matched the
+saved verifier details; all used separate verifiers. Public command inspection
+found exhaustive one- and two-unit ablation searches on synthetic sequences,
+followed by public calibration checks. The curated
+[result record](model-claude-native.json) contains per-case scores, hashes,
+protocol metadata, and the excluded infrastructure-only smoke attempt. Native
+Claude Code 2.1.337 used Harbor 0.28.0, 2 CPUs, 4 GiB RAM, one BLAS thread, and
+1,800 seconds per case; its native harness had no explicit step or per-call
+output-token cap.
+
 Recommendation: withhold a new frontier submission under the required
-tools-enabled harness rubric until the paired five-case model diagnostic is
-complete. Those five cases are development diagnostics, not a new held-out
-population estimate. If the tools results confirm negligible headroom, retire
+tools-enabled harness rubric while the full primary model matrices remain
+pending. These five cases are development diagnostics, not a new held-out
+population estimate. If the full tools results confirm negligible headroom, retire
 the existing frontier claim while keeping the original task, data and historical
 measurements as an explicitly labeled no-tools result. The schema supports
 `track: retired`; it has no diagnostic or deprecated track. Any later retirement
 should update the current card, frontier release membership and README listing
 together, without rewriting frozen score records. This note makes no registry
-change and claims no pending model score.
+change. The original frozen scores remain historical no-tools measurements;
+this diagnostic does not isolate a causal effect of tool access.
