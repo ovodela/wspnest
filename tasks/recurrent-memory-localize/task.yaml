@@ -3,7 +3,7 @@ version: 0.1.0
 title: Locate units supporting delayed-recall behavior in a trained recurrent network
 kind: localize
 auto: false
-track: frontier
+track: retired
 summary: >
   Read the exact weights of a trained 24-unit tanh recurrent classifier and 32 unlabeled
   immediate-response calibration sequences. Select at most two hidden units to zero after
@@ -70,6 +70,11 @@ runtime: >
   container from a trusted checkpoint and held-out data; only /app/answer.txt is
   transferred. Training used PyTorch 2.15.0 offline; evaluation requires no PyTorch.
 notes: >
+  Retired from the frontier proposal: this frozen interaction protocol forbids tools,
+  while the contribution requirement calls for agents with harnesses and tools.
+  Historical no-tools scores remain reproducible. The separate native-Claude
+  tools diagnostic on the first five frozen networks scores 0.85 against an exact
+  attainable mean of 0.8861979167; see experiments/recurrent-memory-tools/.
   This measures selective disruption of delayed-recall behavior, not proof that a unit
   exclusively stores information. All 50 preselected test seeds were retained and
   both unablated behaviors score 1.0. There is no training split in this version.

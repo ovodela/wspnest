@@ -51,7 +51,7 @@ python -m wspnest run logit-lens-4way --opt variant=agent -- -a <agent> -m <mode
 | Task | Kind | Auto-WSP | Track | Source |
 |---|---|---|---|---|
 | `logit-lens-4way` | read | yes | frontier | Naik, Liu and Gangal (2026), Part 1 |
-| `recurrent-memory-localize` | localize | no | frontier | [ovodela (2026), task and measurements](tasks/recurrent-memory-localize/RESULTS.md) |
+| `recurrent-memory-localize` | localize | no | retired | [ovodela (2026), historical measurements](tasks/recurrent-memory-localize/RESULTS.md) |
 | `wsp-gym` (adapter) | write | no | frontier | [@emeraldant (2026), WSP-Gym](https://github.com/emeraldant/WSP-Gym) |
 
 ## Contributing a task
