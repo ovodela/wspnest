@@ -12,3 +12,28 @@ python experiments/recurrent-memory-tools/check.py \
 ```
 
 The checker verifies the recorded continuous reference scores twice, missing/no-op/invalid answer behavior, and two actual Harbor oracle passes plus a null pass at concurrency one. Generated task/source hashes and all run artifacts are stored under `evaluation-artifacts/recurrent-memory-tools/`. Model jobs are managed separately; this adapter never invokes a model API.
+
+## Protocol status
+
+This diagnostic is evidence about a tools-enabled protocol, not a revision of the
+original frontier result. The original card explicitly measures one no-tools
+response; its frozen scores and `RESULTS.md` remain unchanged. Because the public
+specification supports executable search, the tools protocol must be reported
+separately until a full pilot establishes headroom against the exhaustive
+reference. The current public-search control reaches 0.8755729167 versus the
+0.9051822917 reference mean on all 50 networks (96.73% of the attainable score),
+so the original frontier claim should be treated as provisional. The remaining
+mean gap is only 0.029609375. This ratio is a headroom warning, not proof that the
+literal 0.9-of-maximum rule in `QUALITY.md` has been violated: the public control
+is below 0.9 on the nominal reward scale.
+
+Recommendation: withhold a new frontier submission under the required
+tools-enabled harness rubric until the paired five-case model diagnostic is
+complete. Those five cases are development diagnostics, not a new held-out
+population estimate. If the tools results confirm negligible headroom, retire
+the existing frontier claim while keeping the original task, data and historical
+measurements as an explicitly labeled no-tools result. The schema supports
+`track: retired`; it has no diagnostic or deprecated track. Any later retirement
+should update the current card, frontier release membership and README listing
+together, without rewriting frozen score records. This note makes no registry
+change and claims no pending model score.

@@ -1,0 +1,38 @@
+{
+  "openai/claude-opus-5-5": {
+    "litellm_provider": "openai",
+    "mode": "chat",
+    "input_cost_per_token": 0,
+    "output_cost_per_token": 0,
+    "max_input_tokens": 200000,
+    "max_output_tokens": 16384,
+    "supports_reasoning": true,
+    "supports_function_calling": true,
+    "supports_parallel_function_calling": true,
+    "supported_openai_params": [
+      "reasoning_effort",
+      "max_tokens",
+      "max_completion_tokens",
+      "tools",
+      "tool_choice"
+    ]
+  },
+  "openai/gpt-6.2-sol": {
+    "litellm_provider": "openai",
+    "mode": "chat",
+    "input_cost_per_token": 0,
+    "output_cost_per_token": 0,
+    "max_input_tokens": 200000,
+    "max_output_tokens": 16384,
+    "supports_reasoning": true,
+    "supports_function_calling": true,
+    "supports_parallel_function_calling": true,
+    "supported_openai_params": [
+      "reasoning_effort",
+      "max_tokens",
+      "max_completion_tokens",
+      "tools",
+      "tool_choice"
+    ]
+  }
+}

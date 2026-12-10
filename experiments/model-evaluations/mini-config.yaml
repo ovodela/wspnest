@@ -1,0 +1,7 @@
+agent:
+  step_limit: 100
+  cost_limit: 0
+model:
+  model_class: litellm
+  model_kwargs:
+    drop_params: false
