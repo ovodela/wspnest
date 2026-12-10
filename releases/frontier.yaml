@@ -5,4 +5,5 @@ name: frontier
 frozen: false
 tasks:
   - {id: logit-lens-4way, version: 1.0.0}
+  - {id: recurrent-memory-localize, version: 0.1.0}
   - {id: wsp-gym, version: 1.0.0}

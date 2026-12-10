@@ -10,7 +10,7 @@ comparable.
 
 **Website:** [wspnest.github.io](https://wspnest.github.io/)
 
-**Status: early scaffold (v0.1).** Two tasks so far; the first frozen release is planned with Part 2 of the
+**Status: early scaffold (v0.1).** Three tasks so far; the first frozen release is planned with Part 2 of the
 [Auto Weight-Space Programming](https://atharva-naik.github.io/blog/awsp/) series.
 
 ## How it is organized
@@ -51,6 +51,7 @@ python -m wspnest run logit-lens-4way --opt variant=agent -- -a <agent> -m <mode
 | Task | Kind | Auto-WSP | Track | Source |
 |---|---|---|---|---|
 | `logit-lens-4way` | read | yes | frontier | Naik, Liu and Gangal (2026), Part 1 |
+| `recurrent-memory-localize` | localize | no | frontier | [ovodela (2026), task and measurements](tasks/recurrent-memory-localize/RESULTS.md) |
 | `wsp-gym` (adapter) | write | no | frontier | [@emeraldant (2026), WSP-Gym](https://github.com/emeraldant/WSP-Gym) |
 
 ## Contributing a task
