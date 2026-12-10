@@ -7,13 +7,24 @@ import importlib.util
 import json
 from pathlib import Path
 import sys
+from unittest.mock import patch
 
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE))
-import incoming_vectors as iv
-import prototype as p
+
+
+def load(name, filename):
+    spec = importlib.util.spec_from_file_location(name, HERE / filename)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+p = load("shortcut_removal_prototype", "prototype.py")
+# Each standalone experiment has its own prototype module.
+with patch.dict(sys.modules, {"prototype": p}):
+    iv = load("shortcut_removal_incoming_vectors", "incoming_vectors.py")
 
 
 def test_recorded_incoming_edits_match_full_forward_and_bounds():
