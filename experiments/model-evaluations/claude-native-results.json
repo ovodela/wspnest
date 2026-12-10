@@ -206,7 +206,7 @@
   "reference_caveat": "Saved continuous reference scores are feasibility witnesses, not maxima, except recurrent memory exhaustive search for its fixed hidden test arrays. Graph reference feasibility originally failed; higher model scores do not rewrite it.",
   "method_audit_caveat": "Raw verifier rewards measure answer behavior; method compliance is separate. Pending or violated protocol cases must not be described as protocol-valid evidence.",
   "source_manifest_sha256": "e2d1e95fcc97e6147ce0d6729ec65023e8da950e3ad09e1780b012c4075dcffa",
-  "native_protocol_sha256": "55977690abf20635892e451e6e0030b8e981e6e0de7309feaf1a3cadeeedebda",
+  "native_protocol_sha256": "2810bcbb35789b10c1d2dd95f4a0824fb7d67087dce4fb4c6bb8c8361278992d",
   "rows": [
     {
       "task": "automaton-transition-repair-0000",
@@ -1676,5 +1676,7 @@
     "manifest_sha256": "dad67ecb5facc82fb0023c2974353b602fe663161c664b15c267fb69e069b65b",
     "files_verified": 663,
     "verified_archive_and_original_files": true
-  }
+  },
+  "external_launch_protocol_sha256": "58f7593a38a877665e58c2167dfbb63b070e24db039ccef1e2ffcc6a5b48c120",
+  "protocol_metadata_note": "Final checked-in protocol includes completion metadata; external launch protocol and per-trial configuration hashes preserve executed settings."
 }

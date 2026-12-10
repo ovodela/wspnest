@@ -8,7 +8,7 @@ import pytest
 
 @pytest.fixture
 def agent(monkeypatch):
-    pytest.importorskip("harbor")
+    pytest.importorskip("harbor.agents.base")
     path = Path(__file__).parents[1] / "tasks" / "recurrent-memory-localize" / "single_call_agent.py"
     spec = importlib.util.spec_from_file_location("recurrent_streaming_agent", path)
     module = importlib.util.module_from_spec(spec)

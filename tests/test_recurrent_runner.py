@@ -14,7 +14,7 @@ def load(name):
 
 
 def test_single_call_protocol_and_final_answer(monkeypatch):
-    pytest.importorskip("harbor")
+    pytest.importorskip("harbor.agents.base")
     import io
 
     agent = load("single_call_agent")
@@ -42,7 +42,7 @@ def test_single_call_protocol_and_final_answer(monkeypatch):
 
 @pytest.mark.parametrize("finish,tool_calls", [("length", None), ("stop", [{"function": "x"}])])
 def test_truncated_or_tool_call_is_not_a_submission(monkeypatch, finish, tool_calls):
-    pytest.importorskip("harbor")
+    pytest.importorskip("harbor.agents.base")
     import io
 
     agent = load("single_call_agent")
@@ -73,7 +73,7 @@ def test_summary_does_not_publish_partial_score(tmp_path):
 
 
 def test_hidden_control_removes_weights_before_request(monkeypatch, tmp_path):
-    pytest.importorskip("harbor")
+    pytest.importorskip("harbor.agents.base")
     import asyncio
     from types import SimpleNamespace
 

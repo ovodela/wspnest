@@ -18,7 +18,9 @@
   "completed_smoke_job": "sol-codex-circuit0-smoke",
   "smoke_reward": 1.0,
   "remaining_queue_job": "sol-codex-fullmatrix-v1",
-  "remaining_tasks": 37,
+  "remaining_tasks": 0,
+  "completed_primary_tasks": 38,
+  "final_audit_snapshot_sha256": "e3c1d5cff8c1abb8205a5fbc25d9f6bb99fc572f422a57bbf95edbb42d78d968",
   "model_identity_note": "Provider model ID, not an immutable backend revision; exact provider weights/version are not pinned.",
   "concurrency": 2
 }

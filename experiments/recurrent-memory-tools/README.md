@@ -41,14 +41,14 @@ Claude Code 2.1.337 used Harbor 0.28.0, 2 CPUs, 4 GiB RAM, one BLAS thread, and
 1,800 seconds per case; its native harness had no explicit step or per-call
 output-token cap.
 
-Recommendation: withhold a new frontier submission under the required
-tools-enabled harness rubric while the full primary model matrices remain
-pending. These five cases are development diagnostics, not a new held-out
-population estimate. If the full tools results confirm negligible headroom, retire
-the existing frontier claim while keeping the original task, data and historical
-measurements as an explicitly labeled no-tools result. The schema supports
-`track: retired`; it has no diagnostic or deprecated track. Any later retirement
-should update the current card, frontier release membership and README listing
-together, without rewriting frozen score records. This note makes no registry
-change. The original frozen scores remain historical no-tools measurements;
-this diagnostic does not isolate a causal effect of tool access.
+Native Codex 0.175.0 with GPT-6.2 Sol completed the same five cases at mean
+**0.8528645833**, with all five answers independently regraded and methods reviewed
+without observed violations. Its per-item record is in
+[the complete Sol report](../model-evaluations/sol-native-results.json).
+
+The original no-tools task is now marked `retired` in the local registry and
+removed from the frontier listing. Its frozen weights, scores, scoring protocol
+and version remain unchanged. These five-case diagnostics leave little measured
+headroom against the same-case exhaustive reference; they are development
+evidence, not a new held-out population estimate or an isolated causal test of
+tool access. A new frontier submission needs a harder tools-enabled contract.
