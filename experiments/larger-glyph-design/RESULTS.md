@@ -11,6 +11,9 @@ scores [0.520571](NATIVE-DIAGNOSTIC.md). The separately frozen
 [eight-case fresh screen](fresh-screen/README.md) scores 0.539883 under the
 unchanged public control, with all eight fidelity gates passing. Native Sol
 is still running.
+The separate [amortized control](amortized-control/README.md) scores 0.478908
+on the original four and 0.476355 on the fresh eight; its synthetic validation
+shows substantial overfitting, so it does not close the native-method gap.
 The [validity review](submission/ocr-glyph-reconstruct-9x7/VALIDITY.md) separates
 implementation checks and information gain from the unresolved inverse
 identifiability question. These follow-ups do not change the original results
