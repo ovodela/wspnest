@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "declared_at_utc": "2026-12-11T04:23:50.700288+00:00",
+  "status": "grading protocol declared before full-cohort hidden scores",
+  "grader_sha256": "07791075259ff8213b6a3d5b29e7f0ce8afcc57af0a48cadaa44b2fbfe13b314",
+  "control_protocol_sha256": "377888ac400e7cac6ad503223f8676bf673727cf8dab1e88027e96a81b8bb107",
+  "control_source_sha256": "be1584ca6192d347fc48400268c822b443da6bba5c2fd1029bf47eac5709bd82",
+  "initial_recovery_protocol_sha256": "13525277a7e6cbf5861d7882daa124663dced50cf5deb96053364302f03e36c5",
+  "cases": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "required_manifest_files": [
+    "answer.npy",
+    "answer.json",
+    "support-maximum-margin.npy",
+    "old-maximum-margin.npy",
+    "results.json"
+  ],
+  "methods": {
+    "primary_expected_iou": "answer.npy",
+    "support_maximum_margin": "support-maximum-margin.npy",
+    "old_maximum_margin": "old-maximum-margin.npy"
+  },
+  "metric": "mean per-class binary IoU to original training glyph; equal weight per12 classes and per4 cases; no oracle normalization; no per-case best-of",
+  "hardness_gate": "Any fixed complete public control mean>=0.65 rejects the local hardness screen. No native difficulty claim.",
+  "barrier": "Every answer/result file in all4 cases must match completed frozen-manifest before deriving any private target or score.",
+  "limitations": [
+    "Same four reused development checkpoints; this is a new fixed public control, not native-agent evaluation.",
+    "Prior exact-template identifiability caveats remain.",
+    "Shape/binary legality is required; density and Hamming constraints are recorded diagnostically without inventing a new reward gate.",
+    "No outcome feedback is sent to the control implementer during construction.",
+    "All primary and baseline methods remain separate; no score-based selection or discarded cases."
+  ]
+}

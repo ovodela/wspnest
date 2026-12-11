@@ -1,0 +1,5 @@
+{
+  "checks_passed": 44,
+  "mismatches": 0,
+  "scope": "protocol/source/model/inverse hashes; prediction legality; private-template score replay; fresh OCR fidelity flags"
+}

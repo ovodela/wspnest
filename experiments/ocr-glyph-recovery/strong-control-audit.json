@@ -1,0 +1,5 @@
+{
+  "checks_passed": 760,
+  "mismatches": 0,
+  "scope": "All12 banks and all144 class metrics cross-replayed with original independent array arithmetic; aggregates and fixed control gate."
+}

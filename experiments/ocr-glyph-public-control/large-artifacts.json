@@ -1,0 +1,198 @@
+{
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/exact-support.npz": {
+    "bytes": 13485011,
+    "sha256": "70885663067bd7343289de950580237e8ecbaf40185dc8b4317f888d291b3d79"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-00/posterior-00.npz": {
+    "bytes": 60060,
+    "sha256": "0136cceb6c39ca1e9637a7398556ac3f1ec0a93da29f1ba7ede85212fc137830"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-00/posterior-01.npz": {
+    "bytes": 59607,
+    "sha256": "9576f26d23845fb1d6f322ed66a2f868a0da1c620aa028ac09f0b1a747805404"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-00/posterior-02.npz": {
+    "bytes": 59850,
+    "sha256": "0d81425d49288873a8353bfad64b1dde083422174dd16d131b3c57ae33ca2cda"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-00/posterior-03.npz": {
+    "bytes": 59483,
+    "sha256": "0062e269bdf6265d089dd8ed5d6f7da177541089de7906a2308228e8c04b9a08"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-00/posterior-04.npz": {
+    "bytes": 59674,
+    "sha256": "b35dc7913e43117ab979a042fc301e9d0595b704d3154faaf2b6c287936086ce"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-00/posterior-05.npz": {
+    "bytes": 59070,
+    "sha256": "67814a2914ab0226bd8695c267ad74bc7e6dd4902b1e12fa4d476002caa65708"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-00/posterior-06.npz": {
+    "bytes": 61459,
+    "sha256": "178650d4e269cf0728fa0a7908bda6694a9fef51db7303bcb5d42832ae5c8479"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-00/posterior-07.npz": {
+    "bytes": 60579,
+    "sha256": "ee064332d46066afd72c79db0a7e8f71aed028bcb96c72d3d53cbd99adc78093"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-00/posterior-08.npz": {
+    "bytes": 59696,
+    "sha256": "9443871b494f4e3f3eabd449c4da59245ec611ec64bf17f3c5377205cb00caeb"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-00/posterior-09.npz": {
+    "bytes": 61312,
+    "sha256": "f7949bfeaa966e1ffb646ab9fabb7feb429f2730bc7a823db0ed1f17ee57b48a"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-00/posterior-10.npz": {
+    "bytes": 58941,
+    "sha256": "589cef3ce9b34b7d8e14cb5b52f16e2ae5fb35be3ccefee56104f39ab5eed09f"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-00/posterior-11.npz": {
+    "bytes": 58748,
+    "sha256": "f333533a65f45561a6ccaa00c14863027d765062c9ff35b0be62d712744d1d22"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-01/posterior-00.npz": {
+    "bytes": 60921,
+    "sha256": "fb881a6495769a790f9317e1b143d32b7e3d6f9235ebbc8bed95198e10e745d5"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-01/posterior-01.npz": {
+    "bytes": 60299,
+    "sha256": "f82a307020e7761c598f72a30ace63fc9c81b6e61292cc266b05f855d9fe9e88"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-01/posterior-02.npz": {
+    "bytes": 59722,
+    "sha256": "90ad9a7244dcee76674bb8769d1877194d1ad029d284a438fecf3edc3ab90fc9"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-01/posterior-03.npz": {
+    "bytes": 61077,
+    "sha256": "c199bc47f659e44fa386faa72bc8a746baf7a024eec90ca1391e6b2b63bad9f6"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-01/posterior-04.npz": {
+    "bytes": 60316,
+    "sha256": "2f873f8cf8cab21319cc68c4840ecb96d454b145154f3432bbb156d9dcc0394c"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-01/posterior-05.npz": {
+    "bytes": 60960,
+    "sha256": "e6db05525f631ac4ec8d77582a1f114ccdfc8c7da48ead51a33763aac5a0d1a4"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-01/posterior-06.npz": {
+    "bytes": 60724,
+    "sha256": "555aae3e3a83e5091a7576f2c4e9452151ba1755a18ce2f80ea53e1b3f85e11b"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-01/posterior-07.npz": {
+    "bytes": 60769,
+    "sha256": "e87f263b34f6d2dcac053f2edd619dfe785158814a3df0fd6a08659a17460332"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-01/posterior-08.npz": {
+    "bytes": 61354,
+    "sha256": "c79ab20f47c4d37af3be7d2ce06adf56c30ae4793e96ab2ab448207873307d33"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-01/posterior-09.npz": {
+    "bytes": 59568,
+    "sha256": "dd685326d818c83dae76a7286ac1bfdbc981ca3a69e5cbe51801e399dbed1f16"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-01/posterior-10.npz": {
+    "bytes": 59315,
+    "sha256": "7ed50dc988c1b4583000a135126a437f5ebed7d7bf5dda1eb7ff44725384452f"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-01/posterior-11.npz": {
+    "bytes": 59877,
+    "sha256": "10f08a0700a124a499026e6fcabda00aa82f9e783a3a6730eea98d80cb494aa6"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-02/posterior-00.npz": {
+    "bytes": 60210,
+    "sha256": "adfb546d04abab652696a877754c23d0508d950bb6bc6525148ad3c31c7705c3"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-02/posterior-01.npz": {
+    "bytes": 60965,
+    "sha256": "ad6318dc0cae84e4493b2046a37ac66689f2adcf559ce7930b2221d4020f9b87"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-02/posterior-02.npz": {
+    "bytes": 59174,
+    "sha256": "6fb4472ed013a868db5feba57d2dd7b6f51a6a9c66dcecde6b09bee834f4e954"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-02/posterior-03.npz": {
+    "bytes": 60434,
+    "sha256": "1edab36fc2738e2c5e6fa3008ff84626f01b857e2d3d50d901af29ce47cf60dd"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-02/posterior-04.npz": {
+    "bytes": 61359,
+    "sha256": "1a405042eed2b1e05e0c4717c1fa669ce429df9c4395ca1d33ce5a28b64df7c2"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-02/posterior-05.npz": {
+    "bytes": 60314,
+    "sha256": "e4ab3773f5dd48fb71d3832a1e260df100af1c06d0667d2e12a3788ac1a6490f"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-02/posterior-06.npz": {
+    "bytes": 59258,
+    "sha256": "af101fcbc27c1a282ea72175e325906747a1f4851ea1297c298c73fe990e34a2"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-02/posterior-07.npz": {
+    "bytes": 60941,
+    "sha256": "fc84bd20cb08d185db956ef78d4ac88cb3c3ff3b84ccb7c683d81cab9ff44730"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-02/posterior-08.npz": {
+    "bytes": 59218,
+    "sha256": "4c7b92b89142577e66e2eed4abca29d5555317ede65118a5d37be6c7ca7cb0d5"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-02/posterior-09.npz": {
+    "bytes": 60930,
+    "sha256": "22088b31aa63f14fe401648804d0225bc8a769f4c082c7c3222db5e0944904ba"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-02/posterior-10.npz": {
+    "bytes": 60522,
+    "sha256": "0bac207c9be1a8173a745cf1cd21545678bbb9322a019ce689323c591c3227e4"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-02/posterior-11.npz": {
+    "bytes": 60218,
+    "sha256": "23968e00af959900b76e36087f43217bb21ed143db5414eb413afe3d4afc2428"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-03/posterior-00.npz": {
+    "bytes": 60064,
+    "sha256": "e3e51d876717571162c1ed7feb01697b0d26579d09e64323f468bf169af23dbd"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-03/posterior-01.npz": {
+    "bytes": 60889,
+    "sha256": "f1187fc81c69dc55169549e407b67f0175e8b23b3acfe7c02152ffe171ae0ca4"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-03/posterior-02.npz": {
+    "bytes": 59443,
+    "sha256": "e23ef2a4c958fc3aca8f424b2f820f727538b3abf11ea7a0e9ea1de7224cf2fe"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-03/posterior-03.npz": {
+    "bytes": 59527,
+    "sha256": "8b9ca486a619160716181a0487d637b5423a8602aea8bc9778433eaaa554881b"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-03/posterior-04.npz": {
+    "bytes": 59912,
+    "sha256": "1defecfa87099e82d5eb532a5d73e79c74e9f4c9f7ea5fdec062a46ec073de4b"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-03/posterior-05.npz": {
+    "bytes": 60580,
+    "sha256": "9bf7d2377e00c6dbeec9b1e73dfd064a290a488b0dff356ef09872b609f93b35"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-03/posterior-06.npz": {
+    "bytes": 59079,
+    "sha256": "0ed200dd2045bd159ff21b81540a7df96c1eee3f5761b766a07da55439549a14"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-03/posterior-07.npz": {
+    "bytes": 60253,
+    "sha256": "815827772c361fc233c6b6a277f6353322da054c9ac5bb59f7829a8a41a2c7b0"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-03/posterior-08.npz": {
+    "bytes": 58610,
+    "sha256": "adbdd2b758512c21c910420be565141308e886138bef8a8d4be311619b68fedc"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-03/posterior-09.npz": {
+    "bytes": 59625,
+    "sha256": "5c736a0ad3263727bd977a3fdd52a7c7bd72b4698985cdcce91291e17c81aeae"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-03/posterior-10.npz": {
+    "bytes": 60254,
+    "sha256": "334fc4355c382f9b413346b700a01ec0c19d4b699ffce710913727325e59b7d1"
+  },
+  "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/ocr-glyph-public-control/case-03/posterior-11.npz": {
+    "bytes": 59627,
+    "sha256": "7996cdffceda9f4fbfd1dd7b0d23a2debb58d4315e235e6d96cc89ab4c369b39"
+  }
+}

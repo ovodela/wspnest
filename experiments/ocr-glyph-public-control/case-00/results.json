@@ -1,0 +1,109 @@
+{
+  "case": 0,
+  "seed": 204812,
+  "runtime_seconds": 52.48679354204796,
+  "candidate_count": 4035336,
+  "character_reports": [
+    {
+      "class": 0,
+      "posterior_entropy": 6.162409125879857,
+      "selected_expected_iou": 0.6392783388148615,
+      "selected_margin": 9.562357157468796,
+      "maximum_margin": 13.32191413640976,
+      "selected_prior": 3.1486390128968253e-07
+    },
+    {
+      "class": 1,
+      "posterior_entropy": 6.208328854934731,
+      "selected_expected_iou": 0.6356117878445982,
+      "selected_margin": 12.619617879390717,
+      "maximum_margin": 13.811056077480316,
+      "selected_prior": 8.719308035714286e-08
+    },
+    {
+      "class": 2,
+      "posterior_entropy": 4.960261273634844,
+      "selected_expected_iou": 0.6664080982534599,
+      "selected_margin": 9.115006536245346,
+      "maximum_margin": 10.873344719409943,
+      "selected_prior": 1.1444091796875e-05
+    },
+    {
+      "class": 3,
+      "posterior_entropy": 5.4816395433733245,
+      "selected_expected_iou": 0.7104502354307763,
+      "selected_margin": 13.828794717788696,
+      "maximum_margin": 15.69918441772461,
+      "selected_prior": 1.61930006377551e-08
+    },
+    {
+      "class": 4,
+      "posterior_entropy": 3.9955014926405052,
+      "selected_expected_iou": 0.7845973860414803,
+      "selected_margin": 13.189642250537872,
+      "maximum_margin": 15.333341419696808,
+      "selected_prior": 3.269740513392857e-06
+    },
+    {
+      "class": 5,
+      "posterior_entropy": 4.403599748470874,
+      "selected_expected_iou": 0.8316594363356997,
+      "selected_margin": 12.082241237163544,
+      "maximum_margin": 13.145256161689758,
+      "selected_prior": 1.9321318763947374e-06
+    },
+    {
+      "class": 6,
+      "posterior_entropy": 5.342697528793581,
+      "selected_expected_iou": 0.6818565664260228,
+      "selected_margin": 9.78087294101715,
+      "maximum_margin": 9.98441731929779,
+      "selected_prior": 5.340576171875e-07
+    },
+    {
+      "class": 7,
+      "posterior_entropy": 5.026484888178032,
+      "selected_expected_iou": 0.7284331157087103,
+      "selected_margin": 8.392544031143188,
+      "maximum_margin": 10.194687962532043,
+      "selected_prior": 1.227969215029762e-06
+    },
+    {
+      "class": 8,
+      "posterior_entropy": 6.207770717052258,
+      "selected_expected_iou": 0.7107975902396722,
+      "selected_margin": 7.838292568922043,
+      "maximum_margin": 11.327060580253601,
+      "selected_prior": 1.3078962053571432e-07
+    },
+    {
+      "class": 9,
+      "posterior_entropy": 3.4672748145643695,
+      "selected_expected_iou": 0.7853320538187138,
+      "selected_margin": 13.598818302154541,
+      "maximum_margin": 13.634285688400269,
+      "selected_prior": 9.1552734375e-07
+    },
+    {
+      "class": 10,
+      "posterior_entropy": 6.0968777256808755,
+      "selected_expected_iou": 0.7290634500783861,
+      "selected_margin": 10.403079271316528,
+      "maximum_margin": 12.245944380760193,
+      "selected_prior": 9.155273437500003e-08
+    },
+    {
+      "class": 11,
+      "posterior_entropy": 6.53111274334127,
+      "selected_expected_iou": 0.5972369258371357,
+      "selected_margin": 9.157437473535538,
+      "maximum_margin": 10.638415157794952,
+      "selected_prior": 5.536068594104308e-08
+    }
+  ],
+  "solver_sha256": "be1584ca6192d347fc48400268c822b443da6bba5c2fd1029bf47eac5709bd82",
+  "input_sha256": {
+    "model.npz": "e24fd054a5b68de1d08ecf614e625ccbc0e90b99d6a4a73d82c7dfec9fbe7699",
+    "standard_glyphs.npy": "f0de437cf14878d442a6bb34a5b0d2607146c36c36c3594e1fae67d3c55d60a7"
+  }
+}

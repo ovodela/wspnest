@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "status": "predeclared before any glyph candidate generation or scoring for this control; replaces unexecuted sampling draft with exhaustive prior-support enumeration",
+  "public_root": "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/robust-ocr-localization-v1/public",
+  "cases": ["case-00", "case-01", "case-02", "case-03"],
+  "seed": 204812,
+  "threads": 1,
+  "runtime_target_seconds_per_case": 180,
+  "algorithm": "Enumerate the full support of public 3-or-4 stroke unions using149 distinct primitives and2..4 distinct primitive combinations (repeated primitives included analytically). Accumulate exact unconditional generator probability per unique bitmap. Filter density11..18 and Hamming>=8from every standard glyph. Evaluate each glyph with the public model in an isolated9x9 patch, retaining top2048candidates per character by target-vs-rest central logit margin plus .10peripheral blank likelihood. Re-score retained candidates under16 independent nuisance renderings. Build posterior proportional to exact glyph prior times exp((mean margin - max margin)/1.0). Pick candidate maximizing expected IoU under that posterior; enforce pairwise Hamming>=8 in class order. Freeze exactly one binary7x5template per class. Also freeze maximum-margin support candidate and the old unrestricted highest-margin candidate as separate baselines.",
+  "rendering": "Background uniform .06..16, contrast .72..92, independent Gaussian .06, clip0..1. Central-frame receptive field is exactly7 input columns, so isolated patch center is mathematically independent of adjacent glyphs at the supplied spacing.",
+  "input_access": "Public model.npz, standard_glyphs.npy and own solver files only. Earlier own inverted_glyphs.npy may be read only to copy bank[:,0] as an unchanged baseline. No hidden fonts, seed, outcomes, implementation, prior grading, or APIs.",
+  "fallback": "If the exhaustive stage exceeds the180second target, finish the current enumeration/scoring batch, record actual time, and freeze the best available feasible selection."
+}

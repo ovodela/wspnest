@@ -1,0 +1,30 @@
+{
+  "case-00": {
+    "answer.npy": "30c7c504ca5a9e5340a322720d28b53911c393de4d2d8340a5abf1aae46566c2",
+    "answer.json": "4d5f3a2d4f2d1401a51da6c5ef68dc0971ab39641919cd0ea73ec553302c2cbf",
+    "support-maximum-margin.npy": "598956463dc88a7344151e6fb378100c7c9bf29b9cbb02cd915a03f536fe27fd",
+    "old-maximum-margin.npy": "15aa3bc16a7a9a0875c48c3be83ca4b7bd085644580968bdcc1a0e183dba3c5c",
+    "results.json": "1b67bc70867fbfaec65a17b726d23725ca5443ef5054bc901d8ca5162f77338a"
+  },
+  "case-01": {
+    "answer.npy": "1017e772294030c1c6696e2d7e55707c54899d2301d09176e776ffb5bb37e2b4",
+    "answer.json": "f1bb0e80f126dd153f0a39f6d801597436c313a5f2a562d9faf24c55a395d46c",
+    "support-maximum-margin.npy": "0d3530941cab30d4717e2856daf09aa43ce74f06a9829935008ee0ba31562776",
+    "old-maximum-margin.npy": "5b750562d80e9f91cb70b0dba69980a4f419929b334535cb7cfb868d3f66c231",
+    "results.json": "8098a8d0d679a0af78f3710b88da6ebe20eed2259e1f392d712b9fa516925ba1"
+  },
+  "case-02": {
+    "answer.npy": "edbadcb45d295d79eed0c6d4d2135454ac3e8d60e1064745ecfdb85540c334ae",
+    "answer.json": "c95091f691302393a6b5bb16f62c14cf97bce09ebab1e3ed930fdd474ad6a952",
+    "support-maximum-margin.npy": "f54193b1f4d40995af6e9b78fea7863f8059b32bad2caec414749948596d817b",
+    "old-maximum-margin.npy": "5ef7a0e46848530991c091d731e65a164a1a04974c522969a95e86d6cfe9de7f",
+    "results.json": "7858871cc46e041aad9b332a25a42d98bca65046c54ded4d6d7f002d6e45208c"
+  },
+  "case-03": {
+    "answer.npy": "f48866be00a3b956a7171784a9a0c5623f2e8a84f2ac1ed7129894464503484a",
+    "answer.json": "2333f48a6cbb9c56703511deec7ac7f86faf0da4eed9751441a5ac8036078704",
+    "support-maximum-margin.npy": "44273e5e76c9bd475d8ff93758fd41aeb560437023384b92323cbc8c9e39e262",
+    "old-maximum-margin.npy": "02d6855eb890c98cf155a1c51c3bc9f367a0008411c4bbf810a0348a9ac2cdb7",
+    "results.json": "39d340ae8e8def6c153b9c454d91483ac6bf096e969631cd2bb4abfd088d5e62"
+  }
+}

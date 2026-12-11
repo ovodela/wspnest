@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "checks": [
+    "all frozen hashes match",
+    "exactly12 binary7x5glyphs",
+    "density11..18",
+    "interclass and standard distance>=8",
+    "JSON equals NPY",
+    "old highest-margin baseline copied exactly",
+    "previous controls unchanged",
+    "all cases under180seconds"
+  ],
+  "cases": [
+    {
+      "case": "case-00",
+      "seconds": 52.48679354204796,
+      "minimum_interclass_distance": 8,
+      "minimum_standard_distance": 8,
+      "mean_heuristic_posterior_iou": 0.7083937487357931
+    },
+    {
+      "case": "case-01",
+      "seconds": 46.649172666016966,
+      "minimum_interclass_distance": 10,
+      "minimum_standard_distance": 9,
+      "mean_heuristic_posterior_iou": 0.7188091264121156
+    },
+    {
+      "case": "case-02",
+      "seconds": 46.25576850003563,
+      "minimum_interclass_distance": 9,
+      "minimum_standard_distance": 8,
+      "mean_heuristic_posterior_iou": 0.7529983372028832
+    },
+    {
+      "case": "case-03",
+      "seconds": 45.40953433397226,
+      "minimum_interclass_distance": 9,
+      "minimum_standard_distance": 8,
+      "mean_heuristic_posterior_iou": 0.7172013502301354
+    }
+  ]
+}
