@@ -1,0 +1,22 @@
+{
+  "case-00": {
+    "answer.json": "f6c2fe6b0c0f12f5b9fe364cf5d0bc3304173cfc5265d458011421cd0f317b94",
+    "random-answer.json": "05128f6d716df9eb5e872e934a820bc59df84f627d0941c6496061006baeb2a2",
+    "results.json": "e29ed6588169935dbb35b81ea5b1d880812bdf188cad1c82b377f455141548c4"
+  },
+  "case-01": {
+    "answer.json": "4c09fd5de19a59740557ee00564f514a24c3d9896509fa5a1c00b1c1933c892b",
+    "random-answer.json": "d5f55ac37a5c9031bfc403d5f71bca287175faa2a19adcba635bc2b3058056df",
+    "results.json": "dc10dcbe37735ce0d9383dbca697999abd3b319475defeeb74474fb1541e6e84"
+  },
+  "case-02": {
+    "answer.json": "0588e179708a7d525d174968a05a3af334dbe8f2ee80d6c7de7ab6c001f7d7d7",
+    "random-answer.json": "c37e2b4d7acd88b5bae8e38b2cf911b1a1bf54b9048917a0df04b19571e556ac",
+    "results.json": "d986df1bc7ccf946aba7a8933714b0887312cfa0efabb8992b0306c613bc2228"
+  },
+  "case-03": {
+    "answer.json": "ac3d0ca6af42155875629257a518aa35dbae6320b90b406ddbdf0336ea41da57",
+    "random-answer.json": "6c45f2868340027630dbdac590bb4e6c96f3c695eb6a22c1d5a06bd7488c4a7c",
+    "results.json": "f38dd848101444713620076558758af10e2a01f1388c3e3357ed93c5aaa90631"
+  }
+}

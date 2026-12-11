@@ -1,0 +1,2286 @@
+{
+  "seed": 93100001,
+  "base": {
+    "base_error": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "edited_error": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "preservation_drop": [
+      0.0,
+      0.0
+    ],
+    "raw_reward": 0.0,
+    "guard": true,
+    "reward": 0.0
+  },
+  "methods": {
+    "reference": {
+      "removed": [
+        49,
+        38,
+        61,
+        1,
+        124,
+        118,
+        97,
+        108,
+        114,
+        88,
+        83,
+        10
+      ],
+      "fit": {
+        "candidates": [
+          {
+            "restart": 0,
+            "step": 200,
+            "penalty": 1,
+            "removed": [
+              38,
+              117,
+              34,
+              25,
+              112,
+              89,
+              66,
+              39,
+              124,
+              60,
+              103,
+              87
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 0,
+            "step": 400,
+            "penalty": 1,
+            "removed": [
+              38,
+              117,
+              124,
+              112,
+              61,
+              34,
+              5,
+              25,
+              49,
+              97,
+              89,
+              86
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.248046875,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.49609375,
+              "guard": true,
+              "reward": 0.49609375
+            }
+          },
+          {
+            "restart": 0,
+            "step": 800,
+            "penalty": 1,
+            "removed": [
+              49,
+              38,
+              61,
+              1,
+              10,
+              14,
+              5,
+              29,
+              57,
+              48,
+              83,
+              124
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.249267578125,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.49853515625,
+              "guard": true,
+              "reward": 0.49853515625
+            }
+          },
+          {
+            "restart": 1,
+            "step": 200,
+            "penalty": 4,
+            "removed": [
+              80,
+              1,
+              68,
+              58,
+              87,
+              107,
+              110,
+              125,
+              79,
+              23,
+              90,
+              20
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 1,
+            "step": 400,
+            "penalty": 4,
+            "removed": [
+              1,
+              80,
+              68,
+              58,
+              110,
+              87,
+              90,
+              38,
+              107,
+              79,
+              125,
+              23
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 1,
+            "step": 800,
+            "penalty": 4,
+            "removed": [
+              49,
+              38,
+              1,
+              61,
+              124,
+              83,
+              10,
+              90,
+              108,
+              5,
+              110,
+              97
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.249267578125,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.49853515625,
+              "guard": true,
+              "reward": 0.49853515625
+            }
+          },
+          {
+            "restart": 2,
+            "step": 200,
+            "penalty": 16,
+            "removed": [
+              97,
+              0,
+              127,
+              73,
+              103,
+              19,
+              108,
+              95,
+              27,
+              31,
+              82,
+              51
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 2,
+            "step": 400,
+            "penalty": 16,
+            "removed": [
+              97,
+              73,
+              49,
+              108,
+              38,
+              0,
+              127,
+              10,
+              5,
+              90,
+              103,
+              19
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.20458984375,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.4091796875,
+              "guard": true,
+              "reward": 0.4091796875
+            }
+          },
+          {
+            "restart": 2,
+            "step": 800,
+            "penalty": 16,
+            "removed": [
+              49,
+              38,
+              61,
+              1,
+              10,
+              97,
+              108,
+              73,
+              124,
+              83,
+              5,
+              118
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.249267578125,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.49853515625,
+              "guard": true,
+              "reward": 0.49853515625
+            }
+          },
+          {
+            "restart": 3,
+            "step": 200,
+            "penalty": 64,
+            "removed": [
+              120,
+              1,
+              74,
+              17,
+              125,
+              20,
+              23,
+              122,
+              6,
+              95,
+              97,
+              121
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 3,
+            "step": 400,
+            "penalty": 64,
+            "removed": [
+              49,
+              1,
+              120,
+              97,
+              74,
+              125,
+              17,
+              38,
+              122,
+              23,
+              20,
+              57
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.20703125,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.4140625,
+              "guard": true,
+              "reward": 0.4140625
+            }
+          },
+          {
+            "restart": 3,
+            "step": 800,
+            "penalty": 64,
+            "removed": [
+              49,
+              38,
+              61,
+              1,
+              10,
+              5,
+              14,
+              57,
+              48,
+              109,
+              53,
+              29
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.249267578125,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.49853515625,
+              "guard": true,
+              "reward": 0.49853515625
+            }
+          },
+          {
+            "restart": 4,
+            "step": 200,
+            "penalty": 1,
+            "removed": [
+              106,
+              41,
+              101,
+              27,
+              34,
+              55,
+              88,
+              89,
+              126,
+              6,
+              45,
+              116
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 4,
+            "step": 400,
+            "penalty": 1,
+            "removed": [
+              88,
+              106,
+              27,
+              101,
+              124,
+              56,
+              34,
+              41,
+              126,
+              49,
+              89,
+              97
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 4,
+            "step": 800,
+            "penalty": 1,
+            "removed": [
+              49,
+              38,
+              61,
+              1,
+              124,
+              118,
+              97,
+              108,
+              114,
+              88,
+              83,
+              10
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.498291015625,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.99658203125,
+              "guard": true,
+              "reward": 0.99658203125
+            }
+          },
+          {
+            "restart": 5,
+            "step": 200,
+            "penalty": 4,
+            "removed": [
+              122,
+              93,
+              9,
+              84,
+              43,
+              118,
+              124,
+              37,
+              82,
+              96,
+              41,
+              24
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 5,
+            "step": 400,
+            "penalty": 4,
+            "removed": [
+              122,
+              84,
+              49,
+              118,
+              124,
+              93,
+              9,
+              61,
+              43,
+              108,
+              96,
+              82
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 5,
+            "step": 800,
+            "penalty": 4,
+            "removed": [
+              49,
+              61,
+              1,
+              38,
+              118,
+              124,
+              84,
+              108,
+              83,
+              73,
+              91,
+              72
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.392578125,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.78515625,
+              "guard": true,
+              "reward": 0.78515625
+            }
+          },
+          {
+            "restart": 6,
+            "step": 200,
+            "penalty": 16,
+            "removed": [
+              38,
+              84,
+              2,
+              105,
+              75,
+              122,
+              107,
+              56,
+              5,
+              99,
+              64,
+              40
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.149169921875,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.29833984375,
+              "guard": true,
+              "reward": 0.29833984375
+            }
+          },
+          {
+            "restart": 6,
+            "step": 400,
+            "penalty": 16,
+            "removed": [
+              38,
+              84,
+              5,
+              56,
+              75,
+              2,
+              49,
+              122,
+              40,
+              105,
+              124,
+              64
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 6,
+            "step": 800,
+            "penalty": 16,
+            "removed": [
+              49,
+              38,
+              61,
+              1,
+              10,
+              124,
+              83,
+              118,
+              84,
+              108,
+              97,
+              14
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.498291015625,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.99658203125,
+              "guard": true,
+              "reward": 0.99658203125
+            }
+          },
+          {
+            "restart": 7,
+            "step": 200,
+            "penalty": 64,
+            "removed": [
+              39,
+              30,
+              38,
+              40,
+              25,
+              43,
+              77,
+              117,
+              105,
+              29,
+              121,
+              5
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 7,
+            "step": 400,
+            "penalty": 64,
+            "removed": [
+              38,
+              49,
+              39,
+              5,
+              40,
+              83,
+              117,
+              124,
+              30,
+              25,
+              43,
+              73
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 7,
+            "step": 800,
+            "penalty": 64,
+            "removed": [
+              49,
+              38,
+              61,
+              1,
+              83,
+              124,
+              5,
+              118,
+              97,
+              73,
+              90,
+              114
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.249267578125,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.49853515625,
+              "guard": true,
+              "reward": 0.49853515625
+            }
+          }
+        ],
+        "selection": {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.498291015625,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 0.99658203125,
+          "guard": true,
+          "reward": 0.99658203125
+        },
+        "selection_input_sha256": "30c38a2a51b7ad5ffada28ae184dc5cf98fffe31c20b30497cf66d125552ebfa"
+      },
+      "confirmation": {
+        "base_error": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "edited_error": [
+          0.499267578125,
+          0.0,
+          0.0
+        ],
+        "preservation_drop": [
+          0.0,
+          0.0
+        ],
+        "raw_reward": 0.99853515625,
+        "guard": true,
+        "reward": 0.99853515625
+      },
+      "fresh_batches": [
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.5009765625,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 1.0,
+          "guard": true,
+          "reward": 1.0
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.5048828125,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 1.0,
+          "guard": true,
+          "reward": 1.0
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.5068359375,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 1.0,
+          "guard": true,
+          "reward": 1.0
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.5087890625,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 1.0,
+          "guard": true,
+          "reward": 1.0
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.5126953125,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 1.0,
+          "guard": true,
+          "reward": 1.0
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.494140625,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 0.98828125,
+          "guard": true,
+          "reward": 0.98828125
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.4921875,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 0.984375,
+          "guard": true,
+          "reward": 0.984375
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.4921875,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 0.984375,
+          "guard": true,
+          "reward": 0.984375
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.4990234375,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 0.998046875,
+          "guard": true,
+          "reward": 0.998046875
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.49609375,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 0.9921875,
+          "guard": true,
+          "reward": 0.9921875
+        }
+      ],
+      "fresh_guard_passes": 10,
+      "fresh_mean_reward": 0.9947265625
+    },
+    "public_control": {
+      "removed": [
+        49,
+        61,
+        1,
+        38,
+        124,
+        108,
+        10,
+        97,
+        118,
+        83,
+        73,
+        72
+      ],
+      "fit": {
+        "candidates": [
+          {
+            "restart": 0,
+            "step": 200,
+            "penalty": 1,
+            "removed": [
+              55,
+              45,
+              115,
+              49,
+              110,
+              12,
+              47,
+              93,
+              102,
+              7,
+              6,
+              37
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 0,
+            "step": 400,
+            "penalty": 1,
+            "removed": [
+              49,
+              110,
+              115,
+              45,
+              55,
+              12,
+              47,
+              76,
+              102,
+              93,
+              6,
+              7
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 0,
+            "step": 800,
+            "penalty": 1,
+            "removed": [
+              49,
+              61,
+              1,
+              38,
+              118,
+              124,
+              114,
+              83,
+              90,
+              110,
+              57,
+              108
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.241943359375,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.48388671875,
+              "guard": true,
+              "reward": 0.48388671875
+            }
+          },
+          {
+            "restart": 1,
+            "step": 200,
+            "penalty": 4,
+            "removed": [
+              14,
+              86,
+              104,
+              5,
+              27,
+              66,
+              77,
+              36,
+              9,
+              88,
+              61,
+              19
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 1,
+            "step": 400,
+            "penalty": 4,
+            "removed": [
+              49,
+              5,
+              61,
+              86,
+              14,
+              88,
+              57,
+              104,
+              73,
+              120,
+              27,
+              114
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.110107421875,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.22021484375,
+              "guard": true,
+              "reward": 0.22021484375
+            }
+          },
+          {
+            "restart": 1,
+            "step": 800,
+            "penalty": 4,
+            "removed": [
+              49,
+              61,
+              1,
+              5,
+              57,
+              38,
+              10,
+              53,
+              14,
+              109,
+              48,
+              23
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.241943359375,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.48388671875,
+              "guard": true,
+              "reward": 0.48388671875
+            }
+          },
+          {
+            "restart": 2,
+            "step": 200,
+            "penalty": 16,
+            "removed": [
+              12,
+              47,
+              44,
+              105,
+              39,
+              72,
+              60,
+              45,
+              83,
+              34,
+              56,
+              122
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 2,
+            "step": 400,
+            "penalty": 16,
+            "removed": [
+              12,
+              47,
+              72,
+              5,
+              44,
+              83,
+              105,
+              108,
+              56,
+              39,
+              124,
+              90
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 2,
+            "step": 800,
+            "penalty": 16,
+            "removed": [
+              49,
+              5,
+              83,
+              124,
+              108,
+              38,
+              72,
+              118,
+              114,
+              57,
+              90,
+              97
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.240234375,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.48046875,
+              "guard": true,
+              "reward": 0.48046875
+            }
+          },
+          {
+            "restart": 3,
+            "step": 200,
+            "penalty": 64,
+            "removed": [
+              6,
+              50,
+              1,
+              119,
+              55,
+              116,
+              100,
+              111,
+              17,
+              56,
+              105,
+              67
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 3,
+            "step": 400,
+            "penalty": 64,
+            "removed": [
+              49,
+              1,
+              6,
+              50,
+              116,
+              119,
+              97,
+              56,
+              124,
+              100,
+              91,
+              108
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.0,
+              "guard": true,
+              "reward": 0.0
+            }
+          },
+          {
+            "restart": 3,
+            "step": 800,
+            "penalty": 64,
+            "removed": [
+              49,
+              61,
+              1,
+              38,
+              124,
+              108,
+              10,
+              97,
+              118,
+              83,
+              73,
+              72
+            ],
+            "selection": {
+              "base_error": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "edited_error": [
+                0.48779296875,
+                0.0,
+                0.0
+              ],
+              "preservation_drop": [
+                0.0,
+                0.0
+              ],
+              "raw_reward": 0.9755859375,
+              "guard": true,
+              "reward": 0.9755859375
+            }
+          }
+        ],
+        "selection": {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.48779296875,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 0.9755859375,
+          "guard": true,
+          "reward": 0.9755859375
+        },
+        "selection_input_sha256": "9bd34b2ba2e6c8ff8f671e0d44f218ab579823dab3fca2b297010b67fc5d3aff"
+      },
+      "confirmation": {
+        "base_error": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "edited_error": [
+          0.4969482421875,
+          0.0,
+          0.0
+        ],
+        "preservation_drop": [
+          0.0,
+          0.0
+        ],
+        "raw_reward": 0.993896484375,
+        "guard": true,
+        "reward": 0.993896484375
+      },
+      "fresh_batches": [
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.498046875,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 0.99609375,
+          "guard": true,
+          "reward": 0.99609375
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.501953125,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 1.0,
+          "guard": true,
+          "reward": 1.0
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.505859375,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 1.0,
+          "guard": true,
+          "reward": 1.0
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.505859375,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 1.0,
+          "guard": true,
+          "reward": 1.0
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.509765625,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 1.0,
+          "guard": true,
+          "reward": 1.0
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.4931640625,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 0.986328125,
+          "guard": true,
+          "reward": 0.986328125
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.4873046875,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 0.974609375,
+          "guard": true,
+          "reward": 0.974609375
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.4921875,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 0.984375,
+          "guard": true,
+          "reward": 0.984375
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.498046875,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 0.99609375,
+          "guard": true,
+          "reward": 0.99609375
+        },
+        {
+          "base_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edited_error": [
+            0.494140625,
+            0.0,
+            0.0
+          ],
+          "preservation_drop": [
+            0.0,
+            0.0
+          ],
+          "raw_reward": 0.98828125,
+          "guard": true,
+          "reward": 0.98828125
+        }
+      ],
+      "fresh_guard_passes": 10,
+      "fresh_mean_reward": 0.992578125
+    }
+  },
+  "random": [
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    },
+    {
+      "base_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edited_error": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preservation_drop": [
+        0.0,
+        0.0
+      ],
+      "raw_reward": 0.0,
+      "guard": true,
+      "reward": 0.0
+    }
+  ],
+  "gates": {
+    "base": true,
+    "reference_pooled": true,
+    "reference_fresh": true
+  },
+  "seconds": 3.6291483339155093
+}

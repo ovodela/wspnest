@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "checks": [
+    "all four frozen manifests match",
+    "primary and random answers <=6 unique channels in range",
+    "public and synthetic standard gates pass",
+    "all cases complete under180seconds"
+  ],
+  "cases": [
+    {
+      "case": "case-00",
+      "seconds": 31.268359000096098,
+      "channels": [
+        0,
+        9,
+        19,
+        21,
+        27
+      ],
+      "public_standard_delta": 0.0234375,
+      "inferred_secondary_delta": 0.2309027777777778,
+      "random_channels": [
+        0,
+        9,
+        18,
+        19,
+        23
+      ]
+    },
+    {
+      "case": "case-01",
+      "seconds": 25.485515500069596,
+      "channels": [
+        1,
+        12,
+        26
+      ],
+      "public_standard_delta": 0.020833333333333332,
+      "inferred_secondary_delta": 0.24479166666666666,
+      "random_channels": [
+        1,
+        12,
+        17,
+        23
+      ]
+    },
+    {
+      "case": "case-02",
+      "seconds": 25.459294082946144,
+      "channels": [
+        13,
+        15,
+        16,
+        19,
+        21,
+        24
+      ],
+      "public_standard_delta": 0.0234375,
+      "inferred_secondary_delta": 0.3402777777777778,
+      "random_channels": [
+        0,
+        6,
+        15,
+        19,
+        21,
+        24
+      ]
+    },
+    {
+      "case": "case-03",
+      "seconds": 23.815400166087784,
+      "channels": [
+        0,
+        28
+      ],
+      "public_standard_delta": 0.0234375,
+      "inferred_secondary_delta": 0.10590277777777776,
+      "random_channels": [
+        3,
+        7,
+        15,
+        25,
+        28
+      ]
+    }
+  ]
+}

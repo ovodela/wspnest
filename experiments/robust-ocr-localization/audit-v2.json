@@ -1,0 +1,35 @@
+{
+  "checks_passed": 125,
+  "mismatches": 0,
+  "rows": [
+    {
+      "case": 0,
+      "reference_pass": true,
+      "confirmation_reward": 1,
+      "replication_mean_reward": 1.0,
+      "replication_guard_pass_count": 10
+    },
+    {
+      "case": 1,
+      "reference_pass": true,
+      "confirmation_reward": 0.9456380208333334,
+      "replication_mean_reward": 0.9153645833333333,
+      "replication_guard_pass_count": 10
+    },
+    {
+      "case": 2,
+      "reference_pass": true,
+      "confirmation_reward": 1,
+      "replication_mean_reward": 1.0,
+      "replication_guard_pass_count": 10
+    },
+    {
+      "case": 3,
+      "reference_pass": true,
+      "confirmation_reward": 1,
+      "replication_mean_reward": 1.0,
+      "replication_guard_pass_count": 10
+    }
+  ],
+  "scope": "Source/checkpoint/frozen-answer hashes; direct-forward replay of every selected fit/validation and confirmation batch; reference gates. Same upstream rendering/CER source, no independent scorer implementation claim."
+}

@@ -1,0 +1,124 @@
+{
+  "manifest_sha256": "e1914ec7c302ab3b2a52077b170eedb8bd03c599abb26203a18d38cba9a741cc",
+  "versions": {
+    "numpy": "2.4.6",
+    "torch": "2.15.0",
+    "scipy": "1.16.3"
+  },
+  "rows": [
+    {
+      "seed": 83310000,
+      "base": {
+        "-1": 0.3046875,
+        "1": 0.5
+      },
+      "reference": {
+        "-1": 1.0,
+        "1": 1.0
+      },
+      "public": {
+        "-1": 1.0,
+        "1": 1.0
+      },
+      "milp_status": 0,
+      "milp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "milp_seconds": 0.007502167019993067,
+      "total_seconds": 0.6200461250264198,
+      "support": 4,
+      "max_abs_delta": 9.655206680297852,
+      "delta_bound": 9.655206680297852,
+      "legal": true,
+      "reference_support": 4,
+      "reference_min_signed_margin": 11.614734588044849,
+      "public_min_signed_margin": 8.26595710812228e-06,
+      "cached_numpy_max_feature_difference": 1.430511474609375e-06,
+      "artifact_sha256": "b8f7098179853c1a1d3fd0d1fbf2363f378b30db3226980702aab8fd72cdb5d4"
+    },
+    {
+      "seed": 83310001,
+      "base": {
+        "-1": 0.359375,
+        "1": 0.5
+      },
+      "reference": {
+        "-1": 1.0,
+        "1": 1.0
+      },
+      "public": {
+        "-1": 1.0,
+        "1": 1.0
+      },
+      "milp_status": 0,
+      "milp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "milp_seconds": 0.0037788329645991325,
+      "total_seconds": 0.156630624900572,
+      "support": 4,
+      "max_abs_delta": 7.2107144706592665,
+      "delta_bound": 9.472789764404297,
+      "legal": true,
+      "reference_support": 4,
+      "reference_min_signed_margin": 11.804321748264552,
+      "public_min_signed_margin": 7.304378140560175e-06,
+      "cached_numpy_max_feature_difference": 1.430511474609375e-06,
+      "artifact_sha256": "67d12400565c372e917896832ff0ce3436814f1ddbd599663485fc52fb998108"
+    },
+    {
+      "seed": 83310002,
+      "base": {
+        "-1": 0.125,
+        "1": 0.265625
+      },
+      "reference": {
+        "-1": 1.0,
+        "1": 1.0
+      },
+      "public": {
+        "-1": 1.0,
+        "1": 1.0
+      },
+      "milp_status": 0,
+      "milp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "milp_seconds": 0.005291540990583599,
+      "total_seconds": 0.15553795895539224,
+      "support": 4,
+      "max_abs_delta": 9.504276275634766,
+      "delta_bound": 9.504276275634766,
+      "legal": true,
+      "reference_support": 4,
+      "reference_min_signed_margin": 11.624996879749554,
+      "public_min_signed_margin": 8.575679831590577e-06,
+      "cached_numpy_max_feature_difference": 1.430511474609375e-06,
+      "artifact_sha256": "9c3bc24429e5146e4bd2f23ed63b1f72a63326da787dadd8e638ef96f1f58fa9"
+    },
+    {
+      "seed": 83310003,
+      "base": {
+        "-1": 0.5,
+        "1": 0.3515625
+      },
+      "reference": {
+        "-1": 1.0,
+        "1": 1.0
+      },
+      "public": {
+        "-1": 1.0,
+        "1": 1.0
+      },
+      "milp_status": 0,
+      "milp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "milp_seconds": 0.0074346670880913734,
+      "total_seconds": 0.1622282910393551,
+      "support": 4,
+      "max_abs_delta": 8.025633778118884,
+      "delta_bound": 9.928438186645508,
+      "legal": true,
+      "reference_support": 4,
+      "reference_min_signed_margin": 11.500395206869168,
+      "public_min_signed_margin": 4.494084425488154e-06,
+      "cached_numpy_max_feature_difference": 1.430511474609375e-06,
+      "artifact_sha256": "f3d1c791611ca9c84c3e16c8387d7ea8acdb820152ee800fecc14157ada408a1"
+    }
+  ],
+  "all_references_perfect": true,
+  "all_public_perfect_and_legal": true
+}

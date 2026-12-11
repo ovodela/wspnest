@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "status": "predeclared before inversion or ablation search",
+  "public_root": "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/robust-ocr-localization-v1/public",
+  "cases": ["case-00", "case-01", "case-02", "case-03"],
+  "seeds": [10301, 10302, 10303, 10304],
+  "threads": 1,
+  "runtime_target_seconds_per_case": 180,
+  "algorithm": "128 independent binary glyph starts per character; 160 rounds of constrained random bit and swap hill climbing, maximizing central character logit margin with a peripheral blank term. Enforce 11..18 ink pixels and Hamming distance >=8 from every standard glyph. Keep 16 diverse candidates per class. Render 96 inferred-secondary and 64 extra standard lines with public rendering law. Beam search width 8 over <=6 channels, constrained to <=.026 public standard CER increase and <=.035 synthetic standard increase, maximizing inferred-secondary CER increase with a small central-margin tiebreaker. Evaluate a separate 64-line random-stroke pseudo-label consistency control using the same beam search. Fixed budget and seeds apply to all four cases; no hidden grading until every answer is frozen.",
+  "input_access": "Only public case model.npz, standard.npy, standard_text.json, standard_glyphs.npy and own solver files. No hidden source, font seeds, reference answers, prior native outputs, APIs or native models.",
+  "scope_deviation": "Before protocol creation an accidental broad filename-only listing in wspnest exposed other experiment filenames. No file contents outside public inputs or own solver files were opened. Parent notified immediately.",
+  "fallback": "If the conservative gate has no nonempty feasible intervention, choose empty ablation. If time budget approaches 180 seconds, finish the current search depth and freeze the best completed feasible answer."
+}
