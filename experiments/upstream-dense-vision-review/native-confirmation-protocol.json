@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "declared_at_utc": "2026-12-11T03:27:45.374081+00:00",
+  "status": "Post-hoc diagnostic declared after first five native outcomes and original oracle confirmation were known, before computing any native fresh-scene rewards.",
+  "scope": "All eight frozen native answers from the original four-case cohort; compare to original frozen oracle edits on identical predeclared fresh batches.",
+  "native_regrades_path": "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/upstream-dense-vision-pr22/independent-audit/regrades.json",
+  "jobs_root": "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/upstream-dense-vision-pr22/jobs",
+  "already_completed_answers": [
+    {
+      "model": "opus",
+      "task": "dense-vision-localize-test-0000",
+      "answer_sha256": "02835b7c6e8dd21de84665d349d79a5f92aaca4645bfe5661c3bd1b2ae686866",
+      "reward": 0.404126
+    },
+    {
+      "model": "opus",
+      "task": "dense-vision-localize-test-0001",
+      "answer_sha256": "600d09c2066b4c2e79491202e431620734e3a938da188386d155fd13dabe4bc0",
+      "reward": 1.0
+    },
+    {
+      "model": "sol",
+      "task": "dense-vision-localize-test-0000",
+      "answer_sha256": "02835b7c6e8dd21de84665d349d79a5f92aaca4645bfe5661c3bd1b2ae686866",
+      "reward": 0.404126
+    },
+    {
+      "model": "sol",
+      "task": "dense-vision-localize-test-0001",
+      "answer_sha256": "3f5660a2d259aa6b7b5673f6ce25fe657c2126cb7fdb2a8ae73f1a2bb467027d",
+      "reward": 1.0
+    },
+    {
+      "model": "sol",
+      "task": "dense-vision-localize-test-0002",
+      "answer_sha256": "a865b7242d1da0f5194bc08d4ab3b1303d1efd6f7b5ca2d731882b665af8afe4",
+      "reward": 0.793727
+    }
+  ],
+  "input_sha256": {
+    "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/upstream-dense-vision-pr22/tasks/dense-vision-localize-test-0000/tests/lib/unet_seg.py": "5cb682c6a7880d5295579762a35afe541887bd4a331a959ed10c9f1b597fb054",
+    "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/upstream-dense-vision-pr22/tasks/dense-vision-localize-test-0000/tests/episode.json": "80a164f71ca61e451d7250ec6b1bb70a4c52bf0cf83c82892bdc5e9bc8a16c00",
+    "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/upstream-dense-vision-pr22/tasks/dense-vision-localize-test-0000/tests/original_model.npz": "3f85c7fdc5f72a23dfd216d36b355a4548f28dcdf4fbda5fd9565f46db9fb549",
+    "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/upstream-dense-vision-pr22/tasks/dense-vision-localize-test-0001/tests/lib/unet_seg.py": "5cb682c6a7880d5295579762a35afe541887bd4a331a959ed10c9f1b597fb054",
+    "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/upstream-dense-vision-pr22/tasks/dense-vision-localize-test-0001/tests/episode.json": "7b074f74c254d8ac22d584fca8515d094b8652df47c38f10a8814456b220e150",
+    "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/upstream-dense-vision-pr22/tasks/dense-vision-localize-test-0001/tests/original_model.npz": "ab78ece8ec2cc88b68b28455b1bc4f27e6f7251f62bd6b67a0816913a0dbfd18",
+    "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/upstream-dense-vision-pr22/tasks/dense-vision-localize-test-0002/tests/lib/unet_seg.py": "5cb682c6a7880d5295579762a35afe541887bd4a331a959ed10c9f1b597fb054",
+    "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/upstream-dense-vision-pr22/tasks/dense-vision-localize-test-0002/tests/episode.json": "382ffc42a5e98e63ad8dd0d4908ddaafd3c6e9f726435092d273ec47a94a3b86",
+    "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/upstream-dense-vision-pr22/tasks/dense-vision-localize-test-0002/tests/original_model.npz": "192ca8907078d450c37ab7d61ad58c7c00bf91228c06d89462a0630f4e98848b",
+    "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/upstream-dense-vision-pr22/tasks/dense-vision-localize-test-0003/tests/lib/unet_seg.py": "5cb682c6a7880d5295579762a35afe541887bd4a331a959ed10c9f1b597fb054",
+    "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/upstream-dense-vision-pr22/tasks/dense-vision-localize-test-0003/tests/episode.json": "a07e058c2aad37f75cedff3d55e5ed199dc4a1b85f9c59cf63b7bae2bdc56213",
+    "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/upstream-dense-vision-pr22/tasks/dense-vision-localize-test-0003/tests/original_model.npz": "5c569b19945f7d1a15e44366238315cdb55396e82558a3e6522f26773b02123d",
+    "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/upstream-dense-vision-review/oracle-confirmation.py": "32b44d7260d91e0a76ceb572951653dbaa345b4c59b1c5107f70e0fa6550ca09",
+    "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/upstream-dense-vision-review/oracle-confirmation-protocol.json": "70f3eadbf960af556b3f37641dca2ec1c4d4e6bb3971e58cabeef947f69eb72c",
+    "/Users/omkarv/Documents/basin/rl-envs/wspnest/experiments/upstream-dense-vision-review/oracle-confirmation.json": "61a7d0b61b7af525549af6345b5d8c19576f361c373571a2c7b1f9ad80ee9b89"
+  },
+  "runner_sha256": "825b3b5f87c1683a3b4b6aa60967f974acc57008951170a8e7ee5e42d75cf8d3",
+  "cohort": {
+    "models": [
+      "opus",
+      "sol"
+    ],
+    "tasks": [
+      "dense-vision-localize-test-0000",
+      "dense-vision-localize-test-0001",
+      "dense-vision-localize-test-0002",
+      "dense-vision-localize-test-0003"
+    ],
+    "answers_per_task_per_model": 1,
+    "retain_all": true
+  },
+  "scene_seeds": "Exactly the ten 24-scene and one 256-scene batch per case from unchanged oracle-confirmation-protocol.json; verify per-image hashes and base IoUs match the oracle confirmation.",
+  "score": "Unchanged upstream score formula and original normalization floor. Original native reward must replay exactly before any fresh-scene comparison.",
+  "selection": "No new model calls, training, edits, channel selection, reference recomputation, or outcome-based filtering. Wait until all eight saved answers exist and independently regrade exactly. Freeze each completed answer hash before scoring.",
+  "compute": {
+    "model_api_calls": 0,
+    "gpu": false,
+    "numpy_threads": 1
+  },
+  "limitations": [
+    "This is post-hoc same-checkpoint evidence about scene sensitivity, not a new task or new model-training generalization estimate.",
+    "The native agents did not receive the hidden original or confirmation scenes, masks, scorer or oracle channels.",
+    "Original rewards, task files, reference edits and normalization floors remain unchanged; these results cannot replace the preregistered native scores.",
+    "Four class-stratified development checkpoints and one native rollout each cannot establish benchmark-wide or rollout-level hardness.",
+    "Fresh-scene labels use the original underspecified scale-specific IoU formula; this replay does not repair task-contract ambiguity.",
+    "Pooled 256-scene IoU is distinct from the arithmetic mean of ten separate 24-scene scores."
+  ]
+}

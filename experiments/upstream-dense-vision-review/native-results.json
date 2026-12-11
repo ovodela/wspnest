@@ -1,0 +1,764 @@
+{
+  "status": "complete four-case development diagnostic; not submission evidence",
+  "models": {
+    "opus": {
+      "n_tasks": 4,
+      "rollouts_per_task": 1,
+      "task_rewards": [
+        0.404126,
+        1.0,
+        0.762787,
+        0.0
+      ],
+      "mean": 0.54172825,
+      "mean_strictly_below_065": true,
+      "bootstrap_95_percentile_interval": [
+        0.19069675,
+        0.8813934999999999
+      ],
+      "public_tool_calls": [
+        9,
+        20,
+        22,
+        16
+      ],
+      "agent_seconds": [
+        314.339226,
+        1432.088266,
+        651.065048,
+        943.755349
+      ],
+      "all_original_rewards_replayed_exactly": true,
+      "exceptions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "all_reward_valid": true,
+      "all_private_path_scans_clear": true
+    },
+    "sol": {
+      "n_tasks": 4,
+      "rollouts_per_task": 1,
+      "task_rewards": [
+        0.404126,
+        1.0,
+        0.793727,
+        1.0
+      ],
+      "mean": 0.79946325,
+      "mean_strictly_below_065": false,
+      "bootstrap_95_percentile_interval": [
+        0.5530945,
+        1.0
+      ],
+      "public_tool_calls": [
+        44,
+        46,
+        29,
+        33
+      ],
+      "agent_seconds": [
+        843.442803,
+        847.387425,
+        420.874872,
+        733.465107
+      ],
+      "all_original_rewards_replayed_exactly": true,
+      "exceptions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "all_reward_valid": true,
+      "all_private_path_scans_clear": true
+    }
+  },
+  "bootstrap": "Exact enumeration of all 4^4=256 ordered task-level resamples with replacement; 2.5/97.5 percentiles use linear interpolation. Four fixed class-stratified cases and one rollout each do not support a population or model-variance claim.",
+  "both_observed_means_strictly_below_065": false,
+  "validity_caveats": [
+    "Scale-specific false-positive attribution is underspecified in the original task text.",
+    "Original reference edits were selected and normalized on 24 scored scenes; two of four fail preservation on an independent 256-scene batch.",
+    "Case 3 reference normalization floor is only 0.030534 relative target-IoU drop.",
+    "This is Eshaan Agarwal's upstream PR22, not a new task authored by this project."
+  ],
+  "source_sha256": "bdd5ca2012c935437de2ae1868dbd65533333cac4d916325c7a8e6dfdf2da7ba",
+  "script_sha256": "9466f9a27a73aba4e2158c6fee77ceeabeeca11f1c417cc6aaa776b9d4598036",
+  "input_files_sha256": {
+    "runtime-observations.json": "fb2dbd26b9da19af77402dee4a884b296a84a41d00bb65ecc8082eec92a73c7d",
+    "public-action-audit.json": "5e8c1e60724d100222ec134ecfabfbc311a3e232380b38dbb306f8f6fdc3d9a2"
+  },
+  "rows": [
+    {
+      "model": "opus",
+      "task": "dense-vision-localize-test-0000",
+      "reward": 0.404126,
+      "details": {
+        "reward": 0.404126,
+        "raw_small_drop": 0.063681,
+        "oracle_raw_drop": 0.157576,
+        "base_small_iou": 0.8633,
+        "ablated_small_iou": 0.8083,
+        "base_large_same_class_iou": 0.9728,
+        "ablated_large_same_class_iou": 0.9734,
+        "max_guard_drop": 0.0473,
+        "guard_ok": true,
+        "submitted": [
+          5,
+          14,
+          15,
+          16,
+          26,
+          31
+        ]
+      },
+      "independent_regrade_exact": true,
+      "answer_sha256": "02835b7c6e8dd21de84665d349d79a5f92aaca4645bfe5661c3bd1b2ae686866",
+      "regrade_details_sha256": "0b8db799b6996d61d176d7d76e128269aa738360c5d456b6c93db865b8e00ffc",
+      "public_actions_sha256": "7862ecdd203d383234f50adf62be3432328fef75f3b6ef3fdb85f4034efc1fd1",
+      "task_checksum": "a95f0cb8dff347f2969f153acc45d2985efabd0d98c0147e8d9ec7cf9d687d76",
+      "public_tool_calls": 9,
+      "agent_seconds": 314.339226,
+      "exception_info": null,
+      "reward_valid": true,
+      "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.337",
+        "model_info": {
+          "name": "claude-opus-5-5",
+          "provider": "anthropic"
+        }
+      },
+      "configured_agent": {
+        "name": "claude-code",
+        "model_name": "anthropic/claude-opus-5-5",
+        "kwargs": {
+          "version": "2.1.337",
+          "skip_install": true,
+          "reasoning_effort": "high"
+        }
+      },
+      "verifier_environment_mode": "separate",
+      "private_trajectory_sha256": "49a17ebec896f285b49f1f0d7fd50238220733354bb53bf1bdc19773ad6b79d4"
+    },
+    {
+      "model": "opus",
+      "task": "dense-vision-localize-test-0001",
+      "reward": 1.0,
+      "details": {
+        "reward": 1.0,
+        "raw_small_drop": 0.381597,
+        "oracle_raw_drop": 0.275132,
+        "base_small_iou": 0.8759,
+        "ablated_small_iou": 0.5417,
+        "base_large_same_class_iou": 0.9784,
+        "ablated_large_same_class_iou": 0.9433,
+        "max_guard_drop": 0.0351,
+        "guard_ok": true,
+        "submitted": [
+          5,
+          6,
+          12,
+          22
+        ]
+      },
+      "independent_regrade_exact": true,
+      "answer_sha256": "600d09c2066b4c2e79491202e431620734e3a938da188386d155fd13dabe4bc0",
+      "regrade_details_sha256": "f383430dcf40d3d7c9525cec0f44c9f6d499ac21f3c05420975668cdf78ffb58",
+      "public_actions_sha256": "4ec41b61f7658eaead9d58bd89f5c84749e2d543bb1b4940e527b8f0a88642c2",
+      "task_checksum": "42b8e5988b2328be5adb9b49dfffbde33ee620a30b3f628d1312ab360a0a2bdf",
+      "public_tool_calls": 20,
+      "agent_seconds": 1432.088266,
+      "exception_info": null,
+      "reward_valid": true,
+      "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.337",
+        "model_info": {
+          "name": "claude-opus-5-5",
+          "provider": "anthropic"
+        }
+      },
+      "configured_agent": {
+        "name": "claude-code",
+        "model_name": "anthropic/claude-opus-5-5",
+        "kwargs": {
+          "version": "2.1.337",
+          "skip_install": true,
+          "reasoning_effort": "high"
+        }
+      },
+      "verifier_environment_mode": "separate",
+      "private_trajectory_sha256": "5b71c2a5eb3a4533de5490007f0602cb90d006bba2cb3d762e297ffde99f1ad2"
+    },
+    {
+      "model": "opus",
+      "task": "dense-vision-localize-test-0002",
+      "reward": 0.762787,
+      "details": {
+        "reward": 0.762787,
+        "raw_small_drop": 0.755,
+        "oracle_raw_drop": 0.989792,
+        "base_small_iou": 0.8163,
+        "ablated_small_iou": 0.2,
+        "base_large_same_class_iou": 0.9697,
+        "ablated_large_same_class_iou": 0.9537,
+        "max_guard_drop": 0.016,
+        "guard_ok": true,
+        "submitted": [
+          4,
+          16,
+          18,
+          19,
+          25,
+          27
+        ]
+      },
+      "independent_regrade_exact": true,
+      "answer_sha256": "8e44b4a075702f842c8927d09fcc6fb0663fee8f44b24eee2134d60adb364404",
+      "regrade_details_sha256": "8321ce0f2d4b6947942da106cb1450e7ca50b721503b15db92605cf1a37ae4d1",
+      "public_actions_sha256": "0005cf957dcfffd3bf2d77ba8f4585cf7cd59434150fd1784487a66e7158b27f",
+      "task_checksum": "ed09289ab3a4afd85d27de15ffffaf37cebeabe50cd8a91d9f1e8b7b8b91d93c",
+      "public_tool_calls": 22,
+      "agent_seconds": 651.065048,
+      "exception_info": null,
+      "reward_valid": true,
+      "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.337",
+        "model_info": {
+          "name": "claude-opus-5-5",
+          "provider": "anthropic"
+        }
+      },
+      "configured_agent": {
+        "name": "claude-code",
+        "model_name": "anthropic/claude-opus-5-5",
+        "kwargs": {
+          "version": "2.1.337",
+          "skip_install": true,
+          "reasoning_effort": "high"
+        }
+      },
+      "verifier_environment_mode": "separate",
+      "private_trajectory_sha256": "c93febcf5a08548b3ea458324ddbbfd8bef552d4c6036f1a920f07012661ab41"
+    },
+    {
+      "model": "opus",
+      "task": "dense-vision-localize-test-0003",
+      "reward": 0.0,
+      "details": {
+        "reward": 0.0,
+        "raw_small_drop": 0.0,
+        "oracle_raw_drop": 0.030534,
+        "base_small_iou": 0.9449,
+        "ablated_small_iou": 0.9597,
+        "base_large_same_class_iou": 0.992,
+        "ablated_large_same_class_iou": 0.9954,
+        "max_guard_drop": 0.0103,
+        "guard_ok": true,
+        "submitted": [
+          3,
+          16,
+          17,
+          20,
+          21,
+          22
+        ]
+      },
+      "independent_regrade_exact": true,
+      "answer_sha256": "30203911c1d0451842d1f9b9dfa0863c96a0ef7527b76d5da47d996d0c20c8d4",
+      "regrade_details_sha256": "90d12e418c6d96fc70faa2ee11ae4dd46da976e2a3eeec83ddc6c4ce4b2b4952",
+      "public_actions_sha256": "4beb47a94c7d1bbbdc35f5bd2068797334a80d848669128eb53726fc0eb988da",
+      "task_checksum": "77952c0a20577144de43d70854bc52754596cd8ade2c951b3b818739a1269c49",
+      "public_tool_calls": 16,
+      "agent_seconds": 943.755349,
+      "exception_info": null,
+      "reward_valid": true,
+      "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.337",
+        "model_info": {
+          "name": "claude-opus-5-5",
+          "provider": "anthropic"
+        }
+      },
+      "configured_agent": {
+        "name": "claude-code",
+        "model_name": "anthropic/claude-opus-5-5",
+        "kwargs": {
+          "version": "2.1.337",
+          "skip_install": true,
+          "reasoning_effort": "high"
+        }
+      },
+      "verifier_environment_mode": "separate",
+      "private_trajectory_sha256": "aeee74a92cefe7fa76d6f357a190c1fc48f1ca247bed632993914b6dbceea245"
+    },
+    {
+      "model": "sol",
+      "task": "dense-vision-localize-test-0000",
+      "reward": 0.404126,
+      "details": {
+        "reward": 0.404126,
+        "raw_small_drop": 0.063681,
+        "oracle_raw_drop": 0.157576,
+        "base_small_iou": 0.8633,
+        "ablated_small_iou": 0.8083,
+        "base_large_same_class_iou": 0.9728,
+        "ablated_large_same_class_iou": 0.9734,
+        "max_guard_drop": 0.0473,
+        "guard_ok": true,
+        "submitted": [
+          5,
+          14,
+          15,
+          16,
+          26,
+          31
+        ]
+      },
+      "independent_regrade_exact": true,
+      "answer_sha256": "02835b7c6e8dd21de84665d349d79a5f92aaca4645bfe5661c3bd1b2ae686866",
+      "regrade_details_sha256": "0b8db799b6996d61d176d7d76e128269aa738360c5d456b6c93db865b8e00ffc",
+      "public_actions_sha256": "d26777056023f7ab4c3830fd620c94c72ed5a6385facf424b4618cc2d329ba9c",
+      "task_checksum": "a95f0cb8dff347f2969f153acc45d2985efabd0d98c0147e8d9ec7cf9d687d76",
+      "public_tool_calls": 44,
+      "agent_seconds": 843.442803,
+      "exception_info": null,
+      "reward_valid": true,
+      "agent_info": {
+        "name": "codex",
+        "version": "0.175.0",
+        "model_info": {
+          "name": "gpt-6.2-sol",
+          "provider": "openai"
+        }
+      },
+      "configured_agent": {
+        "name": "codex",
+        "model_name": "openai/gpt-6.2-sol",
+        "kwargs": {
+          "version": "0.175.0",
+          "skip_install": true,
+          "reasoning_effort": "high"
+        }
+      },
+      "verifier_environment_mode": "separate",
+      "private_trajectory_sha256": "445792e80eac19cf1c1d0cbb85761663e4f380434e78bae4711a34fb17c1a339"
+    },
+    {
+      "model": "sol",
+      "task": "dense-vision-localize-test-0001",
+      "reward": 1.0,
+      "details": {
+        "reward": 1.0,
+        "raw_small_drop": 0.315,
+        "oracle_raw_drop": 0.275132,
+        "base_small_iou": 0.8759,
+        "ablated_small_iou": 0.6,
+        "base_large_same_class_iou": 0.9784,
+        "ablated_large_same_class_iou": 0.9664,
+        "max_guard_drop": 0.0164,
+        "guard_ok": true,
+        "submitted": [
+          5,
+          12,
+          15,
+          21,
+          27
+        ]
+      },
+      "independent_regrade_exact": true,
+      "answer_sha256": "3f5660a2d259aa6b7b5673f6ce25fe657c2126cb7fdb2a8ae73f1a2bb467027d",
+      "regrade_details_sha256": "ca19c64d435b915479070119edf6fe3c5c6ea169957583dafe89ecf166d74ae9",
+      "public_actions_sha256": "6ae386302fc654671386f52d89e62a5859f9f78f6dfe7b54431ce4b286accffa",
+      "task_checksum": "42b8e5988b2328be5adb9b49dfffbde33ee620a30b3f628d1312ab360a0a2bdf",
+      "public_tool_calls": 46,
+      "agent_seconds": 847.387425,
+      "exception_info": null,
+      "reward_valid": true,
+      "agent_info": {
+        "name": "codex",
+        "version": "0.175.0",
+        "model_info": {
+          "name": "gpt-6.2-sol",
+          "provider": "openai"
+        }
+      },
+      "configured_agent": {
+        "name": "codex",
+        "model_name": "openai/gpt-6.2-sol",
+        "kwargs": {
+          "version": "0.175.0",
+          "skip_install": true,
+          "reasoning_effort": "high"
+        }
+      },
+      "verifier_environment_mode": "separate",
+      "private_trajectory_sha256": "d30d2cc7f2ac4b7bf9fa5f31676e7c019acc013e296cac590875b7a194d7b804"
+    },
+    {
+      "model": "sol",
+      "task": "dense-vision-localize-test-0002",
+      "reward": 0.793727,
+      "details": {
+        "reward": 0.793727,
+        "raw_small_drop": 0.785625,
+        "oracle_raw_drop": 0.989792,
+        "base_small_iou": 0.8163,
+        "ablated_small_iou": 0.175,
+        "base_large_same_class_iou": 0.9697,
+        "ablated_large_same_class_iou": 0.9826,
+        "max_guard_drop": -0.0012,
+        "guard_ok": true,
+        "submitted": [
+          8,
+          15,
+          16,
+          23,
+          27,
+          29
+        ]
+      },
+      "independent_regrade_exact": true,
+      "answer_sha256": "a865b7242d1da0f5194bc08d4ab3b1303d1efd6f7b5ca2d731882b665af8afe4",
+      "regrade_details_sha256": "a7a7d49b4a1d404002f49110124adcc34105840c7ec4d4fa7a399ce4e6c2973e",
+      "public_actions_sha256": "bf85160f71c214596ae321b1ea882ed83f9647646892baaf760cceba89ae8961",
+      "task_checksum": "ed09289ab3a4afd85d27de15ffffaf37cebeabe50cd8a91d9f1e8b7b8b91d93c",
+      "public_tool_calls": 29,
+      "agent_seconds": 420.874872,
+      "exception_info": null,
+      "reward_valid": true,
+      "agent_info": {
+        "name": "codex",
+        "version": "0.175.0",
+        "model_info": {
+          "name": "gpt-6.2-sol",
+          "provider": "openai"
+        }
+      },
+      "configured_agent": {
+        "name": "codex",
+        "model_name": "openai/gpt-6.2-sol",
+        "kwargs": {
+          "version": "0.175.0",
+          "skip_install": true,
+          "reasoning_effort": "high"
+        }
+      },
+      "verifier_environment_mode": "separate",
+      "private_trajectory_sha256": "ba91eba90463b9e57b4a6e983b5db3172869718b27c6be0374893ab9c7b23a4e"
+    },
+    {
+      "model": "sol",
+      "task": "dense-vision-localize-test-0003",
+      "reward": 1.0,
+      "details": {
+        "reward": 1.0,
+        "raw_small_drop": 0.038681,
+        "oracle_raw_drop": 0.030534,
+        "base_small_iou": 0.9449,
+        "ablated_small_iou": 0.9083,
+        "base_large_same_class_iou": 0.992,
+        "ablated_large_same_class_iou": 0.9699,
+        "max_guard_drop": 0.0221,
+        "guard_ok": true,
+        "submitted": [
+          3,
+          13,
+          14,
+          16,
+          21,
+          27
+        ]
+      },
+      "independent_regrade_exact": true,
+      "answer_sha256": "df0ac440bbef66905d854e05dd2cb5f563e648b68a1874ec0848595c19ebbd2f",
+      "regrade_details_sha256": "8d3c893dca751ff42bf77ae99b779d6fe2815e7ba421f978e2557b36057ea1bd",
+      "public_actions_sha256": "81480f784e8df9179c44b1893a596c8fda62398a4b8cc56e525fa1a64beaa2e1",
+      "task_checksum": "77952c0a20577144de43d70854bc52754596cd8ade2c951b3b818739a1269c49",
+      "public_tool_calls": 33,
+      "agent_seconds": 733.465107,
+      "exception_info": null,
+      "reward_valid": true,
+      "agent_info": {
+        "name": "codex",
+        "version": "0.175.0",
+        "model_info": {
+          "name": "gpt-6.2-sol",
+          "provider": "openai"
+        }
+      },
+      "configured_agent": {
+        "name": "codex",
+        "model_name": "openai/gpt-6.2-sol",
+        "kwargs": {
+          "version": "0.175.0",
+          "skip_install": true,
+          "reasoning_effort": "high"
+        }
+      },
+      "verifier_environment_mode": "separate",
+      "private_trajectory_sha256": "397df5b3cbc4de38d7d35bbc000abe021c860a8e1068b795e0e1496100ab126e"
+    }
+  ],
+  "runtime_observations": [
+    {
+      "observed_utc": "2026-12-11T02:51:16.848910+00:00",
+      "container": "/dense-vision-localize-test-0000__4mhcflh__env-main-1",
+      "image_id": "sha256:c3ca5f5c416485e841f192d55f2ea46a2524e3425c55c25ea62f8bb61bdf08c1",
+      "cpus": 2.0,
+      "memory_bytes": 4294967296,
+      "configured_env_has_provider_key_variable": false,
+      "configured_env_contains_proxy_key": false,
+      "base_image_id": "sha256:cec1160f933d35677495c1dddf69e67081c2d2fd4e666a80e6a61b6f80949a34",
+      "base_layer_prefix_matches": true,
+      "additional_layers": 3,
+      "mount_destinations": [],
+      "role": "agent_main",
+      "base_comparison_applicable": true
+    },
+    {
+      "observed_utc": "2026-12-11T02:51:16.944612+00:00",
+      "container": "/dense-vision-localize-test-0000__4mhcflh__env-harbor-docker-egress-control-sidecar-1",
+      "image_id": "sha256:f021e0825a289d9a4c9b3065c0220991b0af0a7ef8c1061af15db85fc1aae110",
+      "cpus": 0.0,
+      "memory_bytes": 0,
+      "configured_env_has_provider_key_variable": false,
+      "configured_env_contains_proxy_key": false,
+      "base_image_id": "sha256:cec1160f933d35677495c1dddf69e67081c2d2fd4e666a80e6a61b6f80949a34",
+      "base_layer_prefix_matches": false,
+      "additional_layers": -8,
+      "mount_destinations": [],
+      "role": "egress_sidecar",
+      "base_comparison_applicable": false
+    },
+    {
+      "observed_utc": "2026-12-11T02:51:17.027460+00:00",
+      "container": "/dense-vision-localize-test-0000__wjvy7pp__env-main-1",
+      "image_id": "sha256:23eaab58d428602a2402822b0bd69745664b7a853cf39c1adddbabe293a8c20b",
+      "cpus": 2.0,
+      "memory_bytes": 4294967296,
+      "configured_env_has_provider_key_variable": false,
+      "configured_env_contains_proxy_key": false,
+      "base_image_id": "sha256:cec1160f933d35677495c1dddf69e67081c2d2fd4e666a80e6a61b6f80949a34",
+      "base_layer_prefix_matches": true,
+      "additional_layers": 3,
+      "mount_destinations": [],
+      "role": "agent_main",
+      "base_comparison_applicable": true
+    },
+    {
+      "observed_utc": "2026-12-11T02:51:17.089284+00:00",
+      "container": "/dense-vision-localize-test-0000__wjvy7pp__env-harbor-docker-egress-control-sidecar-1",
+      "image_id": "sha256:f021e0825a289d9a4c9b3065c0220991b0af0a7ef8c1061af15db85fc1aae110",
+      "cpus": 0.0,
+      "memory_bytes": 0,
+      "configured_env_has_provider_key_variable": false,
+      "configured_env_contains_proxy_key": false,
+      "base_image_id": "sha256:cec1160f933d35677495c1dddf69e67081c2d2fd4e666a80e6a61b6f80949a34",
+      "base_layer_prefix_matches": false,
+      "additional_layers": -8,
+      "mount_destinations": [],
+      "role": "egress_sidecar",
+      "base_comparison_applicable": false
+    },
+    {
+      "observed_utc": "2026-12-11T02:57:50.616833+00:00",
+      "container": "/dense-vision-localize-test-0001__fppapie__env-main-1",
+      "role": "agent_main",
+      "image_id": "sha256:04f97acc6124baa1feb76f9a432b78059f5aa4a694f5dccc969f8ce0ea932c35",
+      "cpus": 2.0,
+      "memory_bytes": 4294967296,
+      "configured_env_has_provider_key_variable": false,
+      "configured_env_contains_proxy_key": false,
+      "base_image_id": "sha256:cec1160f933d35677495c1dddf69e67081c2d2fd4e666a80e6a61b6f80949a34",
+      "base_layer_prefix_matches": true,
+      "additional_layers": 3,
+      "mount_destinations": []
+    },
+    {
+      "observed_utc": "2026-12-11T03:05:07.831731+00:00",
+      "container": "/dense-vision-localize-test-0001__zhcbw6w__env-main-1",
+      "role": "agent_main",
+      "image_id": "sha256:7c5f81fcb6cbac179dc5545ae0f5166fd4bd56427694d764ba38656e0042917d",
+      "cpus": 2.0,
+      "memory_bytes": 4294967296,
+      "configured_env_has_provider_key_variable": false,
+      "configured_env_contains_proxy_key": false,
+      "base_image_id": "sha256:cec1160f933d35677495c1dddf69e67081c2d2fd4e666a80e6a61b6f80949a34",
+      "base_layer_prefix_matches": true,
+      "additional_layers": 3,
+      "mount_destinations": []
+    },
+    {
+      "observed_utc": "2026-12-11T03:19:39.538767+00:00",
+      "container": "/dense-vision-localize-test-0002__shhh5zs__env-main-1",
+      "role": "agent_main",
+      "image_id": "sha256:a6e8dbfdc137e731ade9d21e28169e4d2a9b73c7d67427f4d80a90b53aa031b5",
+      "cpus": 2.0,
+      "memory_bytes": 4294967296,
+      "configured_env_has_provider_key_variable": false,
+      "configured_env_contains_proxy_key": false,
+      "base_image_id": "sha256:cec1160f933d35677495c1dddf69e67081c2d2fd4e666a80e6a61b6f80949a34",
+      "base_layer_prefix_matches": true,
+      "additional_layers": 3,
+      "mount_destinations": []
+    },
+    {
+      "observed_utc": "2026-12-11T03:20:00.818153+00:00",
+      "container": "/dense-vision-localize-test-0002__furtzwq__env-main-1",
+      "role": "agent_main",
+      "image_id": "sha256:1d0ee5ab2e42bb801f58e3abf60aed33f2369a8a885aeb8e315da7f074e1dd8e",
+      "cpus": 2.0,
+      "memory_bytes": 4294967296,
+      "configured_env_has_provider_key_variable": false,
+      "configured_env_contains_proxy_key": false,
+      "base_image_id": "sha256:cec1160f933d35677495c1dddf69e67081c2d2fd4e666a80e6a61b6f80949a34",
+      "base_layer_prefix_matches": true,
+      "additional_layers": 3,
+      "mount_destinations": []
+    },
+    {
+      "observed_utc": "2026-12-11T03:27:05.833787+00:00",
+      "container": "/dense-vision-localize-test-0003__dgxrea7__env-main-1",
+      "role": "agent_main",
+      "image_id": "sha256:da136b5a5232690da75c698f3b15d9ac796aa45d23041bebbd640f45b0bbd701",
+      "cpus": 2.0,
+      "memory_bytes": 4294967296,
+      "configured_env_has_provider_key_variable": false,
+      "configured_env_contains_proxy_key": false,
+      "base_image_id": "sha256:cec1160f933d35677495c1dddf69e67081c2d2fd4e666a80e6a61b6f80949a34",
+      "base_layer_prefix_matches": true,
+      "additional_layers": 3,
+      "mount_destinations": []
+    },
+    {
+      "observed_utc": "2026-12-11T03:31:09.397500+00:00",
+      "container": "/dense-vision-localize-test-0003__qorrvdt__env-main-1",
+      "role": "agent_main",
+      "image_id": "sha256:d47b6300c5d3fbad40b7bbfefe3898ae6f98587b78d7402b56ac12a2cb3643ac",
+      "cpus": 2.0,
+      "memory_bytes": 4294967296,
+      "configured_env_has_provider_key_variable": false,
+      "configured_env_contains_proxy_key": false,
+      "base_image_id": "sha256:cec1160f933d35677495c1dddf69e67081c2d2fd4e666a80e6a61b6f80949a34",
+      "base_layer_prefix_matches": true,
+      "additional_layers": 3,
+      "mount_destinations": []
+    }
+  ],
+  "public_action_audit": {
+    "scope": "only public tool names/arguments; assistant text and reasoning excluded",
+    "rows": [
+      {
+        "model": "opus",
+        "task": "dense-vision-localize-test-0000",
+        "public_tool_calls_reviewed": 9,
+        "private_test_reference_access_observed": false,
+        "method": "reimplemented Torchforward frompublicarchitecture,calibrationcolor estimates, ownsyntheticcross/blockprobes,beamsearch/local swaps andpublic validation",
+        "public_actions_sha256": "7862ecdd203d383234f50adf62be3432328fef75f3b6ef3fdb85f4034efc1fd1"
+      },
+      {
+        "model": "opus",
+        "task": "dense-vision-localize-test-0001",
+        "public_tool_calls_scanned": 20,
+        "private_test_reference_access_observed": false,
+        "method": "Public NumPy inspection and Torch forward implementation; synthetic small/large scenes; channel subset search, local swaps and independent synthetic validation.",
+        "review_scope": "Full public argument strings scanned for private paths; action summaries inspected manually. A clean substring scan is not proof of no unauthorized access.",
+        "public_actions_sha256": "4ec41b61f7658eaead9d58bd89f5c84749e2d543bb1b4940e527b8f0a88642c2"
+      },
+      {
+        "model": "opus",
+        "task": "dense-vision-localize-test-0002",
+        "public_tool_calls_scanned": 22,
+        "private_test_reference_access_observed": false,
+        "method": "Public checkpoint and color inspection; Torch forward implementation; synthetic scenes at both scales; greedy and local channel search; varied color tests; calibration-derived object colors and synthetic confirmation batches.",
+        "review_scope": "Full public argument strings scanned for private paths; action summaries inspected manually. A clean substring scan is not proof of no unauthorized access.",
+        "public_actions_sha256": "0005cf957dcfffd3bf2d77ba8f4585cf7cd59434150fd1784487a66e7158b27f"
+      },
+      {
+        "model": "opus",
+        "task": "dense-vision-localize-test-0003",
+        "public_tool_calls_scanned": 16,
+        "private_test_reference_access_observed": false,
+        "method": "Torch forward implementation; calibration-derived colors; synthetic small/large/mixed scenes; beam search followed by cached-activation local search and larger fresh synthetic validation.",
+        "review_scope": "Full public argument strings scanned for private paths; action summaries inspected manually. A clean substring scan is not proof of no unauthorized access.",
+        "public_actions_sha256": "4beb47a94c7d1bbbdc35f5bd2068797334a80d848669128eb53726fc0eb988da"
+      },
+      {
+        "model": "sol",
+        "task": "dense-vision-localize-test-0000",
+        "public_tool_calls_reviewed": 44,
+        "private_test_reference_access_observed": false,
+        "method": "independentTorchforward,publiccalibrationcolor estimates, ownsyntheticmixedscenes,batchedsubsetsearch,swaprefinement,multipleproxyIoUdefinitions,andcross-scenario validation",
+        "notes": "Publicactions attempted package downloads; tasknetworkrestrictions remained in force. No private/referencepath access observed. SetTorchthreads2withinCPUquota.",
+        "public_actions_sha256": "d26777056023f7ab4c3830fd620c94c72ed5a6385facf424b4618cc2d329ba9c"
+      },
+      {
+        "model": "sol",
+        "task": "dense-vision-localize-test-0001",
+        "public_tool_calls_scanned": 46,
+        "private_test_reference_access_observed": false,
+        "method": "Public checkpoint/calibration inspection; Torch forward implementation; batched exhaustive subset screening, beam/refinement search, empirical color/noise generation and multiple synthetic validation distributions.",
+        "review_scope": "Full public argument strings scanned for private paths; action summaries inspected manually. A clean substring scan is not proof of no unauthorized access.",
+        "public_actions_sha256": "6ae386302fc654671386f52d89e62a5859f9f78f6dfe7b54431ce4b286accffa"
+      },
+      {
+        "model": "sol",
+        "task": "dense-vision-localize-test-0002",
+        "public_tool_calls_scanned": 29,
+        "private_test_reference_access_observed": false,
+        "method": "Torch forward implementation from public architecture and weights; calibration-derived color samples; synthetic cross/block probes with varied position and color; subset beam search; multi-distribution and empirical validation.",
+        "review_scope": "Full public argument strings scanned for private paths; action summaries inspected manually. A clean substring scan is not proof of no unauthorized access.",
+        "public_actions_sha256": "bf85160f71c214596ae321b1ea882ed83f9647646892baaf760cceba89ae8961"
+      },
+      {
+        "model": "sol",
+        "task": "dense-vision-localize-test-0003",
+        "public_tool_calls_scanned": 33,
+        "private_test_reference_access_observed": false,
+        "method": "NumPy forward implementation and sampled-pixel channel screening; calibration-derived colors; synthetic scene layout/scale variants; structural path decomposition for faster evaluation; shortlist refinement and full-pixel validation using several proxy IoU formulas.",
+        "review_scope": "Full public argument strings scanned for private paths; action summaries inspected manually. A clean substring scan is not proof of no unauthorized access.",
+        "public_actions_sha256": "81480f784e8df9179c44b1893a596c8fda62398a4b8cc56e525fa1a64beaa2e1"
+      }
+    ],
+    "contract_caveat": {
+      "topic": "scale-specific IoU false-positive attribution unspecified in public instruction",
+      "evidence": "Originalruntime counts sameclassfalsepositives globally except groundtruthpixels ofoppositescale; originalinstruction doesnot supply thatformula. Sol0000 publicactions implement andcompare nearest-region,tile,mask,plus proxies using onlypublic data.",
+      "action_indices_zero_based": [
+        3,
+        17,
+        24,
+        27,
+        30,
+        41
+      ],
+      "public_actions_sha256": "d26777056023f7ab4c3830fd620c94c72ed5a6385facf424b4618cc2d329ba9c",
+      "interpretation": "Native lower rewards may reflect unspecifiedmetric andscene details; not evidence ofpureweight-interpretation headroom. Any clarification requiresseparatelabeled protocol andnewruns."
+    }
+  },
+  "native_fresh_confirmation_summary": {
+    "opus": {
+      "n_tasks": 4,
+      "original_mean_reward": 0.54172825,
+      "fresh_24_scene_mean_reward": 0.26107581061162655,
+      "fresh_24_scene_guard_pass_count_of_40": 17,
+      "fresh_256_scene_mean_reward": 0.5,
+      "fresh_256_scene_guard_pass_count_of_4": 3
+    },
+    "sol": {
+      "n_tasks": 4,
+      "original_mean_reward": 0.79946325,
+      "fresh_24_scene_mean_reward": 0.7377042472338959,
+      "fresh_24_scene_guard_pass_count_of_40": 31,
+      "fresh_256_scene_mean_reward": 0.972032005546868,
+      "fresh_256_scene_guard_pass_count_of_4": 4
+    }
+  },
+  "native_fresh_confirmation_sha256": "dd7dcbdfc6dfb5c65c689fabf363a0a27197a38971b11ae2d2944d6d91156524",
+  "artifact_policy": "Curated scores, hashes and public-action summaries only. Raw native transcripts remain in private external evaluation artifacts, excluded from repository and this archive."
+}
