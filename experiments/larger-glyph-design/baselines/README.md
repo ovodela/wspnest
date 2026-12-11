@@ -25,3 +25,16 @@ primary, the 95% interval is [0.506661, 0.568791]. For majority it is
 [0.525999, 0.584409]. `grade.py` preserves every random draw and every class
 shift, checks answer and input hashes, and compares set and NumPy IoU arithmetic
 (665 checks, zero mismatches).
+
+`all-draws-and-shifts.npz` retains all 512 random font banks and 88 shifted banks.
+`replay.py` deterministically regenerates them from the frozen protocol and
+checks every per-character score, adding 1,201 passing checks. `replay.json`
+records its artifact hash and separate exact four-case intervals for both
+class-shift controls. No sampled bank or shift is chosen by its target score.
+
+The four cases are development cases, and the intervals resample cases rather
+than treating 128 random draws or twelve characters as independent tasks. Their
+narrow range does not establish performance over unseen checkpoints or native
+rollouts. These baselines leave the exact-template identifiability caveat
+unchanged. Initial script/path errors occurred before protocol creation or any
+baseline scores; no scored outcome was rerun or discarded.

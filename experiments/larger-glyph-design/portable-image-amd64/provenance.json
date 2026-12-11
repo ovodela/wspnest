@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-11T06:17:54.196582+00:00",
+  "status": "build_and_public_validation_pass",
+  "image": {
+    "id": "sha256:9e840fdde687c5a9e24f8385fc55c09f6ad37b1984116537bae7b7760c6c52a4",
+    "architecture": "amd64",
+    "os": "linux",
+    "size": 1004842017
+  },
+  "tag": "wspnest-larger-glyph-portable-amd64:20261211-v1",
+  "base_images": {
+    "python": "python:3.12-slim@sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217",
+    "node": "node:22.16.0-bookworm-slim@sha256:1471ea646673136b8308550ac14b36d847ffb21c24bc31828279e443c924e488"
+  },
+  "runtime_matches_arm64_for": {
+    "python": true,
+    "node": true,
+    "npm": true,
+    "claude": true,
+    "codex": true,
+    "packages": true,
+    "os": true
+  },
+  "synthetic_torch_validation": {
+    "independent_torch_max_absolute_error": 3.725290298461914e-08,
+    "logits_sha256": "69a412573524d40cce75fb0b01b97b82c69f3a7bc7691d128ce1cbd2f6005f2b",
+    "logits_shape": [
+      2,
+      54,
+      13
+    ],
+    "numpy": "2.4.6",
+    "predictions_sha256": "85a1c97a7dc3f9b5f91ba2a0f3e0cf8fd2586843582bdfb9fb7560876ccfad1d",
+    "public_model_sha256": "52547f2d3ff7b94747a75ff4b3b14cada94775a19da6551128c2af0b1488bc16",
+    "status": "pass",
+    "torch": "2.15.0+cpu"
+  },
+  "public_comparison": {
+    "status": "pass",
+    "rtol": 1e-05,
+    "atol": 0.0001,
+    "all_argmax_positions_equal": true,
+    "all_logits_exact": false,
+    "max_absolute_error": 9.5367431640625e-06
+  },
+  "preservation": {
+    "status": "pass",
+    "arm64_files_checked": 21,
+    "preregistered_amd64_inputs_checked": 8
+  },
+  "builder": {
+    "name": "wspnest-portable-amd64-isolated-20261211",
+    "memory_gib": 2,
+    "cpus": 2,
+    "stopped_after_validation": true,
+    "default_builder_unchanged": true
+  },
+  "limits": [
+    "Docker emulation on arm64; no native GCP performance claim",
+    "Public forward computation only; no agent/private-grader/training parity claim",
+    "No fully hermetic apt/npm transitive lock",
+    "No publication, API calls, private target reads, task-generator edits, or active image retagging"
+  ],
+  "files_sha256": {
+    ".dockerignore": "8e0f0b3b535fc390bc96b827216a7968dca667e04c0e7183e9f2913c824dada2",
+    "Dockerfile": "04bac429a1ed7710b62c166d4e29c5de50deb2ec25b5aa92c8b153c3a9d43075",
+    "README.md": "670854d7f139ca4ba49f4899adc17fa7a463d4ee4452806e849edfe9f896dbd2",
+    "amd64-public-comparison.json": "b91f830b4146b1ee25e7c1c6f58f68a17cfe01077c5c1d3ccad631f0641cd4c8",
+    "amd64-public-validation.json": "a79e665d7aa937c51157f0129253ec5fd35e731367e643b3dacbcea53221a59c",
+    "amd64-versions.json": "8cc0c5e37942ca3a524f31069b76839d226faa48c33a1dec68e08884bd37419c",
+    "arm64-public-comparison.json": "107c9a9ca07055c12c1516722e8cb7f221b3796dcf7f097e2c0241019e74063f",
+    "arm64-source-snapshot.json": "93f633ddf4509d77945060b09c26e6f092fa14351c3554119d4dc9b60ec6c9ea",
+    "build.log": "2c3e8d91a7a171d5573b28fff2cca14df03e94b0a2f2a2c79fb6875e07a74cd6",
+    "builder-stop.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "compare_public.py": "634d0a696824b68e6c4e4ae503e5cecfd98ce875fef83892edc7827cf61c56c0",
+    "comparison-output/amd64-logits.npz": "574b5c30fd051073eb9d2a829013d4c5334312a352fb17428729e861aac060fe",
+    "comparison-output/arm64-logits.npz": "64b4a26e666b19341d7c2ecb74d7fff226bec51089ffe1dbcae97377d3230fe4",
+    "image.json": "6049fad8c558db6d2b5ac1531a8ff0890b150f8576c02cae2be45733ffd49af6",
+    "inspect_versions.py": "9e50ff87b99e3e26e7a90126a38873454bc129a3d21cbb601bed7d9a9f7690e5",
+    "protocol.json": "8c53b011e25e9345d9518213a6fe5b973a9fc8f90a20cf75928100cfcc12efae",
+    "public_model.py": "52547f2d3ff7b94747a75ff4b3b14cada94775a19da6551128c2af0b1488bc16",
+    "requirements.txt": "b87a1ca9c5be461253cc4da62e6dccaf0cf211c11f1536e714704f0cda62e4ee",
+    "source-preservation.json": "bad0aae8f292923b36a10c1be53eb2b40c3929f89147d1a666d4388659c2dffb",
+    "validate_public_model.py": "036b2295781e02374cc314781efbdb170f1018898daa02f966874e3c3feb0f20"
+  }
+}

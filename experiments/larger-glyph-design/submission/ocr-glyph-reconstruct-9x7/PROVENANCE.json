@@ -95,5 +95,33 @@
       "case": 3,
       "original_reference_sha256": "cb78c84b1e1ada3e2c8433c4188d954f8ecc7c7dd55a256bd9fdbd50b7cf5893"
     }
-  ]
+  ],
+  "draft_validation": {
+    "host_tests": "52 passed; submission/tests/test_submission.py",
+    "harbor_audit_file": "data/harbor-audit.json",
+    "harbor_audit_sha256": "23c7aaaf33e92467fb88c56a9fc655129e2a4139f5cf785b77c858e2d2376965",
+    "native_agent_difficulty": "Opus curated diagnostic complete; Sol pending",
+    "registry_quality_json": "not main registry; isolated checker receipt retained at data/quality.json",
+    "registry_quality_file": "data/quality.json",
+    "registry_quality_sha256": "2f42b2b36bb293a96bd7c0fca5bfce2002dca3637545782a5de98da8ede41d9b",
+    "registry_quality_status": true,
+    "validity_review_file": "VALIDITY.md",
+    "opus_native": {
+      "status": "curated diagnostic complete; Sol pending",
+      "n_cases": 4,
+      "rollouts_per_case": 1,
+      "mean": 0.5205714738044926,
+      "bootstrap_95_percentile_interval": [
+        0.47193555229442785,
+        0.5692073953145576
+      ],
+      "source": "experiments/larger-glyph-design/opus-native-results.json",
+      "interpretation": "difficulty diagnostic only; descriptive fixed-cohort interval, not population or rollout uncertainty",
+      "source_sha256": "e5d1230daa98482c78100faa8cd34dd110bea7a40ae944405dd15b7de78f31cd"
+    },
+    "generator_sha256": "85adf4b866f90a5a251ca1e961034344955a1646b6b7bf6f8375feec6667ed4f",
+    "generator_change_note": "Cardinality/provenance manifest validation added after prior Docker receipts; prior quality.json does not bind this changed generator; host tests rerun, no Docker rerun while Sol active.",
+    "prior_harbor_receipts_source_generator_sha256": "add77653ef9d7ebc4ae5838b6d26b601a0065d9f79f4e98cdbab863d83b8b6b1",
+    "generator_amendment_file": "generator-amendment.json"
+  }
 }

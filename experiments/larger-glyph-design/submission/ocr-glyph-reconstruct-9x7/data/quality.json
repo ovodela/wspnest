@@ -1,0 +1,32 @@
+{
+ "task": "ocr-glyph-reconstruct-9x7",
+ "version": "0.1.0",
+ "harness_commit": "341f764c1c6ed2e8756ff2bbab4fbb31ccf67252",
+ "options": {
+  "limit": 4,
+  "harbor": 1,
+  "concurrency": 1
+ },
+ "date": "2026-12-11T05:46:12+00:00",
+ "pinned": true,
+ "mode": "harbor",
+ "n": 4,
+ "n_generated": 4,
+ "oracle": 1.0,
+ "null": 0.0,
+ "deterministic": true,
+ "n_scored": 4,
+ "no_canary": [],
+ "leaked": [],
+ "chance": 0.333994708994709,
+ "bars": {
+  "pinned": true,
+  "oracle": true,
+  "null": true,
+  "deterministic": true,
+  "canary": true,
+  "hidden": true,
+  "enough_checked": true
+ },
+ "pass": true
+}

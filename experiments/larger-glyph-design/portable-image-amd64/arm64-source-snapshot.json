@@ -1,0 +1,32 @@
+{
+  "source_files_sha256": {
+    "experiments/larger-glyph-design/portable-image/.dockerignore": "8e0f0b3b535fc390bc96b827216a7968dca667e04c0e7183e9f2913c824dada2",
+    "experiments/larger-glyph-design/portable-image/Dockerfile": "a143f25c47d1ad02014752801cd7c91c0e4f20947c5785db037747459d574870",
+    "experiments/larger-glyph-design/portable-image/Dockerfile.build-v1": "31a5ec70f053eceee1339eb735459a4b994a3445fd87b0abcb6741e770efb391",
+    "experiments/larger-glyph-design/portable-image/README.md": "4f5a1bb65d5afa1d4ee1c048103d412f39ac7bf34c6f98036261bfead5e4fc4d",
+    "experiments/larger-glyph-design/portable-image/active-image-after.json": "16ede3fb491f7761bd54188f9cc9c57ad334be13acb954d01b7624ebd08a8649",
+    "experiments/larger-glyph-design/portable-image/active-public-checkpoints.json": "ad3b07db84567e6f42f4b476d2a6093689a676d80625ae386800286c85aa39d4",
+    "experiments/larger-glyph-design/portable-image/active-public-validation.json": "3daf7243eb0cc9a1eb9feb3a784569b7252a0fc7881646a94a278e2f6561f861",
+    "experiments/larger-glyph-design/portable-image/active-versions.json": "083e63fff9dbaf2357dd63fd4336b14c7ce2cb9a1b4adb08abc5b2d1dc017b45",
+    "experiments/larger-glyph-design/portable-image/build-v1.log": "f023627154f668203d59301c044668b312d7b57e9231f9f8caf750e5fcc31238",
+    "experiments/larger-glyph-design/portable-image/build-v2.log": "2744e9ace621aec2b1bd38217ee8b91d145024f6b360e285400bea2ac0fbdd86",
+    "experiments/larger-glyph-design/portable-image/build-v3.log": "da5e21ea4f4b0864d573a90ad8b88a93419ef972ae3b3defeb949ef828d856ba",
+    "experiments/larger-glyph-design/portable-image/inspect_versions.py": "9e50ff87b99e3e26e7a90126a38873454bc129a3d21cbb601bed7d9a9f7690e5",
+    "experiments/larger-glyph-design/portable-image/portable-image.json": "3a783e156ad3f6c53f0db33e653c3588b35f0ab1002eb41bd2b0b2a79de47d05",
+    "experiments/larger-glyph-design/portable-image/portable-public-checkpoints.json": "ad3b07db84567e6f42f4b476d2a6093689a676d80625ae386800286c85aa39d4",
+    "experiments/larger-glyph-design/portable-image/portable-public-validation.json": "3daf7243eb0cc9a1eb9feb3a784569b7252a0fc7881646a94a278e2f6561f861",
+    "experiments/larger-glyph-design/portable-image/portable-versions.json": "ed5498b37253525fd256d2ba06fd25c3e1f9851fe09fc2413e408fc033a14a8b",
+    "experiments/larger-glyph-design/portable-image/provenance.json": "9923d42f8ab95230c4c4b6e2322fd55a5ca222e1e753dab5224f1c8ba18b74b2",
+    "experiments/larger-glyph-design/portable-image/public_model.py": "52547f2d3ff7b94747a75ff4b3b14cada94775a19da6551128c2af0b1488bc16",
+    "experiments/larger-glyph-design/portable-image/requirements.txt": "b87a1ca9c5be461253cc4da62e6dccaf0cf211c11f1536e714704f0cda62e4ee",
+    "experiments/larger-glyph-design/portable-image/validate_public_checkpoints.py": "7bc284140671d73fb3027dc7878e6e76727e08a696cbae677ac17258dd6c362a",
+    "experiments/larger-glyph-design/portable-image/validate_public_model.py": "036b2295781e02374cc314781efbdb170f1018898daa02f966874e3c3feb0f20"
+  },
+  "copied_files_sha256": {
+    "requirements.txt": "b87a1ca9c5be461253cc4da62e6dccaf0cf211c11f1536e714704f0cda62e4ee",
+    "inspect_versions.py": "9e50ff87b99e3e26e7a90126a38873454bc129a3d21cbb601bed7d9a9f7690e5",
+    "validate_public_model.py": "036b2295781e02374cc314781efbdb170f1018898daa02f966874e3c3feb0f20",
+    "public_model.py": "52547f2d3ff7b94747a75ff4b3b14cada94775a19da6551128c2af0b1488bc16",
+    ".dockerignore": "8e0f0b3b535fc390bc96b827216a7968dca667e04c0e7183e9f2913c824dada2"
+  }
+}

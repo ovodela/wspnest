@@ -1,0 +1,361 @@
+#0 building with "wspnest-portable-amd64-isolated-20261211" instance using docker-container driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.74kB done
+#1 WARN: FromPlatformFlagConstDisallowed: FROM --platform flag should not use constant value "linux/amd64" (line 2)
+#1 WARN: FromPlatformFlagConstDisallowed: FROM --platform flag should not use constant value "linux/amd64" (line 3)
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:22.16.0-bookworm-slim@sha256:1471ea646673136b8308550ac14b36d847ffb21c24bc31828279e443c924e488
+#2 ...
+
+#3 [auth] library/node:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#4 [auth] library/python:pull token for registry-1.docker.io
+#4 DONE 0.0s
+
+#5 [internal] load metadata for docker.io/library/python:3.12-slim@sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217
+#5 ...
+
+#2 [internal] load metadata for docker.io/library/node:22.16.0-bookworm-slim@sha256:1471ea646673136b8308550ac14b36d847ffb21c24bc31828279e443c924e488
+#2 DONE 0.8s
+
+#5 [internal] load metadata for docker.io/library/python:3.12-slim@sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217
+#5 DONE 0.8s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 136B done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 13.92kB done
+#7 DONE 0.0s
+
+#8 [stage-1  1/10] FROM docker.io/library/python:3.12-slim@sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217
+#8 resolve docker.io/library/python:3.12-slim@sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217 done
+#8 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.1s done
+#8 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 2.10MB / 12.12MB 0.2s
+#8 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0B / 1.29MB 0.2s
+#8 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0B / 29.84MB 0.2s
+#8 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 9.44MB / 12.12MB 0.3s
+#8 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.2s done
+#8 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.4s done
+#8 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 2.10MB / 29.84MB 1.4s
+#8 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 4.19MB / 29.84MB 2.1s
+#8 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 6.29MB / 29.84MB 2.7s
+#8 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 8.39MB / 29.84MB 3.0s
+#8 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 10.49MB / 29.84MB 3.3s
+#8 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 12.58MB / 29.84MB 3.6s
+#8 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 14.68MB / 29.84MB 3.8s
+#8 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 18.87MB / 29.84MB 4.1s
+#8 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 20.97MB / 29.84MB 4.2s
+#8 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 25.17MB / 29.84MB 4.5s
+#8 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 28.31MB / 29.84MB 4.7s
+#8 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 4.7s done
+#8 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+#8 ...
+
+#9 [node 1/1] FROM docker.io/library/node:22.16.0-bookworm-slim@sha256:1471ea646673136b8308550ac14b36d847ffb21c24bc31828279e443c924e488
+#9 resolve docker.io/library/node:22.16.0-bookworm-slim@sha256:1471ea646673136b8308550ac14b36d847ffb21c24bc31828279e443c924e488 done
+#9 sha256:6e47fd428ce2ef20a944a68030a77247c323ef7a40899a801372b822c44a1f0f 446B / 446B 0.2s done
+#9 sha256:40361bc5801b31cff2081770d009a16902e9f5aafd4d72b13c047796eb1efae5 1.71MB / 1.71MB 0.2s done
+#9 sha256:32106569f4b871cbcc375743a505d013b694ca1b4b0876e3a8093ca29f193d51 48.94MB / 48.94MB 1.2s done
+#9 sha256:9d6aefa8c9bbec07defc52b35b25c4238a485881251b31d74cf91aa6b60156c6 3.31kB / 3.31kB 0.1s done
+#9 sha256:dad67da3f26bce15939543965e09c4059533b025f707aad72ed3d3f3a09c66f8 28.23MB / 28.23MB 1.6s done
+#9 extracting sha256:dad67da3f26bce15939543965e09c4059533b025f707aad72ed3d3f3a09c66f8 1.3s done
+#9 extracting sha256:9d6aefa8c9bbec07defc52b35b25c4238a485881251b31d74cf91aa6b60156c6 0.0s done
+#9 extracting sha256:32106569f4b871cbcc375743a505d013b694ca1b4b0876e3a8093ca29f193d51 1.4s done
+#9 extracting sha256:40361bc5801b31cff2081770d009a16902e9f5aafd4d72b13c047796eb1efae5 0.0s done
+#9 extracting sha256:6e47fd428ce2ef20a944a68030a77247c323ef7a40899a801372b822c44a1f0f done
+#9 DONE 4.9s
+
+#8 [stage-1  1/10] FROM docker.io/library/python:3.12-slim@sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217
+#8 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 1.3s done
+#8 DONE 6.1s
+
+#8 [stage-1  1/10] FROM docker.io/library/python:3.12-slim@sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217
+#8 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6
+#8 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.2s done
+#8 DONE 6.3s
+
+#8 [stage-1  1/10] FROM docker.io/library/python:3.12-slim@sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217
+#8 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+#8 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.5s done
+#8 DONE 6.8s
+
+#8 [stage-1  1/10] FROM docker.io/library/python:3.12-slim@sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217
+#8 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 0.0s done
+#8 DONE 6.8s
+
+#10 [stage-1  2/10] COPY --from=node /usr/local/bin/node /usr/local/bin/node
+#10 DONE 0.3s
+
+#11 [stage-1  3/10] COPY --from=node /usr/local/lib/node_modules /usr/local/lib/node_modules
+#11 DONE 0.9s
+
+#12 [stage-1  4/10] RUN ln -s ../lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm     && ln -s ../lib/node_modules/npm/bin/npx-cli.js /usr/local/bin/npx
+#12 DONE 0.2s
+
+#13 [stage-1  5/10] RUN apt-get update     && apt-get install -y --no-install-recommends tmux=3.5a-3 asciinema=2.4.0-1     && rm -rf /var/lib/apt/lists/*
+#13 0.353 Hit:1 http://deb.debian.org/debian trixie InRelease
+#13 0.354 Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+#13 0.398 Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+#13 0.479 Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+#13 2.792 Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+#13 2.794 Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [329 kB]
+#13 3.749 Fetched 10.1 MB in 4s (2859 kB/s)
+#13 3.749 Reading package lists...
+#13 4.424 Reading package lists...
+#13 5.108 Building dependency tree...
+#13 5.246 Reading state information...
+#13 5.442 The following additional packages will be installed:
+#13 5.442   libevent-core-2.1-7t64 libexpat1 libjemalloc2 libpython3-stdlib
+#13 5.442   libpython3.13-minimal libpython3.13-stdlib media-types python3
+#13 5.442   python3-autocommand python3-inflect python3-jaraco.context
+#13 5.442   python3-jaraco.functools python3-minimal python3-more-itertools
+#13 5.442   python3-pkg-resources python3-typeguard python3-typing-extensions python3.13
+#13 5.443   python3.13-minimal
+#13 5.448 Suggested packages:
+#13 5.448   python3-doc python3-tk python3-venv python3-setuptools python3.13-venv
+#13 5.448   python3.13-doc binutils binfmt-support
+#13 5.642 The following NEW packages will be installed:
+#13 5.643   asciinema libevent-core-2.1-7t64 libexpat1 libjemalloc2 libpython3-stdlib
+#13 5.643   libpython3.13-minimal libpython3.13-stdlib media-types python3
+#13 5.643   python3-autocommand python3-inflect python3-jaraco.context
+#13 5.643   python3-jaraco.functools python3-minimal python3-more-itertools
+#13 5.643   python3-pkg-resources python3-typeguard python3-typing-extensions python3.13
+#13 5.643   python3.13-minimal tmux
+#13 5.795 0 upgraded, 21 newly installed, 0 to remove and 8 not upgraded.
+#13 5.795 Need to get 7483 kB of archives.
+#13 5.795 After this operation, 27.9 MB of additional disk space will be used.
+#13 5.795 Get:1 http://deb.debian.org/debian trixie/main amd64 libexpat1 amd64 2.9.0-1~deb13u1 [126 kB]
+#13 5.857 Get:2 http://deb.debian.org/debian trixie/main amd64 libpython3.13-minimal amd64 3.13.5-2+deb13u5 [863 kB]
+#13 6.180 Get:3 http://deb.debian.org/debian trixie/main amd64 python3.13-minimal amd64 3.13.5-2+deb13u5 [2225 kB]
+#13 6.919 Get:4 http://deb.debian.org/debian trixie/main amd64 python3-minimal amd64 3.13.5-1 [27.2 kB]
+#13 6.921 Get:5 http://deb.debian.org/debian trixie/main amd64 media-types all 13.0.0 [29.3 kB]
+#13 6.931 Get:6 http://deb.debian.org/debian trixie/main amd64 libpython3.13-stdlib amd64 3.13.5-2+deb13u5 [1959 kB]
+#13 7.345 Get:7 http://deb.debian.org/debian trixie/main amd64 python3.13 amd64 3.13.5-2+deb13u5 [757 kB]
+#13 7.582 Get:8 http://deb.debian.org/debian trixie/main amd64 libpython3-stdlib amd64 3.13.5-1 [10.2 kB]
+#13 7.589 Get:9 http://deb.debian.org/debian trixie/main amd64 python3 amd64 3.13.5-1 [28.2 kB]
+#13 7.591 Get:10 http://deb.debian.org/debian trixie/main amd64 python3-autocommand all 2.2.2-3 [13.6 kB]
+#13 7.593 Get:11 http://deb.debian.org/debian trixie/main amd64 python3-more-itertools all 10.7.0-1 [67.4 kB]
+#13 7.619 Get:12 http://deb.debian.org/debian trixie/main amd64 python3-typing-extensions all 4.13.2-1 [90.5 kB]
+#13 7.633 Get:13 http://deb.debian.org/debian trixie/main amd64 python3-typeguard all 4.4.2-1 [37.3 kB]
+#13 7.648 Get:14 http://deb.debian.org/debian trixie/main amd64 python3-inflect all 7.3.1-2 [32.4 kB]
+#13 7.649 Get:15 http://deb.debian.org/debian trixie/main amd64 python3-jaraco.context all 6.0.1-1+deb13u1 [8492 B]
+#13 7.671 Get:16 http://deb.debian.org/debian trixie/main amd64 python3-jaraco.functools all 4.1.0-1 [12.0 kB]
+#13 7.680 Get:17 http://deb.debian.org/debian trixie/main amd64 python3-pkg-resources all 78.1.1-0.1 [224 kB]
+#13 7.858 Get:18 http://deb.debian.org/debian trixie/main amd64 asciinema all 2.4.0-1 [74.4 kB]
+#13 7.909 Get:19 http://deb.debian.org/debian trixie/main amd64 libevent-core-2.1-7t64 amd64 2.1.13-stable-1~deb13u1 [133 kB]
+#13 8.004 Get:20 http://deb.debian.org/debian trixie/main amd64 libjemalloc2 amd64 5.3.0-3 [274 kB]
+#13 8.095 Get:21 http://deb.debian.org/debian trixie/main amd64 tmux amd64 3.5a-3 [490 kB]
+#13 8.689 debconf: unable to initialize frontend: Dialog
+#13 8.689 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#13 8.689 debconf: falling back to frontend: Readline
+#13 8.690 debconf: unable to initialize frontend: Readline
+#13 8.690 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 21.)
+#13 8.690 debconf: falling back to frontend: Teletype
+#13 8.748 debconf: unable to initialize frontend: Teletype
+#13 8.748 debconf: (This frontend requires a controlling tty.)
+#13 8.748 debconf: falling back to frontend: Noninteractive
+#13 9.418 Fetched 7483 kB in 3s (2937 kB/s)
+#13 9.516 Selecting previously unselected package libexpat1:amd64.
+#13 9.516 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 5657 files and directories currently installed.)
+#13 9.530 Preparing to unpack .../libexpat1_2.9.0-1~deb13u1_amd64.deb ...
+#13 9.535 Unpacking libexpat1:amd64 (2.9.0-1~deb13u1) ...
+#13 9.661 Selecting previously unselected package libpython3.13-minimal:amd64.
+#13 9.663 Preparing to unpack .../libpython3.13-minimal_3.13.5-2+deb13u5_amd64.deb ...
+#13 9.666 Unpacking libpython3.13-minimal:amd64 (3.13.5-2+deb13u5) ...
+#13 9.876 Selecting previously unselected package python3.13-minimal.
+#13 9.877 Preparing to unpack .../python3.13-minimal_3.13.5-2+deb13u5_amd64.deb ...
+#13 9.917 Unpacking python3.13-minimal (3.13.5-2+deb13u5) ...
+#13 10.06 Setting up libpython3.13-minimal:amd64 (3.13.5-2+deb13u5) ...
+#13 10.09 Setting up libexpat1:amd64 (2.9.0-1~deb13u1) ...
+#13 10.09 Setting up python3.13-minimal (3.13.5-2+deb13u5) ...
+#13 11.07 Selecting previously unselected package python3-minimal.
+#13 11.07 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 5991 files and directories currently installed.)
+#13 11.08 Preparing to unpack .../python3-minimal_3.13.5-1_amd64.deb ...
+#13 11.08 Unpacking python3-minimal (3.13.5-1) ...
+#13 11.19 Selecting previously unselected package media-types.
+#13 11.19 Preparing to unpack .../media-types_13.0.0_all.deb ...
+#13 11.19 Unpacking media-types (13.0.0) ...
+#13 11.29 Selecting previously unselected package libpython3.13-stdlib:amd64.
+#13 11.30 Preparing to unpack .../libpython3.13-stdlib_3.13.5-2+deb13u5_amd64.deb ...
+#13 11.30 Unpacking libpython3.13-stdlib:amd64 (3.13.5-2+deb13u5) ...
+#13 11.52 Selecting previously unselected package python3.13.
+#13 11.52 Preparing to unpack .../python3.13_3.13.5-2+deb13u5_amd64.deb ...
+#13 11.52 Unpacking python3.13 (3.13.5-2+deb13u5) ...
+#13 11.63 Selecting previously unselected package libpython3-stdlib:amd64.
+#13 11.63 Preparing to unpack .../libpython3-stdlib_3.13.5-1_amd64.deb ...
+#13 11.63 Unpacking libpython3-stdlib:amd64 (3.13.5-1) ...
+#13 11.71 Setting up python3-minimal (3.13.5-1) ...
+#13 12.29 Selecting previously unselected package python3.
+#13 12.29 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 6445 files and directories currently installed.)
+#13 12.29 Preparing to unpack .../00-python3_3.13.5-1_amd64.deb ...
+#13 12.34 Unpacking python3 (3.13.5-1) ...
+#13 12.45 Selecting previously unselected package python3-autocommand.
+#13 12.45 Preparing to unpack .../01-python3-autocommand_2.2.2-3_all.deb ...
+#13 12.46 Unpacking python3-autocommand (2.2.2-3) ...
+#13 12.56 Selecting previously unselected package python3-more-itertools.
+#13 12.56 Preparing to unpack .../02-python3-more-itertools_10.7.0-1_all.deb ...
+#13 12.56 Unpacking python3-more-itertools (10.7.0-1) ...
+#13 12.67 Selecting previously unselected package python3-typing-extensions.
+#13 12.67 Preparing to unpack .../03-python3-typing-extensions_4.13.2-1_all.deb ...
+#13 12.67 Unpacking python3-typing-extensions (4.13.2-1) ...
+#13 12.78 Selecting previously unselected package python3-typeguard.
+#13 12.78 Preparing to unpack .../04-python3-typeguard_4.4.2-1_all.deb ...
+#13 12.78 Unpacking python3-typeguard (4.4.2-1) ...
+#13 12.89 Selecting previously unselected package python3-inflect.
+#13 12.89 Preparing to unpack .../05-python3-inflect_7.3.1-2_all.deb ...
+#13 12.90 Unpacking python3-inflect (7.3.1-2) ...
+#13 13.00 Selecting previously unselected package python3-jaraco.context.
+#13 13.00 Preparing to unpack .../06-python3-jaraco.context_6.0.1-1+deb13u1_all.deb ...
+#13 13.00 Unpacking python3-jaraco.context (6.0.1-1+deb13u1) ...
+#13 13.10 Selecting previously unselected package python3-jaraco.functools.
+#13 13.10 Preparing to unpack .../07-python3-jaraco.functools_4.1.0-1_all.deb ...
+#13 13.10 Unpacking python3-jaraco.functools (4.1.0-1) ...
+#13 13.21 Selecting previously unselected package python3-pkg-resources.
+#13 13.21 Preparing to unpack .../08-python3-pkg-resources_78.1.1-0.1_all.deb ...
+#13 13.21 Unpacking python3-pkg-resources (78.1.1-0.1) ...
+#13 13.34 Selecting previously unselected package asciinema.
+#13 13.34 Preparing to unpack .../09-asciinema_2.4.0-1_all.deb ...
+#13 13.34 Unpacking asciinema (2.4.0-1) ...
+#13 13.50 Selecting previously unselected package libevent-core-2.1-7t64:amd64.
+#13 13.50 Preparing to unpack .../10-libevent-core-2.1-7t64_2.1.13-stable-1~deb13u1_amd64.deb ...
+#13 13.50 Unpacking libevent-core-2.1-7t64:amd64 (2.1.13-stable-1~deb13u1) ...
+#13 13.67 Selecting previously unselected package libjemalloc2:amd64.
+#13 13.67 Preparing to unpack .../11-libjemalloc2_5.3.0-3_amd64.deb ...
+#13 13.67 Unpacking libjemalloc2:amd64 (5.3.0-3) ...
+#13 13.79 Selecting previously unselected package tmux.
+#13 13.79 Preparing to unpack .../12-tmux_3.5a-3_amd64.deb ...
+#13 13.79 Unpacking tmux (3.5a-3) ...
+#13 13.90 Setting up media-types (13.0.0) ...
+#13 13.91 Setting up libjemalloc2:amd64 (5.3.0-3) ...
+#13 13.91 Setting up libevent-core-2.1-7t64:amd64 (2.1.13-stable-1~deb13u1) ...
+#13 13.92 Setting up libpython3.13-stdlib:amd64 (3.13.5-2+deb13u5) ...
+#13 13.92 Setting up tmux (3.5a-3) ...
+#13 13.94 Setting up libpython3-stdlib:amd64 (3.13.5-1) ...
+#13 13.96 Setting up python3.13 (3.13.5-2+deb13u5) ...
+#13 14.92 Setting up python3 (3.13.5-1) ...
+#13 15.00 running python rtupdate hooks for python3.13...
+#13 15.00 running python post-rtupdate hooks for python3.13...
+#13 15.31 Setting up python3-autocommand (2.2.2-3) ...
+#13 15.75 Setting up python3-typing-extensions (4.13.2-1) ...
+#13 16.25 Setting up python3-more-itertools (10.7.0-1) ...
+#13 16.71 Setting up python3-jaraco.functools (4.1.0-1) ...
+#13 17.13 Setting up python3-jaraco.context (6.0.1-1+deb13u1) ...
+#13 17.60 Setting up python3-typeguard (4.4.2-1) ...
+#13 18.09 Setting up python3-inflect (7.3.1-2) ...
+#13 18.59 Setting up python3-pkg-resources (78.1.1-0.1) ...
+#13 19.08 Setting up asciinema (2.4.0-1) ...
+#13 19.52 Processing triggers for debianutils (5.23.2) ...
+#13 20.07 Processing triggers for libc-bin (2.41-12+deb13u5) ...
+#13 DONE 20.3s
+
+#14 [stage-1  6/10] COPY requirements.txt /opt/portable/requirements.txt
+#14 DONE 0.0s
+
+#15 [stage-1  7/10] RUN python -m pip install --no-cache-dir --only-binary=:all:       --index-url https://pypi.org/simple -r /opt/portable/requirements.txt     && python -m pip install --no-cache-dir --no-deps --only-binary=:all:       --index-url https://download.pytorch.org/whl/cpu torch==2.15.0+cpu     && python -m pip check
+#15 2.223 Collecting numpy==2.4.6 (from -r /opt/portable/requirements.txt (line 1))
+#15 2.333   Downloading numpy-2.4.6-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+#15 2.572 Collecting scipy==1.18.1 (from -r /opt/portable/requirements.txt (line 2))
+#15 2.589   Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+#15 2.665 Collecting filelock==4.2.4 (from -r /opt/portable/requirements.txt (line 3))
+#15 2.686   Downloading filelock-4.2.4-py3-none-any.whl.metadata (2.0 kB)
+#15 2.713 Collecting typing_extensions==4.16.0 (from -r /opt/portable/requirements.txt (line 4))
+#15 2.754   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#15 2.904 Collecting setuptools==78.1.0 (from -r /opt/portable/requirements.txt (line 5))
+#15 2.922   Downloading setuptools-78.1.0-py3-none-any.whl.metadata (6.6 kB)
+#15 2.974 Collecting sympy==1.14.0 (from -r /opt/portable/requirements.txt (line 6))
+#15 3.001   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+#15 3.049 Collecting networkx==3.7 (from -r /opt/portable/requirements.txt (line 7))
+#15 3.071   Downloading networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+#15 3.112 Collecting Jinja2==3.1.6 (from -r /opt/portable/requirements.txt (line 8))
+#15 3.138   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#15 3.221 Collecting fsspec==2026.9.0 (from -r /opt/portable/requirements.txt (line 9))
+#15 3.241   Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+#15 3.289 Collecting mpmath==1.3.0 (from -r /opt/portable/requirements.txt (line 10))
+#15 3.305   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+#15 3.407 Collecting MarkupSafe==3.0.3 (from -r /opt/portable/requirements.txt (line 11))
+#15 3.431   Downloading markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#15 3.895 Collecting uv==0.9.21 (from -r /opt/portable/requirements.txt (line 12))
+#15 3.915   Downloading uv-0.9.21-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (11 kB)
+#15 3.960 Downloading numpy-2.4.6-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+#15 4.280    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.6/16.6 MB 57.0 MB/s eta 0:00:00
+#15 4.309 Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+#15 4.811    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 70.5 MB/s eta 0:00:00
+#15 4.834 Downloading filelock-4.2.4-py3-none-any.whl (162 kB)
+#15 4.852 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#15 4.869 Downloading setuptools-78.1.0-py3-none-any.whl (1.3 MB)
+#15 4.885    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 104.4 MB/s eta 0:00:00
+#15 4.899 Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+#15 4.975    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 86.6 MB/s eta 0:00:00
+#15 5.011 Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+#15 5.039    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 76.3 MB/s eta 0:00:00
+#15 5.059 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#15 5.082 Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+#15 5.105 Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+#15 5.121    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 118.4 MB/s eta 0:00:00
+#15 5.145 Downloading markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#15 5.165 Downloading uv-0.9.21-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (22.2 MB)
+#15 5.584    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 22.2/22.2 MB 61.5 MB/s eta 0:00:00
+#15 5.933 Installing collected packages: mpmath, uv, typing_extensions, sympy, setuptools, numpy, networkx, MarkupSafe, fsspec, filelock, scipy, Jinja2
+#15 21.47 Successfully installed Jinja2-3.1.6 MarkupSafe-3.0.3 filelock-4.2.4 fsspec-2026.9.0 mpmath-1.3.0 networkx-3.7 numpy-2.4.6 scipy-1.18.1 setuptools-78.1.0 sympy-1.14.0 typing_extensions-4.16.0 uv-0.9.21
+#15 21.47 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#15 21.62 
+#15 21.62 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+#15 21.62 [notice] To update, run: pip install --upgrade pip
+#15 23.08 Looking in indexes: https://download.pytorch.org/whl/cpu
+#15 23.61 Collecting torch==2.15.0+cpu
+#15 23.84   Downloading https://download-r2.pytorch.org/whl/cpu/torch-2.15.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (35 kB)
+#15 23.91 Downloading https://download-r2.pytorch.org/whl/cpu/torch-2.15.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl (209.5 MB)
+#15 28.17    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 209.5/209.5 MB 49.7 MB/s eta 0:00:00
+#15 28.82 Installing collected packages: torch
+#15 47.18 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#15 47.18 Successfully installed torch-2.15.0+cpu
+#15 48.81 No broken requirements found.
+#15 DONE 49.7s
+
+#16 [stage-1  8/10] RUN npm install --global --registry=https://registry.npmjs.org --userconfig=/dev/null npm@9.2.0     && npm install --global --registry=https://registry.npmjs.org --userconfig=/dev/null       @anthropic-ai/claude-code@2.1.337 @openai/codex@0.175.0     && npm cache clean --force
+#16 9.616 
+#16 9.616 removed 65 packages, and changed 102 packages in 9s
+#16 9.616 
+#16 9.616 14 packages are looking for funding
+#16 9.616   run `npm fund` for details
+#16 27.93 
+#16 27.93 added 5 packages in 17s
+#16 27.93 npm notice 
+#16 27.93 npm notice New major version of npm available! 9.2.0 -> 12.2.3
+#16 27.93 npm notice Changelog: <https://github.com/npm/cli/releases/tag/v12.2.3>
+#16 27.93 npm notice Run `npm install -g npm@12.2.3` to update!
+#16 27.93 npm notice 
+#16 28.66 npm WARN using --force Recommended protections disabled.
+#16 DONE 29.0s
+
+#17 [stage-1  9/10] COPY inspect_versions.py validate_public_model.py public_model.py /opt/portable/
+#17 DONE 0.2s
+
+#18 [stage-1 10/10] WORKDIR /app
+#18 DONE 0.1s
+
+#19 exporting to oci image format
+#19 exporting layers
+#19 exporting layers 48.0s done
+#19 exporting manifest sha256:9e840fdde687c5a9e24f8385fc55c09f6ad37b1984116537bae7b7760c6c52a4 0.0s done
+#19 exporting config sha256:fba1f2c01202462518bd7984371f90474b27a79e7c767713e43ea44644bb5d58 done
+#19 sending tarball
+#19 ...
+
+#20 importing to docker
+#20 DONE 0.0s
+
+#19 exporting to oci image format
+#19 sending tarball 16.1s done
+#19 DONE 64.2s
+
+ [33m2 warnings found (use docker --debug to expand):
+[0m - FromPlatformFlagConstDisallowed: FROM --platform flag should not use constant value "linux/amd64" (line 2)
+ - FromPlatformFlagConstDisallowed: FROM --platform flag should not use constant value "linux/amd64" (line 3)
+
+View build details: docker-desktop://dashboard/build/wspnest-portable-amd64-isolated-20261211/wspnest-portable-amd64-isolated-202612110/or1ebdy5p9zx4fr6ys9rftdiy

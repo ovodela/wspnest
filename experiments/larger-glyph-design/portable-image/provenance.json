@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-11T06:05:01.796397+00:00",
+  "status": "new_local_arm64_image_built_and_public_forward_verified",
+  "active_image": {
+    "tag": "wspnest-native-torch:2.15.0",
+    "id": "sha256:cec1160f933d35677495c1dddf69e67081c2d2fd4e666a80e6a61b6f80949a34",
+    "architecture": "arm64",
+    "unchanged_after_checks": true
+  },
+  "portable_image": {
+    "tag": "wspnest-larger-glyph-portable:20261211-v1",
+    "id": "sha256:383dd003dd2764a38335e4a99b0893cd02c132a193a1b20ca2eca2374d839411",
+    "architecture": "arm64",
+    "size_bytes": 3674022043,
+    "published": false,
+    "byte_identical_to_active": false
+  },
+  "base_images": {
+    "python": "python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+    "node": "node:22.16.0-bookworm-slim@sha256:6b84a3d695387c70b7d5f45224899d5bf5bf96c4345bed678f07822927c850a0"
+  },
+  "source_recipe_sha256": {
+    "experiments/model-evaluations/Dockerfile": "4252312bdd8345c6e6bfff0b6ee5829ed0d44c7a8a6216253988d975a24a9816",
+    "experiments/model-evaluations/Dockerfile.codex": "aaa92f31c3ae45b8e6e00d88d625cf42bfefed85973343f4462550193d611f6e",
+    "experiments/model-evaluations/Dockerfile.claude": "2b59d10a724b7900ea239cf62aaaec803ef28192d3bd8148a705c87f1b3544e0",
+    "experiments/harder-task-screen/Dockerfile.native-torch": "fe95be665a63547d4c51dce14b77027d49d0af8dde81e83fee9c5806e7250427"
+  },
+  "builder": {
+    "name": "wspnest-portable-isolated-20261211",
+    "driver": "docker-container",
+    "memory_bytes": 2147483648,
+    "cpu_period": 100000,
+    "cpu_quota": 200000,
+    "used_as_default": false,
+    "stopped_after_checks": true
+  },
+  "build_command": "docker buildx build --builder wspnest-portable-isolated-20261211 --platform linux/arm64 --load --progress plain -t wspnest-larger-glyph-portable:20261211-v1 -f Dockerfile .",
+  "build_attempts": [
+    {
+      "log": "build-v1.log",
+      "exit_code": 1,
+      "reason": "Npm symlink was dereferenced by COPY; fixed by explicit symlink creation."
+    },
+    {
+      "log": "build-v2.log",
+      "exit_code": 0,
+      "image_id": "sha256:383dd003dd2764a38335e4a99b0893cd02c132a193a1b20ca2eca2374d839411"
+    },
+    {
+      "log": "build-v3.log",
+      "exit_code": 1,
+      "reason": "An optional supplemental validation-script COPY was excluded by .dockerignore; no new image created. Restored successful recipe and ran supplement through read-only mount."
+    }
+  ],
+  "version_comparison": {
+    "python_node_npm_claude_codex_numpy_scipy_torch_and_all_pinned_python_runtime_versions_match": true,
+    "records": [
+      "active-versions.json",
+      "portable-versions.json"
+    ],
+    "system_package_differences": {
+      "git": {
+        "active": "",
+        "portable": null
+      },
+      "nodejs": {
+        "active": "20.19.2+dfsg-1+deb13u3",
+        "portable": null
+      },
+      "npm": {
+        "active": "9.2.0~ds1-3",
+        "portable": null
+      }
+    }
+  },
+  "synthetic_validation": {
+    "independent_torch_max_absolute_error": 3.725290298461914e-08,
+    "logits_sha256": "d7bacc59af7395fa140aa6731704738b70e3e77fdc2cd75b4f35305a839ea04e",
+    "logits_shape": [
+      2,
+      54,
+      13
+    ],
+    "numpy": "2.4.6",
+    "predictions_sha256": "85a1c97a7dc3f9b5f91ba2a0f3e0cf8fd2586843582bdfb9fb7560876ccfad1d",
+    "public_model_sha256": "52547f2d3ff7b94747a75ff4b3b14cada94775a19da6551128c2af0b1488bc16",
+    "status": "pass",
+    "torch": "2.15.0+cpu"
+  },
+  "four_public_checkpoint_parity": {
+    "exact_logits_and_predictions_hash_match": true,
+    "cases": 4,
+    "images_per_case": 64,
+    "records": [
+      "active-public-checkpoints.json",
+      "portable-public-checkpoints.json"
+    ]
+  },
+  "private_reference_reads": 0,
+  "model_api_calls": 0,
+  "native_evaluations": 0,
+  "active_task_or_image_mutations": 0,
+  "limitations": [
+    "Only linux/arm64 build tested; no AMD64 portability claim.",
+    "Apt direct package versions and Python runtime versions pinned; apt transitive packages/index snapshots and NPM transitive integrity are not fully lockfile-pinned.",
+    "Public-forward parity and matching tool versions do not prove native-rollout or trusted-grader parity.",
+    "Original active image includes additional mini-swe uv-tool environment and Debian Node/npm packages; portable recipe omits that unused mini-swe environment and uses official Node binary plus pinned npm.",
+    "Public registry/package index availability is required to rebuild; no image published."
+  ],
+  "local_source_sha256": {
+    ".dockerignore": "8e0f0b3b535fc390bc96b827216a7968dca667e04c0e7183e9f2913c824dada2",
+    "Dockerfile": "a143f25c47d1ad02014752801cd7c91c0e4f20947c5785db037747459d574870",
+    "Dockerfile.build-v1": "31a5ec70f053eceee1339eb735459a4b994a3445fd87b0abcb6741e770efb391",
+    "README.md": "4f5a1bb65d5afa1d4ee1c048103d412f39ac7bf34c6f98036261bfead5e4fc4d",
+    "active-image-after.json": "16ede3fb491f7761bd54188f9cc9c57ad334be13acb954d01b7624ebd08a8649",
+    "active-public-checkpoints.json": "ad3b07db84567e6f42f4b476d2a6093689a676d80625ae386800286c85aa39d4",
+    "active-public-validation.json": "3daf7243eb0cc9a1eb9feb3a784569b7252a0fc7881646a94a278e2f6561f861",
+    "active-versions.json": "083e63fff9dbaf2357dd63fd4336b14c7ce2cb9a1b4adb08abc5b2d1dc017b45",
+    "build-v1.log": "f023627154f668203d59301c044668b312d7b57e9231f9f8caf750e5fcc31238",
+    "build-v2.log": "2744e9ace621aec2b1bd38217ee8b91d145024f6b360e285400bea2ac0fbdd86",
+    "build-v3.log": "da5e21ea4f4b0864d573a90ad8b88a93419ef972ae3b3defeb949ef828d856ba",
+    "inspect_versions.py": "9e50ff87b99e3e26e7a90126a38873454bc129a3d21cbb601bed7d9a9f7690e5",
+    "portable-image.json": "3a783e156ad3f6c53f0db33e653c3588b35f0ab1002eb41bd2b0b2a79de47d05",
+    "portable-public-checkpoints.json": "ad3b07db84567e6f42f4b476d2a6093689a676d80625ae386800286c85aa39d4",
+    "portable-public-validation.json": "3daf7243eb0cc9a1eb9feb3a784569b7252a0fc7881646a94a278e2f6561f861",
+    "portable-versions.json": "ed5498b37253525fd256d2ba06fd25c3e1f9851fe09fc2413e408fc033a14a8b",
+    "public_model.py": "52547f2d3ff7b94747a75ff4b3b14cada94775a19da6551128c2af0b1488bc16",
+    "requirements.txt": "b87a1ca9c5be461253cc4da62e6dccaf0cf211c11f1536e714704f0cda62e4ee",
+    "validate_public_checkpoints.py": "7bc284140671d73fb3027dc7878e6e76727e08a696cbae677ac17258dd6c362a",
+    "validate_public_model.py": "036b2295781e02374cc314781efbdb170f1018898daa02f966874e3c3feb0f20"
+  }
+}

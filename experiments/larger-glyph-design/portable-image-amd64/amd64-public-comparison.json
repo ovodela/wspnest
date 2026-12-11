@@ -1,0 +1,93 @@
+{
+  "status": "pass",
+  "utility_sha256": "52547f2d3ff7b94747a75ff4b3b14cada94775a19da6551128c2af0b1488bc16",
+  "tolerances_declared_before_comparison": {
+    "rtol": 1e-05,
+    "atol": 0.0001
+  },
+  "rows": [
+    {
+      "name": "synthetic",
+      "shape": [
+        2,
+        54,
+        13
+      ],
+      "logits_sha256": "69a412573524d40cce75fb0b01b97b82c69f3a7bc7691d128ce1cbd2f6005f2b",
+      "predictions_sha256": "85a1c97a7dc3f9b5f91ba2a0f3e0cf8fd2586843582bdfb9fb7560876ccfad1d",
+      "exact_logits": false,
+      "max_absolute_error": 2.9802322387695312e-08,
+      "mean_absolute_error": 5.241342822880487e-09,
+      "tolerant_logits_pass": true,
+      "exact_argmax_predictions": true,
+      "changed_argmax_positions": 0
+    },
+    {
+      "name": "case-00",
+      "shape": [
+        64,
+        54,
+        13
+      ],
+      "logits_sha256": "740a582e11e4dc767ab815328bf45ad05719b596105208d2a4faf78571e5030b",
+      "predictions_sha256": "eb39b3b4c97a4d412a6f75c0a978ec149b4acf5bd42893259a511d7cabc7e24b",
+      "exact_logits": false,
+      "max_absolute_error": 9.5367431640625e-06,
+      "mean_absolute_error": 1.003858938473582e-06,
+      "tolerant_logits_pass": true,
+      "exact_argmax_predictions": true,
+      "changed_argmax_positions": 0
+    },
+    {
+      "name": "case-01",
+      "shape": [
+        64,
+        54,
+        13
+      ],
+      "logits_sha256": "2892d425974b636b7ed3dcc7da4108d1ef28f3ebacdaac7ec0ff3614178c3fad",
+      "predictions_sha256": "4a0d18d9887fbd298993159b6e496da696e831b21592815a0ff743525d10314e",
+      "exact_logits": false,
+      "max_absolute_error": 8.58306884765625e-06,
+      "mean_absolute_error": 9.830681901648004e-07,
+      "tolerant_logits_pass": true,
+      "exact_argmax_predictions": true,
+      "changed_argmax_positions": 0
+    },
+    {
+      "name": "case-02",
+      "shape": [
+        64,
+        54,
+        13
+      ],
+      "logits_sha256": "95ce23bd2b546252438368d2fefdd71c34513612726c26c09c558e5b71f33904",
+      "predictions_sha256": "20093233eaf1a879898f1e4b7fe839b0e666809c2c08773a1f8219445b92183d",
+      "exact_logits": false,
+      "max_absolute_error": 7.62939453125e-06,
+      "mean_absolute_error": 9.044633045304364e-07,
+      "tolerant_logits_pass": true,
+      "exact_argmax_predictions": true,
+      "changed_argmax_positions": 0
+    },
+    {
+      "name": "case-03",
+      "shape": [
+        64,
+        54,
+        13
+      ],
+      "logits_sha256": "39aa8153113e84f57b4906be282ccfc2f09ec66be386358b68e229cb8907ad69",
+      "predictions_sha256": "6b30a10b2c60e617694df7007661d646dbe82ad99bb227d19deb895cf288923d",
+      "exact_logits": false,
+      "max_absolute_error": 7.62939453125e-06,
+      "mean_absolute_error": 9.018180897178134e-07,
+      "tolerant_logits_pass": true,
+      "exact_argmax_predictions": true,
+      "changed_argmax_positions": 0
+    }
+  ],
+  "numpy": "2.4.6",
+  "reference": "/opt/output/arm64-logits.npz",
+  "output_sha256": "574b5c30fd051073eb9d2a829013d4c5334312a352fb17428729e861aac060fe"
+}

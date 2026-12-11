@@ -1,0 +1,181 @@
+{
+  "status": "pass",
+  "arm64_files": [
+    {
+      "path": "experiments/larger-glyph-design/portable-image/.dockerignore",
+      "expected": "8e0f0b3b535fc390bc96b827216a7968dca667e04c0e7183e9f2913c824dada2",
+      "actual": "8e0f0b3b535fc390bc96b827216a7968dca667e04c0e7183e9f2913c824dada2",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/Dockerfile",
+      "expected": "a143f25c47d1ad02014752801cd7c91c0e4f20947c5785db037747459d574870",
+      "actual": "a143f25c47d1ad02014752801cd7c91c0e4f20947c5785db037747459d574870",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/Dockerfile.build-v1",
+      "expected": "31a5ec70f053eceee1339eb735459a4b994a3445fd87b0abcb6741e770efb391",
+      "actual": "31a5ec70f053eceee1339eb735459a4b994a3445fd87b0abcb6741e770efb391",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/README.md",
+      "expected": "4f5a1bb65d5afa1d4ee1c048103d412f39ac7bf34c6f98036261bfead5e4fc4d",
+      "actual": "4f5a1bb65d5afa1d4ee1c048103d412f39ac7bf34c6f98036261bfead5e4fc4d",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/active-image-after.json",
+      "expected": "16ede3fb491f7761bd54188f9cc9c57ad334be13acb954d01b7624ebd08a8649",
+      "actual": "16ede3fb491f7761bd54188f9cc9c57ad334be13acb954d01b7624ebd08a8649",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/active-public-checkpoints.json",
+      "expected": "ad3b07db84567e6f42f4b476d2a6093689a676d80625ae386800286c85aa39d4",
+      "actual": "ad3b07db84567e6f42f4b476d2a6093689a676d80625ae386800286c85aa39d4",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/active-public-validation.json",
+      "expected": "3daf7243eb0cc9a1eb9feb3a784569b7252a0fc7881646a94a278e2f6561f861",
+      "actual": "3daf7243eb0cc9a1eb9feb3a784569b7252a0fc7881646a94a278e2f6561f861",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/active-versions.json",
+      "expected": "083e63fff9dbaf2357dd63fd4336b14c7ce2cb9a1b4adb08abc5b2d1dc017b45",
+      "actual": "083e63fff9dbaf2357dd63fd4336b14c7ce2cb9a1b4adb08abc5b2d1dc017b45",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/build-v1.log",
+      "expected": "f023627154f668203d59301c044668b312d7b57e9231f9f8caf750e5fcc31238",
+      "actual": "f023627154f668203d59301c044668b312d7b57e9231f9f8caf750e5fcc31238",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/build-v2.log",
+      "expected": "2744e9ace621aec2b1bd38217ee8b91d145024f6b360e285400bea2ac0fbdd86",
+      "actual": "2744e9ace621aec2b1bd38217ee8b91d145024f6b360e285400bea2ac0fbdd86",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/build-v3.log",
+      "expected": "da5e21ea4f4b0864d573a90ad8b88a93419ef972ae3b3defeb949ef828d856ba",
+      "actual": "da5e21ea4f4b0864d573a90ad8b88a93419ef972ae3b3defeb949ef828d856ba",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/inspect_versions.py",
+      "expected": "9e50ff87b99e3e26e7a90126a38873454bc129a3d21cbb601bed7d9a9f7690e5",
+      "actual": "9e50ff87b99e3e26e7a90126a38873454bc129a3d21cbb601bed7d9a9f7690e5",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/portable-image.json",
+      "expected": "3a783e156ad3f6c53f0db33e653c3588b35f0ab1002eb41bd2b0b2a79de47d05",
+      "actual": "3a783e156ad3f6c53f0db33e653c3588b35f0ab1002eb41bd2b0b2a79de47d05",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/portable-public-checkpoints.json",
+      "expected": "ad3b07db84567e6f42f4b476d2a6093689a676d80625ae386800286c85aa39d4",
+      "actual": "ad3b07db84567e6f42f4b476d2a6093689a676d80625ae386800286c85aa39d4",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/portable-public-validation.json",
+      "expected": "3daf7243eb0cc9a1eb9feb3a784569b7252a0fc7881646a94a278e2f6561f861",
+      "actual": "3daf7243eb0cc9a1eb9feb3a784569b7252a0fc7881646a94a278e2f6561f861",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/portable-versions.json",
+      "expected": "ed5498b37253525fd256d2ba06fd25c3e1f9851fe09fc2413e408fc033a14a8b",
+      "actual": "ed5498b37253525fd256d2ba06fd25c3e1f9851fe09fc2413e408fc033a14a8b",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/provenance.json",
+      "expected": "9923d42f8ab95230c4c4b6e2322fd55a5ca222e1e753dab5224f1c8ba18b74b2",
+      "actual": "9923d42f8ab95230c4c4b6e2322fd55a5ca222e1e753dab5224f1c8ba18b74b2",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/public_model.py",
+      "expected": "52547f2d3ff7b94747a75ff4b3b14cada94775a19da6551128c2af0b1488bc16",
+      "actual": "52547f2d3ff7b94747a75ff4b3b14cada94775a19da6551128c2af0b1488bc16",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/requirements.txt",
+      "expected": "b87a1ca9c5be461253cc4da62e6dccaf0cf211c11f1536e714704f0cda62e4ee",
+      "actual": "b87a1ca9c5be461253cc4da62e6dccaf0cf211c11f1536e714704f0cda62e4ee",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/validate_public_checkpoints.py",
+      "expected": "7bc284140671d73fb3027dc7878e6e76727e08a696cbae677ac17258dd6c362a",
+      "actual": "7bc284140671d73fb3027dc7878e6e76727e08a696cbae677ac17258dd6c362a",
+      "unchanged": true
+    },
+    {
+      "path": "experiments/larger-glyph-design/portable-image/validate_public_model.py",
+      "expected": "036b2295781e02374cc314781efbdb170f1018898daa02f966874e3c3feb0f20",
+      "actual": "036b2295781e02374cc314781efbdb170f1018898daa02f966874e3c3feb0f20",
+      "unchanged": true
+    }
+  ],
+  "preregistered_amd64_inputs": [
+    {
+      "path": ".dockerignore",
+      "expected": "8e0f0b3b535fc390bc96b827216a7968dca667e04c0e7183e9f2913c824dada2",
+      "actual": "8e0f0b3b535fc390bc96b827216a7968dca667e04c0e7183e9f2913c824dada2",
+      "unchanged": true
+    },
+    {
+      "path": "Dockerfile",
+      "expected": "04bac429a1ed7710b62c166d4e29c5de50deb2ec25b5aa92c8b153c3a9d43075",
+      "actual": "04bac429a1ed7710b62c166d4e29c5de50deb2ec25b5aa92c8b153c3a9d43075",
+      "unchanged": true
+    },
+    {
+      "path": "arm64-source-snapshot.json",
+      "expected": "93f633ddf4509d77945060b09c26e6f092fa14351c3554119d4dc9b60ec6c9ea",
+      "actual": "93f633ddf4509d77945060b09c26e6f092fa14351c3554119d4dc9b60ec6c9ea",
+      "unchanged": true
+    },
+    {
+      "path": "compare_public.py",
+      "expected": "634d0a696824b68e6c4e4ae503e5cecfd98ce875fef83892edc7827cf61c56c0",
+      "actual": "634d0a696824b68e6c4e4ae503e5cecfd98ce875fef83892edc7827cf61c56c0",
+      "unchanged": true
+    },
+    {
+      "path": "inspect_versions.py",
+      "expected": "9e50ff87b99e3e26e7a90126a38873454bc129a3d21cbb601bed7d9a9f7690e5",
+      "actual": "9e50ff87b99e3e26e7a90126a38873454bc129a3d21cbb601bed7d9a9f7690e5",
+      "unchanged": true
+    },
+    {
+      "path": "public_model.py",
+      "expected": "52547f2d3ff7b94747a75ff4b3b14cada94775a19da6551128c2af0b1488bc16",
+      "actual": "52547f2d3ff7b94747a75ff4b3b14cada94775a19da6551128c2af0b1488bc16",
+      "unchanged": true
+    },
+    {
+      "path": "requirements.txt",
+      "expected": "b87a1ca9c5be461253cc4da62e6dccaf0cf211c11f1536e714704f0cda62e4ee",
+      "actual": "b87a1ca9c5be461253cc4da62e6dccaf0cf211c11f1536e714704f0cda62e4ee",
+      "unchanged": true
+    },
+    {
+      "path": "validate_public_model.py",
+      "expected": "036b2295781e02374cc314781efbdb170f1018898daa02f966874e3c3feb0f20",
+      "actual": "036b2295781e02374cc314781efbdb170f1018898daa02f966874e3c3feb0f20",
+      "unchanged": true
+    }
+  ]
+}

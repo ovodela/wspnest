@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "declared_at_utc": "2026-12-11T06:11:08.426132+00:00",
+  "status": "separate amd64 build and public-only emulated validation; no active task changes",
+  "base_images": {
+    "python": "python:3.12-slim@sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217",
+    "node": "node:22.16.0-bookworm-slim@sha256:1471ea646673136b8308550ac14b36d847ffb21c24bc31828279e443c924e488"
+  },
+  "target_architecture": "linux/amd64",
+  "observed_host_image_architecture": "arm64",
+  "runtime_versions": "Exact requirements.txt and Dockerfile pins copied from completed arm64 recipe; no fallback versions",
+  "builder": {
+    "name": "wspnest-portable-amd64-isolated-20261211",
+    "memory": "2GiB",
+    "cpus": 2,
+    "default_builder_unchanged": true
+  },
+  "new_tag": "wspnest-larger-glyph-portable-amd64:20261211-v1",
+  "public_comparison": {
+    "synthetic_seed": 20261211,
+    "cases": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "images_per_case": 64,
+    "reference_image": "wspnest-larger-glyph-portable:20261211-v1",
+    "rtol": 1e-05,
+    "atol": 0.0001,
+    "predictions": "all argmax positions must match; report differences rather than claim exactness",
+    "private_targets": false
+  },
+  "input_source_sha256": {
+    ".dockerignore": "8e0f0b3b535fc390bc96b827216a7968dca667e04c0e7183e9f2913c824dada2",
+    "Dockerfile": "04bac429a1ed7710b62c166d4e29c5de50deb2ec25b5aa92c8b153c3a9d43075",
+    "arm64-source-snapshot.json": "93f633ddf4509d77945060b09c26e6f092fa14351c3554119d4dc9b60ec6c9ea",
+    "compare_public.py": "634d0a696824b68e6c4e4ae503e5cecfd98ce875fef83892edc7827cf61c56c0",
+    "inspect_versions.py": "9e50ff87b99e3e26e7a90126a38873454bc129a3d21cbb601bed7d9a9f7690e5",
+    "public_model.py": "52547f2d3ff7b94747a75ff4b3b14cada94775a19da6551128c2af0b1488bc16",
+    "requirements.txt": "b87a1ca9c5be461253cc4da62e6dccaf0cf211c11f1536e714704f0cda62e4ee",
+    "validate_public_model.py": "036b2295781e02374cc314781efbdb170f1018898daa02f966874e3c3feb0f20"
+  },
+  "limitations": [
+    "Emulation on this Docker host is not nativeGCP timing/performance validation.",
+    "Only public forward computations and version metadata are tested, no privategrader/agent/backend inference.",
+    "Arm64 predecessor recipe/receipts and active nativeimages must remain unchanged."
+  ]
+}

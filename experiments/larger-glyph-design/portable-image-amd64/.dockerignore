@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!requirements.txt
+!inspect_versions.py
+!validate_public_model.py
+!public_model.py

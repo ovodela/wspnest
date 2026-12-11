@@ -1,0 +1,42 @@
+{
+  "checks_passed": 1201,
+  "mismatches": 0,
+  "artifact_sha256": "dba3501cbb705a32797c9ad05de489fdfe9fbd284d86237af1376dee7272fe78",
+  "artifact_bytes": 54623,
+  "results_sha256": "734f8a97fc7dcf7fea506eba3ae562d567456e5e2d4e2847432951ce28d02b2a",
+  "protocol_sha256": "afb9958e43910a81ced62327d674dcc9c62555fa80c49a987bd9ff52e86038ab",
+  "replay_source_sha256": "8c1a4a343a9799f460650b2583efec8d313a0535d358ccbe202e2d515326ee37",
+  "shift_case_means": {
+    "primary": [
+      0.2550968036689513,
+      0.23046417551684728,
+      0.23199802963146354,
+      0.23952706163222726
+    ],
+    "majority": [
+      0.25097747406795573,
+      0.22961326552816044,
+      0.22664762011213968,
+      0.24119866891145306
+    ]
+  },
+  "shift_exact4case_bootstrap": {
+    "primary": {
+      "n_ordered_resamples": 256,
+      "mean": 0.23927151761237236,
+      "percentile_2_5": 0.2312311025741554,
+      "percentile_97_5": 0.2493221101595794,
+      "min": 0.23046417551684728,
+      "max": 0.2550968036689513
+    },
+    "majority": {
+      "n_ordered_resamples": 256,
+      "mean": 0.2371092571549272,
+      "percentile_2_5": 0.22813044282015005,
+      "percentile_97_5": 0.2460880714897044,
+      "min": 0.22664762011213968,
+      "max": 0.25097747406795573
+    }
+  },
+  "scope": "Every random and shifted bitmap deterministically regenerated from the frozen protocol, checked against every saved class-IoU score, and archived without selection. Original scoring results unchanged."
+}

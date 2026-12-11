@@ -1,0 +1,39 @@
+{
+  "architecture": "x86_64",
+  "claude": "2.1.337 (Claude Code)",
+  "codex": "codex-cli 0.175.0",
+  "node": "v22.16.0",
+  "npm": "9.2.0",
+  "os": {
+    "ID": "debian",
+    "VERSION_CODENAME": "trixie",
+    "VERSION_ID": "13"
+  },
+  "packages": {
+    "Jinja2": "3.1.6",
+    "MarkupSafe": "3.0.3",
+    "filelock": "4.2.4",
+    "fsspec": "2026.9.0",
+    "mpmath": "1.3.0",
+    "networkx": "3.7",
+    "numpy": "2.4.6",
+    "pip": "25.0.1",
+    "scipy": "1.18.1",
+    "setuptools": "78.1.0",
+    "sympy": "1.14.0",
+    "torch": "2.15.0+cpu",
+    "typing_extensions": "4.16.0",
+    "uv": "0.9.21"
+  },
+  "python": "3.12.16",
+  "system_packages": {
+    "asciinema": "2.4.0-1",
+    "ca-certificates": "20250419+deb13u1",
+    "curl": null,
+    "git": null,
+    "nodejs": null,
+    "npm": null,
+    "tmux": "3.5a-3",
+    "xz-utils": ""
+  }
+}
