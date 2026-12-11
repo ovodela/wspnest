@@ -1,0 +1,9 @@
+{
+  "archive": "/Users/omkarv/Documents/basin/rl-envs/evaluation-artifacts/larger-glyph-native-v1/independent-audit/sanitized-evidence.tar.gz",
+  "sha256": "b4ca48f6c92e425b22690953a7982dae89473e1171ccbdaef6ed8c45a66b2e4a",
+  "bytes": 43809,
+  "manifest_sha256": "acb814caad9ead50f8b6386fa5b325ea007f4eae7b679d33bf4d404342ec647e",
+  "files": 25,
+  "all_member_bytes_and_sha256_verified": true,
+  "curated_results_sha256": "85f21c4ed5b1b42ebe2d79544e724a53fa54c954e1deeda7c8d29032450940b2"
+}

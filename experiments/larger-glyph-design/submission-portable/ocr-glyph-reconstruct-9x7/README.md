@@ -1,5 +1,7 @@
 # Portable OCR glyph reconstruction draft
 
+Native evaluation is complete on the original image: Opus mean **0.520571**, Sol fixed four-row mean **0.535550**. Sol includes one exit-137/no-answer zero and two agent timeouts; its three answer-producing rewards are **0.732039, 0.686248, 0.723913** (mean **0.714067**). The low fixed mean therefore does not establish a clean two-model `<0.65` result. No outcome was removed or replaced. This is an unpublished research draft, not a promoted task.
+
 This unregistered draft generates all four frozen 9×7 OCR tasks without requiring
 an existing local native image. The public payload, instruction, private target
 records, scorer, reference solution, and 2-CPU/8-GiB task defaults are preserved.

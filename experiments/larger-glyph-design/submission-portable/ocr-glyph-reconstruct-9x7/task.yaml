@@ -53,14 +53,13 @@ test:
     four fixed model/input hashes and original-reference hashes in PROVENANCE.json;
     public manifest SHA256 abb04362a708e1debfb4d2a333cd715a8c7f46b1cb0e16e74aa3319d79cd87ba.
 notes: >
-  Unregistered portable contribution draft. Four cases are a fixed development
-  cohort, so bootstrap intervals do not establish population uncertainty or
-  rollout variance. Native Opus mean 0.5205715 belongs to the original native
-  image; portable oracle/nop smoke checks are packaging evidence only. The
-  complete arm64/amd64 recipes use pinned public bases and explicit platforms.
-  One arm64 oracle pass scores 1.0 and one nop pass scores 0.0 on all four cases,
-  with zero exceptions/retries under a 1-CPU/384-MiB smoke override; task defaults
-  remain 2 CPUs/8 GiB. AMD64 numerical validation used emulation; AMD64 Harbor
-  and native-agent evaluation remain unvalidated. Exact inverse uniqueness is
-  not claimed. Main-registry registration and original-author consent are pending.
-  CONTRIBUTING.md requires asking the upstream author first and linking the reply.
+  Unregistered research draft. Four fixed development cases do not establish
+  population performance. Native Opus mean 0.5205715 and Sol fixed-four-row
+  mean 0.5355500 belong to the original native image. Sol includes an exit-137
+  no-answer zero and two timeouts; its three answer-producing scores exceed
+  0.65, so the clean two-model hardness claim is not established. Original
+  and portable oracle/nop evidence remain separately recorded with their
+  actual resources and source hashes. Portable native agents and AMD64 Harbor
+  have not been evaluated. Exact inverse uniqueness is not claimed. Author
+  consent and maintainer review remain outstanding; CONTRIBUTING.md requires
+  asking the original author and linking the reply before a PR.

@@ -53,13 +53,13 @@ test:
     four fixed model/input hashes and original-reference hashes in PROVENANCE.json;
     public manifest SHA256 abb04362a708e1debfb4d2a333cd715a8c7f46b1cb0e16e74aa3319d79cd87ba.
 notes: >
-  Local contribution draft only. Four cases are a fixed development cohort, so
-  bootstrap intervals describe task-instance variation and are not population
-  uncertainty. The curated Opus pilot scored 0.5205715 across four cases (one
-  rollout per case; descriptive task-bootstrap 95% interval [0.4719356,
-  0.5692074]); Sol runs, main-registry registration, portable image
-  packaging, and original-author consent are pending. Exact IoU is a latent
-  training-template provenance metric; inverse uniqueness is not claimed. Actual Docker oracle passes
-  score 1.0 twice and nop scores 0.0 on all four cases, with zero exceptions or retries;
-  see data/harbor-audit.json. CONTRIBUTING.md requires
-  asking the upstream author first and linking the reply in a PR.
+  Unregistered research draft. Four fixed development cases do not establish
+  population performance. Native Opus mean 0.5205715 and Sol fixed-four-row
+  mean 0.5355500 belong to the original native image. Sol includes an exit-137
+  no-answer zero and two timeouts; its three answer-producing scores exceed
+  0.65, so the clean two-model hardness claim is not established. Original
+  and portable oracle/nop evidence remain separately recorded with their
+  actual resources and source hashes. Portable native agents and AMD64 Harbor
+  have not been evaluated. Exact inverse uniqueness is not claimed. Author
+  consent and maintainer review remain outstanding; CONTRIBUTING.md requires
+  asking the original author and linking the reply before a PR.

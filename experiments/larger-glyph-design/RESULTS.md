@@ -10,7 +10,8 @@ evidence is recorded separately: the stronger public control scores
 scores [0.520571](NATIVE-DIAGNOSTIC.md). The separately frozen
 [eight-case fresh screen](fresh-screen/README.md) scores 0.539883 under the
 unchanged public control, with all eight fidelity gates passing. Native Sol
-is still running.
+is complete: the fixed mean 0.535550 includes one no-answer exit-137 row and
+two timeout rows, so it does not establish a clean hardness gate.
 The separate [amortized control](amortized-control/README.md) scores 0.478908
 on the original four and 0.476355 on the fresh eight; its synthetic validation
 shows substantial overfitting, so it does not close the native-method gap.

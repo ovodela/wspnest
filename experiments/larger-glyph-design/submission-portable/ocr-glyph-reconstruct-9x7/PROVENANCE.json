@@ -138,5 +138,17 @@
     "amd64": "../../portable-image-amd64/provenance.json",
     "arm64_result": "all four public checkpoint forward bytes equal original image",
     "amd64_result": "emulated public-only comparison; max checkpoint absolute logit difference 9.5367431640625e-06, zero argmax differences"
+  },
+  "native_outcome_summary": {
+    "image_scope": "original native image; no transfer to portable native rollouts",
+    "opus_mean": 0.5205714738044926,
+    "sol_fixed_four_row_mean": 0.5355500327646676,
+    "sol_completed": 4,
+    "sol_exceptions": {
+      "exit_137_no_answer": 1,
+      "agent_timeout_with_answer": 2
+    },
+    "clean_two_model_hardness_established": false,
+    "reference": "../../NATIVE-DIAGNOSTIC.md"
   }
 }

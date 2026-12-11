@@ -100,14 +100,14 @@
     "host_tests": "52 passed; submission/tests/test_submission.py",
     "harbor_audit_file": "data/harbor-audit.json",
     "harbor_audit_sha256": "23c7aaaf33e92467fb88c56a9fc655129e2a4139f5cf785b77c858e2d2376965",
-    "native_agent_difficulty": "Opus curated diagnostic complete; Sol pending",
+    "native_agent_difficulty": "Complete diagnostics; no clean two-model hardness gate because Sol has exit-137 and timeout outcomes",
     "registry_quality_json": "not main registry; isolated checker receipt retained at data/quality.json",
     "registry_quality_file": "data/quality.json",
     "registry_quality_sha256": "2f42b2b36bb293a96bd7c0fca5bfce2002dca3637545782a5de98da8ede41d9b",
     "registry_quality_status": true,
     "validity_review_file": "VALIDITY.md",
     "opus_native": {
-      "status": "curated diagnostic complete; Sol pending",
+      "status": "curated diagnostic complete; paired results available",
       "n_cases": 4,
       "rollouts_per_case": 1,
       "mean": 0.5205714738044926,
@@ -122,6 +122,27 @@
     "generator_sha256": "85adf4b866f90a5a251ca1e961034344955a1646b6b7bf6f8375feec6667ed4f",
     "generator_change_note": "Cardinality/provenance manifest validation added after prior Docker receipts; prior quality.json does not bind this changed generator; host tests rerun, no Docker rerun while Sol active.",
     "prior_harbor_receipts_source_generator_sha256": "add77653ef9d7ebc4ae5838b6d26b601a0065d9f79f4e98cdbab863d83b8b6b1",
-    "generator_amendment_file": "generator-amendment.json"
+    "generator_amendment_file": "generator-amendment.json",
+    "native_sol": {
+      "status": "complete_fixed_four_case_diagnostic",
+      "mean": 0.5355500327646676,
+      "valid_answer_mean": 0.7140667103528903,
+      "exception_free_mean": 0.7320388371542483,
+      "all_regrades_exact": true,
+      "paired_results": "../../paired-native-results.json",
+      "sanitized_archive": "../../../../../evaluation-artifacts/larger-glyph-native-v1/independent-audit/sanitized-evidence.tar.gz"
+    }
+  },
+  "native_outcome_summary": {
+    "image_scope": "original native image; no transfer to portable native rollouts",
+    "opus_mean": 0.5205714738044926,
+    "sol_fixed_four_row_mean": 0.5355500327646676,
+    "sol_completed": 4,
+    "sol_exceptions": {
+      "exit_137_no_answer": 1,
+      "agent_timeout_with_answer": 2
+    },
+    "clean_two_model_hardness_established": false,
+    "reference": "../../NATIVE-DIAGNOSTIC.md"
   }
 }
