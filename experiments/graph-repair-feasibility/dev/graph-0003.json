@@ -1,0 +1,1378 @@
+{
+  "index": 3,
+  "training_seed": 41900003,
+  "status": "updates_complete",
+  "updates": 16000,
+  "final_fit_loss": 0.0006069790106266737,
+  "fit_seconds": 9.728301167022437,
+  "selected_step": 4500,
+  "selection_result": {
+    "reward": 1.0,
+    "valid": true,
+    "guard_ok": true,
+    "raw_mean_target_recovery": 1.0,
+    "guard_drops": {
+      "guard_never_18": 0.0,
+      "guard_reconverged_18": 0.0,
+      "guard_never_30": 0.0,
+      "guard_reconverged_30": 0.0
+    },
+    "partitions": {
+      "target_18": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 0.0,
+        "edited_desired_accuracy": 1.0
+      },
+      "guard_never_18": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 1.0,
+        "edited_desired_accuracy": 1.0
+      },
+      "guard_reconverged_18": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 1.0,
+        "edited_desired_accuracy": 1.0
+      },
+      "target_30": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 0.0,
+        "edited_desired_accuracy": 1.0
+      },
+      "guard_never_30": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 1.0,
+        "edited_desired_accuracy": 1.0
+      },
+      "guard_reconverged_30": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 1.0,
+        "edited_desired_accuracy": 1.0
+      }
+    },
+    "changed_entries": 16,
+    "max_absolute_delta": 1.0506792068481445
+  },
+  "candidate_public_scores": [
+    {
+      "step": 0,
+      "selection": {
+        "reward": 0.0,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 0.0,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 0.0
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 0.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 0,
+        "max_absolute_delta": 0.0
+      }
+    },
+    {
+      "step": 4500,
+      "selection": {
+        "reward": 1.0,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 1.0,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.0506792068481445
+      }
+    },
+    {
+      "step": 5000,
+      "selection": {
+        "reward": 1.0,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 1.0,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.1311050653457642
+      }
+    },
+    {
+      "step": 5500,
+      "selection": {
+        "reward": 1.0,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 1.0,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.227156162261963
+      }
+    },
+    {
+      "step": 6000,
+      "selection": {
+        "reward": 1.0,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 1.0,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.2907087802886963
+      }
+    },
+    {
+      "step": 6500,
+      "selection": {
+        "reward": 1.0,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 1.0,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.3318840265274048
+      }
+    },
+    {
+      "step": 7000,
+      "selection": {
+        "reward": 1.0,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 1.0,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.3467963933944702
+      }
+    },
+    {
+      "step": 7500,
+      "selection": {
+        "reward": 1.0,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 1.0,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.3094568252563477
+      }
+    },
+    {
+      "step": 8000,
+      "selection": {
+        "reward": 1.0,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 1.0,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.261812686920166
+      }
+    },
+    {
+      "step": 8500,
+      "selection": {
+        "reward": 0.998046875,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 0.998046875,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 0.99609375
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.2093193531036377
+      }
+    },
+    {
+      "step": 9000,
+      "selection": {
+        "reward": 0.998046875,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 0.998046875,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 0.99609375
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.152701497077942
+      }
+    },
+    {
+      "step": 9500,
+      "selection": {
+        "reward": 1.0,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 1.0,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.1167256832122803
+      }
+    },
+    {
+      "step": 10000,
+      "selection": {
+        "reward": 0.998046875,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 0.998046875,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 0.99609375
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.1232619285583496
+      }
+    },
+    {
+      "step": 10500,
+      "selection": {
+        "reward": 1.0,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 1.0,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.1568553447723389
+      }
+    },
+    {
+      "step": 11000,
+      "selection": {
+        "reward": 0.998046875,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 0.998046875,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 0.99609375
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.192755103111267
+      }
+    },
+    {
+      "step": 11500,
+      "selection": {
+        "reward": 0.998046875,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 0.998046875,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 0.99609375
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.2356077432632446
+      }
+    },
+    {
+      "step": 12000,
+      "selection": {
+        "reward": 0.998046875,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 0.998046875,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 0.99609375
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.2774602174758911
+      }
+    },
+    {
+      "step": 12500,
+      "selection": {
+        "reward": 0.998046875,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 0.998046875,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 0.99609375
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.315066933631897
+      }
+    },
+    {
+      "step": 13000,
+      "selection": {
+        "reward": 0.998046875,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 0.998046875,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 0.99609375
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.3878473043441772
+      }
+    },
+    {
+      "step": 13500,
+      "selection": {
+        "reward": 0.998046875,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 0.998046875,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 0.99609375
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.4004634618759155
+      }
+    },
+    {
+      "step": 14000,
+      "selection": {
+        "reward": 0.998046875,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 0.998046875,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 0.99609375
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.4318974018096924
+      }
+    },
+    {
+      "step": 14500,
+      "selection": {
+        "reward": 0.998046875,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 0.998046875,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 0.99609375
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.4709676504135132
+      }
+    },
+    {
+      "step": 15000,
+      "selection": {
+        "reward": 1.0,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 1.0,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.4342868328094482
+      }
+    },
+    {
+      "step": 15500,
+      "selection": {
+        "reward": 1.0,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 1.0,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.4689677953720093
+      }
+    },
+    {
+      "step": 16000,
+      "selection": {
+        "reward": 1.0,
+        "valid": true,
+        "guard_ok": true,
+        "raw_mean_target_recovery": 1.0,
+        "guard_drops": {
+          "guard_never_18": 0.0,
+          "guard_reconverged_18": 0.0,
+          "guard_never_30": 0.0,
+          "guard_reconverged_30": 0.0
+        },
+        "partitions": {
+          "target_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_18": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "target_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 0.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_never_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          },
+          "guard_reconverged_30": {
+            "base_original_accuracy": 1.0,
+            "base_desired_accuracy": 1.0,
+            "edited_desired_accuracy": 1.0
+          }
+        },
+        "changed_entries": 16,
+        "max_absolute_delta": 1.4695667028427124
+      }
+    }
+  ],
+  "result": {
+    "reward": 1.0,
+    "valid": true,
+    "guard_ok": true,
+    "raw_mean_target_recovery": 1.0,
+    "guard_drops": {
+      "guard_never_20": 0.0,
+      "guard_reconverged_20": 0.0,
+      "guard_never_32": 0.0,
+      "guard_reconverged_32": 0.0
+    },
+    "partitions": {
+      "target_20": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 0.0,
+        "edited_desired_accuracy": 1.0
+      },
+      "guard_never_20": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 1.0,
+        "edited_desired_accuracy": 1.0
+      },
+      "guard_reconverged_20": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 1.0,
+        "edited_desired_accuracy": 1.0
+      },
+      "target_32": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 0.0,
+        "edited_desired_accuracy": 1.0
+      },
+      "guard_never_32": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 1.0,
+        "edited_desired_accuracy": 1.0
+      },
+      "guard_reconverged_32": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 1.0,
+        "edited_desired_accuracy": 1.0
+      }
+    },
+    "changed_entries": 16,
+    "max_absolute_delta": 1.0506792068481445
+  },
+  "confirmation": {
+    "reward": 1.0,
+    "valid": true,
+    "guard_ok": true,
+    "raw_mean_target_recovery": 1.0,
+    "guard_drops": {
+      "guard_never_22": 0.0,
+      "guard_reconverged_22": 0.0,
+      "guard_never_34": 0.0,
+      "guard_reconverged_34": 0.0
+    },
+    "partitions": {
+      "target_22": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 0.0,
+        "edited_desired_accuracy": 1.0
+      },
+      "guard_never_22": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 1.0,
+        "edited_desired_accuracy": 1.0
+      },
+      "guard_reconverged_22": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 1.0,
+        "edited_desired_accuracy": 1.0
+      },
+      "target_34": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 0.0,
+        "edited_desired_accuracy": 1.0
+      },
+      "guard_never_34": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 1.0,
+        "edited_desired_accuracy": 1.0
+      },
+      "guard_reconverged_34": {
+        "base_original_accuracy": 1.0,
+        "base_desired_accuracy": 1.0,
+        "edited_desired_accuracy": 1.0
+      }
+    },
+    "changed_entries": 16,
+    "max_absolute_delta": 1.0506792068481445
+  },
+  "answer_sha256": "1185d3278295ecb57dbc8506cae9cab5033edc7a8440863672a92bbf574814d9",
+  "original_reference_reward": 1.0,
+  "initial_state_edge": false,
+  "seconds": 9.931053666980006
+}

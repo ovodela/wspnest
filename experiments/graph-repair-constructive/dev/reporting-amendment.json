@@ -1,0 +1,7 @@
+{
+  "scope": "Final aggregate JSON boolean cast only; no numerical change or rerun",
+  "old_source_sha256": "56f33376aaf05979231f612e653e2867d71430cbeba3fc39c6fd8882f9dfae54",
+  "current_source_sha256": "66ce5b292fafa206b9b2cbf155863f75326f6a472111310982a256caa96409cf",
+  "native_calls": 0,
+  "training_retries": 0
+}
