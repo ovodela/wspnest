@@ -1,0 +1,2 @@
+a0cc8be164a545d7f3b6d2507da605a39a8aa5936724c99edc98c76c5ad69980  experiments/larger-glyph-public-control/ga_final/strong_control.py
+312d69aa58ed23ec0994c2c3070e4fa1255bc5c3124fd668135974edc42a8f52  experiments/larger-glyph-public-control/ga_final/STRONG_PROTOCOL.md

@@ -1,0 +1,6 @@
+{
+  "input": "case-00/standard.npy first four public images",
+  "maximum_absolute_forward_difference": 7.62939453125e-06,
+  "mean_absolute_forward_difference": 1.0709705975386896e-06,
+  "greedy_predictions_equal": true
+}
