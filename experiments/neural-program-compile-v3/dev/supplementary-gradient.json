@@ -1,0 +1,49 @@
+{
+  "case": "arith-v3-0001",
+  "protocol_sha256": "746881cdd07df3a5e69c2755770785a193ae532883275a73aa190fd8e3503db7",
+  "answer_sha256": "f792c086b4426e3cabc467d2b8f2826b791fefa79cb6fbaab14918590d1598f8",
+  "answer_bytes": 4835068,
+  "wall_seconds": 647.6775033751037,
+  "detail": {
+    "steps": 200000,
+    "seconds": 627.450056624948,
+    "final_fit_loss": 0.009940453805029392,
+    "selection": "last_checkpoint_only",
+    "hidden_layers_trained": 3,
+    "remaining_hidden_layers": "exact_identity"
+  },
+  "result": {
+    "reward": 0.8310546875,
+    "valid": true,
+    "contexts": {
+      "one": {
+        "n": 256,
+        "length": 1,
+        "final_exact": 0.91796875
+      },
+      "short": {
+        "n": 256,
+        "length": 8,
+        "final_exact": 0.80078125
+      },
+      "long": {
+        "n": 256,
+        "length": 32,
+        "final_exact": 0.796875
+      },
+      "very_long": {
+        "n": 256,
+        "length": 128,
+        "final_exact": 0.80859375
+      }
+    }
+  },
+  "independent_regrade": {
+    "reward": 0.8310546875,
+    "valid": true,
+    "exact": true,
+    "details_sha256": "79960157f9f80f800456b7c4251fff3f0536dbc78e7cabcc889e13c2d7f60656"
+  },
+  "artifact_root": "../evaluation-artifacts/neural-arithmetic-screen-v3",
+  "status": "supplementary evidence; preserves original40k result; generic control exceeds0.65"
+}

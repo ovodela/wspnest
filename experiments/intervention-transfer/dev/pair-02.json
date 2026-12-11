@@ -1,0 +1,275 @@
+{
+  "index": 2,
+  "seed": 43200020,
+  "base_effect_gate_pass": true,
+  "source_units": [
+    3,
+    25,
+    29,
+    45
+  ],
+  "source_intervention_selection": {
+    "candidates": 32,
+    "selection_min_effect": 0.111328125,
+    "uses_confirmation_data": false
+  },
+  "no_op": {
+    "reward": 0.0,
+    "valid": true,
+    "guard_ok": true,
+    "min_effect_recovery": 0.0,
+    "contexts": [
+      {
+        "context": 0,
+        "n": 4096,
+        "n_effect": 477,
+        "effect_prevalence": 0.116455078125,
+        "source_base_accuracy": 0.999755859375,
+        "target_base_accuracy": 1.0,
+        "effect_recovery": 0.0,
+        "preservation_change": 0.0
+      },
+      {
+        "context": 1,
+        "n": 4096,
+        "n_effect": 865,
+        "effect_prevalence": 0.211181640625,
+        "source_base_accuracy": 1.0,
+        "target_base_accuracy": 0.99951171875,
+        "effect_recovery": 0.0,
+        "preservation_change": 0.0
+      },
+      {
+        "context": 2,
+        "n": 4096,
+        "n_effect": 857,
+        "effect_prevalence": 0.209228515625,
+        "source_base_accuracy": 0.99951171875,
+        "target_base_accuracy": 0.99951171875,
+        "effect_recovery": 0.0,
+        "preservation_change": 0.0
+      },
+      {
+        "context": 3,
+        "n": 4096,
+        "n_effect": 603,
+        "effect_prevalence": 0.147216796875,
+        "source_base_accuracy": 1.0,
+        "target_base_accuracy": 0.99951171875,
+        "effect_recovery": 0.0,
+        "preservation_change": 0.0
+      }
+    ]
+  },
+  "random_mean": 0.0,
+  "public": {
+    "reward": 0.0,
+    "valid": true,
+    "guard_ok": false,
+    "min_effect_recovery": 0.8705202341079712,
+    "contexts": [
+      {
+        "context": 0,
+        "n": 4096,
+        "n_effect": 477,
+        "effect_prevalence": 0.116455078125,
+        "source_base_accuracy": 0.999755859375,
+        "target_base_accuracy": 1.0,
+        "effect_recovery": 0.955974817276001,
+        "preservation_change": 0.035921525210142136
+      },
+      {
+        "context": 1,
+        "n": 4096,
+        "n_effect": 865,
+        "effect_prevalence": 0.211181640625,
+        "source_base_accuracy": 1.0,
+        "target_base_accuracy": 0.99951171875,
+        "effect_recovery": 0.8705202341079712,
+        "preservation_change": 0.0355926975607872
+      },
+      {
+        "context": 2,
+        "n": 4096,
+        "n_effect": 857,
+        "effect_prevalence": 0.209228515625,
+        "source_base_accuracy": 0.99951171875,
+        "target_base_accuracy": 0.99951171875,
+        "effect_recovery": 0.8763127326965332,
+        "preservation_change": 0.06977462023496628
+      },
+      {
+        "context": 3,
+        "n": 4096,
+        "n_effect": 603,
+        "effect_prevalence": 0.147216796875,
+        "source_base_accuracy": 1.0,
+        "target_base_accuracy": 0.99951171875,
+        "effect_recovery": 0.9286898970603943,
+        "preservation_change": 0.053535643965005875
+      }
+    ]
+  },
+  "public_fit": {
+    "selection": {
+      "reward": 0.8824833631515503,
+      "valid": true,
+      "guard_ok": true,
+      "min_effect_recovery": 0.8824833631515503,
+      "contexts": [
+        {
+          "context": 0,
+          "n": 2048,
+          "n_effect": 243,
+          "effect_prevalence": 0.11865234375,
+          "source_base_accuracy": 1.0,
+          "target_base_accuracy": 0.9990234375,
+          "effect_recovery": 0.9382715821266174,
+          "preservation_change": 0.031024930998682976
+        },
+        {
+          "context": 1,
+          "n": 2048,
+          "n_effect": 451,
+          "effect_prevalence": 0.22021484375,
+          "source_base_accuracy": 1.0,
+          "target_base_accuracy": 0.9990234375,
+          "effect_recovery": 0.8824833631515503,
+          "preservation_change": 0.03694427013397217
+        },
+        {
+          "context": 2,
+          "n": 2048,
+          "n_effect": 435,
+          "effect_prevalence": 0.21240234375,
+          "source_base_accuracy": 1.0,
+          "target_base_accuracy": 1.0,
+          "effect_recovery": 0.8850574493408203,
+          "preservation_change": 0.047737136483192444
+        },
+        {
+          "context": 3,
+          "n": 2048,
+          "n_effect": 350,
+          "effect_prevalence": 0.1708984375,
+          "source_base_accuracy": 0.99951171875,
+          "target_base_accuracy": 0.99951171875,
+          "effect_recovery": 0.9342857003211975,
+          "preservation_change": 0.043580684810876846
+        }
+      ]
+    },
+    "candidate_count": 13,
+    "chosen": {
+      "schedule": 0,
+      "step": 4000
+    },
+    "uses_confirmation_data": false
+  },
+  "reference": {
+    "reward": 0.0,
+    "valid": true,
+    "guard_ok": false,
+    "min_effect_recovery": 0.8634772300720215,
+    "contexts": [
+      {
+        "context": 0,
+        "n": 4096,
+        "n_effect": 477,
+        "effect_prevalence": 0.116455078125,
+        "source_base_accuracy": 0.999755859375,
+        "target_base_accuracy": 1.0,
+        "effect_recovery": 0.9622641801834106,
+        "preservation_change": 0.03757944330573082
+      },
+      {
+        "context": 1,
+        "n": 4096,
+        "n_effect": 865,
+        "effect_prevalence": 0.211181640625,
+        "source_base_accuracy": 1.0,
+        "target_base_accuracy": 0.99951171875,
+        "effect_recovery": 0.884393036365509,
+        "preservation_change": 0.04178272932767868
+      },
+      {
+        "context": 2,
+        "n": 4096,
+        "n_effect": 857,
+        "effect_prevalence": 0.209228515625,
+        "source_base_accuracy": 0.99951171875,
+        "target_base_accuracy": 0.99951171875,
+        "effect_recovery": 0.8634772300720215,
+        "preservation_change": 0.05680765584111214
+      },
+      {
+        "context": 3,
+        "n": 4096,
+        "n_effect": 603,
+        "effect_prevalence": 0.147216796875,
+        "source_base_accuracy": 1.0,
+        "target_base_accuracy": 0.99951171875,
+        "effect_recovery": 0.9253731369972229,
+        "preservation_change": 0.04065273329615593
+      }
+    ]
+  },
+  "reference_fit": {
+    "selection": {
+      "reward": 0.8723897933959961,
+      "valid": true,
+      "guard_ok": true,
+      "min_effect_recovery": 0.8723897933959961,
+      "contexts": [
+        {
+          "context": 0,
+          "n": 2048,
+          "n_effect": 238,
+          "effect_prevalence": 0.1162109375,
+          "source_base_accuracy": 1.0,
+          "target_base_accuracy": 1.0,
+          "effect_recovery": 0.9495798349380493,
+          "preservation_change": 0.03038674034178257
+        },
+        {
+          "context": 1,
+          "n": 2048,
+          "n_effect": 462,
+          "effect_prevalence": 0.2255859375,
+          "source_base_accuracy": 0.99951171875,
+          "target_base_accuracy": 1.0,
+          "effect_recovery": 0.8939393758773804,
+          "preservation_change": 0.04981084540486336
+        },
+        {
+          "context": 2,
+          "n": 2048,
+          "n_effect": 431,
+          "effect_prevalence": 0.21044921875,
+          "source_base_accuracy": 0.99951171875,
+          "target_base_accuracy": 0.99951171875,
+          "effect_recovery": 0.8723897933959961,
+          "preservation_change": 0.04267161339521408
+        },
+        {
+          "context": 3,
+          "n": 2048,
+          "n_effect": 295,
+          "effect_prevalence": 0.14404296875,
+          "source_base_accuracy": 0.9990234375,
+          "target_base_accuracy": 1.0,
+          "effect_recovery": 0.9355932474136353,
+          "preservation_change": 0.03993154689669609
+        }
+      ]
+    },
+    "candidate_count": 13,
+    "chosen": {
+      "schedule": 0,
+      "step": 3200
+    },
+    "uses_confirmation_data": false
+  },
+  "artifact_sha256": "71b368f8694e4577ffb016089adc894fd9060e16a0c0643b297dc406ef750d53",
+  "seconds": 8.47895329107996
+}

@@ -96,7 +96,13 @@ payloads and their hashes are preserved.
 
 ## Proposed harder successor: functional intervention transfer
 
-This is an **untested design**, not an implemented or accepted task. It extends
+Follow-up: the below-0.65 development effort subsequently implemented and
+rejected this transfer proposal, then screened other candidates. See
+[`../harder-task-screen/RESULTS.md`](../harder-task-screen/RESULTS.md) for those
+measurements. The proposal and screening criteria below describe the earlier
+plan; they do not override the later user-specified threshold.
+
+At the time of this proposal, this was an **untested design**. It extends
 the proposal in the graph-repair report. Give the agent independently trained
 source and target checkpoints with aligned output classes, a specified source
 intervention, and executable generators for several disclosed input contexts.

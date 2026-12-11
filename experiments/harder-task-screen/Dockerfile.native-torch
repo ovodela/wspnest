@@ -1,0 +1,4 @@
+FROM wspnest-native-claude:2.1.337@sha256:9154682e47c8c8035a732829cc104e90b3d74520be4bbb4e7b1fdbcbc17e940b
+RUN python3 -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch==2.15.0
+ENV OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+WORKDIR /app
