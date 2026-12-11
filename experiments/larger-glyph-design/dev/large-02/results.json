@@ -1,0 +1,72 @@
+{
+  "variant": "large",
+  "case": 2,
+  "seed": 97510002,
+  "primitives": 405,
+  "reference_cer": 0.0016276041666666667,
+  "standard_cer": 0.0,
+  "reference_reward": 1.0,
+  "reference_fidelity_pass": true,
+  "top_iou": 0.5386589734045786,
+  "majority_iou": 0.5633011185512808,
+  "allink_iou": 0.34656083583831787,
+  "top_cer": 0.057942708333333336,
+  "majority_cer": 0.09537760416666667,
+  "public_diagnostic": [
+    {
+      "best_public_margin": 8.768702507019043,
+      "top32_mean_margin": 6.981894016265869
+    },
+    {
+      "best_public_margin": 10.262094497680664,
+      "top32_mean_margin": 8.269596099853516
+    },
+    {
+      "best_public_margin": 10.453808784484863,
+      "top32_mean_margin": 8.770150184631348
+    },
+    {
+      "best_public_margin": 8.229302406311035,
+      "top32_mean_margin": 6.014569282531738
+    },
+    {
+      "best_public_margin": 9.524670600891113,
+      "top32_mean_margin": 8.231979370117188
+    },
+    {
+      "best_public_margin": 10.994440078735352,
+      "top32_mean_margin": 9.481345176696777
+    },
+    {
+      "best_public_margin": 12.817039489746094,
+      "top32_mean_margin": 10.496744155883789
+    },
+    {
+      "best_public_margin": 12.43616771697998,
+      "top32_mean_margin": 9.312323570251465
+    },
+    {
+      "best_public_margin": 10.220179557800293,
+      "top32_mean_margin": 7.963557243347168
+    },
+    {
+      "best_public_margin": 10.801456451416016,
+      "top32_mean_margin": 9.01875114440918
+    },
+    {
+      "best_public_margin": 11.24465560913086,
+      "top32_mean_margin": 8.791332244873047
+    },
+    {
+      "best_public_margin": 8.808611869812012,
+      "top32_mean_margin": 7.334113121032715
+    }
+  ],
+  "seconds": 6.179283665958792,
+  "files_sha256": {
+    "top.npy": "8d7b7c553f999da719151de26f4b29478aa064ca31271986dae9bae8b882cd13",
+    "model.npz": "075c4676fe8de9995599d75e099e8ed5ada44730761b95cd908913d62dc1aec8",
+    "majority.npy": "cd2c0abfcd9e233ceea000c30aa0f5a8601131706e5e8a8837bccd312b7a96cb",
+    "reference.npy": "cf9ae6e8178efd59546235548b5c2aba3fb9e1bab8e2543db1efdb3d8b8433b4"
+  }
+}

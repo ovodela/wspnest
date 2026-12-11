@@ -1,0 +1,5 @@
+{
+  "shape": [12, 9, 7],
+  "alphabet": "0123456789AE",
+  "max_answer_bytes": 65536
+}

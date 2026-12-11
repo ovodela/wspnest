@@ -1,0 +1,72 @@
+{
+  "variant": "small",
+  "case": 3,
+  "seed": 97510003,
+  "primitives": 149,
+  "reference_cer": 0.0,
+  "standard_cer": 0.0,
+  "reference_reward": 1.0,
+  "reference_fidelity_pass": true,
+  "top_iou": 0.6638898615001557,
+  "majority_iou": 0.7010304560420658,
+  "allink_iou": 0.369047611951828,
+  "top_cer": 0.013997395833333334,
+  "majority_cer": 0.019205729166666668,
+  "public_diagnostic": [
+    {
+      "best_public_margin": 9.600343704223633,
+      "top32_mean_margin": 7.777808666229248
+    },
+    {
+      "best_public_margin": 13.930609703063965,
+      "top32_mean_margin": 11.967574119567871
+    },
+    {
+      "best_public_margin": 10.001254081726074,
+      "top32_mean_margin": 8.709688186645508
+    },
+    {
+      "best_public_margin": 9.224360466003418,
+      "top32_mean_margin": 7.455822467803955
+    },
+    {
+      "best_public_margin": 10.84663200378418,
+      "top32_mean_margin": 9.63155746459961
+    },
+    {
+      "best_public_margin": 12.89607048034668,
+      "top32_mean_margin": 11.162077903747559
+    },
+    {
+      "best_public_margin": 9.564654350280762,
+      "top32_mean_margin": 8.257637977600098
+    },
+    {
+      "best_public_margin": 7.393274307250977,
+      "top32_mean_margin": 5.825682640075684
+    },
+    {
+      "best_public_margin": 8.875533103942871,
+      "top32_mean_margin": 7.312972068786621
+    },
+    {
+      "best_public_margin": 7.964069366455078,
+      "top32_mean_margin": 6.2054219245910645
+    },
+    {
+      "best_public_margin": 9.72623348236084,
+      "top32_mean_margin": 7.648869514465332
+    },
+    {
+      "best_public_margin": 9.909330368041992,
+      "top32_mean_margin": 8.374610900878906
+    }
+  ],
+  "seconds": 5.108618375030346,
+  "files_sha256": {
+    "top.npy": "27965e2ced0160b29b8335b3bee5e9105cb5e39eca39e800213b7de577de299f",
+    "model.npz": "ee1762c23e37ce31db30a993775663a89240637e81a9068ac5f004815d7872a8",
+    "majority.npy": "5ba9c84a4b4e21cabdca3440cbc6ca665dd4b8039d186b5ea1869540135b60d8",
+    "reference.npy": "885e17e0ccf408b11a30380cd571fd23d73e2a81c8ff7d4cdaba7927585b5be3"
+  }
+}

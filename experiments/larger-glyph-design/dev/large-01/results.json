@@ -1,0 +1,72 @@
+{
+  "variant": "large",
+  "case": 1,
+  "seed": 97510001,
+  "primitives": 405,
+  "reference_cer": 0.0,
+  "standard_cer": 0.0,
+  "reference_reward": 1.0,
+  "reference_fidelity_pass": true,
+  "top_iou": 0.5443934556290878,
+  "majority_iou": 0.537620044825082,
+  "allink_iou": 0.33862432837486267,
+  "top_cer": 0.11100260416666667,
+  "majority_cer": 0.15234375,
+  "public_diagnostic": [
+    {
+      "best_public_margin": 16.413381576538086,
+      "top32_mean_margin": 14.21063232421875
+    },
+    {
+      "best_public_margin": 8.724918365478516,
+      "top32_mean_margin": 7.277447700500488
+    },
+    {
+      "best_public_margin": 10.6380615234375,
+      "top32_mean_margin": 7.947360038757324
+    },
+    {
+      "best_public_margin": 10.215986251831055,
+      "top32_mean_margin": 7.911600112915039
+    },
+    {
+      "best_public_margin": 14.485931396484375,
+      "top32_mean_margin": 11.170148849487305
+    },
+    {
+      "best_public_margin": 10.123749732971191,
+      "top32_mean_margin": 8.525152206420898
+    },
+    {
+      "best_public_margin": 11.979357719421387,
+      "top32_mean_margin": 10.00606918334961
+    },
+    {
+      "best_public_margin": 12.705106735229492,
+      "top32_mean_margin": 10.343233108520508
+    },
+    {
+      "best_public_margin": 14.103973388671875,
+      "top32_mean_margin": 10.92133617401123
+    },
+    {
+      "best_public_margin": 12.632575035095215,
+      "top32_mean_margin": 9.953949928283691
+    },
+    {
+      "best_public_margin": 8.317610740661621,
+      "top32_mean_margin": 7.277828216552734
+    },
+    {
+      "best_public_margin": 12.861530303955078,
+      "top32_mean_margin": 11.47130298614502
+    }
+  ],
+  "seconds": 6.191252417047508,
+  "files_sha256": {
+    "top.npy": "627f1c01cbe656ae1b98d9be594038d230ea5b1e1796f2c4a5a6ccbce179aa05",
+    "model.npz": "4feae0310c0ffa72f3820e4598343e52726b47db497d91d0c6a77e4610fded57",
+    "majority.npy": "046820301d9f42005cdce305cdf4b9a88b326e057d6f31cc02ab3554f22b53fd",
+    "reference.npy": "273422b1be042099598e13852692ca33d894ebfe3ff4cec8cf195eb0468e5007"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "checks": 62,
+  "rows": [
+    {
+      "case": 0,
+      "files_verified": 6,
+      "fidelity_pass": true
+    },
+    {
+      "case": 1,
+      "files_verified": 6,
+      "fidelity_pass": true
+    },
+    {
+      "case": 2,
+      "files_verified": 6,
+      "fidelity_pass": true
+    },
+    {
+      "case": 3,
+      "files_verified": 6,
+      "fidelity_pass": true
+    }
+  ],
+  "public_manifest_sha256": "abb04362a708e1debfb4d2a333cd715a8c7f46b1cb0e16e74aa3319d79cd87ba",
+  "protocol_sha256": "14702667802ecaa1f163f3454f5c24f851c0bd336f96207d4b8f768c309685f8",
+  "fidelity_sha256": "3bbc0419efb122134c83f6812a96963991927fa5dceb56842ba57ebbe99ec3c8",
+  "scope": "public files, preparation/fidelity protocol hashes, utility payload dimensions,405primitive equality,3sampler/render comparisons,4exactforward/CTC comparisons,trainingfunctionAST parity and allfourfrozenfidelityrows"
+}
