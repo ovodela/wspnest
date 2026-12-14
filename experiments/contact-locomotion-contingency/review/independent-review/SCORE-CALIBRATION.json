@@ -1,0 +1,118 @@
+{
+  "status": "PASS_PHYSICAL_SCORE_CALIBRATION",
+  "scope": "CPU-only controlled physical-state/history scoring checks; no learned controller, optimization, GPU, model calls or claimed whole-course feasibility. Quarter-ladder uses feasible historical flags with current initial-platform support.",
+  "env_sha256": "5d3f18680080503dc1cc26b99f707ef61af8aba87df33df04d961ace00ee79c1",
+  "cases": [
+    {
+      "case": "quarter_ladder_0",
+      "physical_fraction": 0.0,
+      "final_dwell_ticks": 0,
+      "all_pre_nodes_goal": false,
+      "landing_flags": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "case": "quarter_ladder_1",
+      "physical_fraction": 0.25,
+      "final_dwell_ticks": 0,
+      "all_pre_nodes_goal": false,
+      "landing_flags": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "case": "quarter_ladder_2",
+      "physical_fraction": 0.5,
+      "final_dwell_ticks": 0,
+      "all_pre_nodes_goal": false,
+      "landing_flags": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "case": "quarter_ladder_3",
+      "physical_fraction": 0.75,
+      "final_dwell_ticks": 0,
+      "all_pre_nodes_goal": false,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": "terminal_start_ticks_389",
+      "physical_fraction": 0.75,
+      "final_dwell_ticks": 399,
+      "all_pre_nodes_goal": true,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": "terminal_start_ticks_390",
+      "physical_fraction": 1.0,
+      "final_dwell_ticks": 400,
+      "all_pre_nodes_goal": true,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": "terminal_start_ticks_399",
+      "physical_fraction": 1.0,
+      "final_dwell_ticks": 409,
+      "all_pre_nodes_goal": true,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": "velocity_break_resets_previous_dwell",
+      "physical_fraction": 0.75,
+      "final_dwell_ticks": 0,
+      "all_pre_nodes_goal": false,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": "outside_goal_x_resets_dwell",
+      "physical_fraction": 0.75,
+      "final_dwell_ticks": 0,
+      "all_pre_nodes_goal": false,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": "full_rotation_equivalent",
+      "physical_fraction": 1.0,
+      "final_dwell_ticks": 400,
+      "all_pre_nodes_goal": true,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "elapsed_seconds": 14.690427999943495
+}

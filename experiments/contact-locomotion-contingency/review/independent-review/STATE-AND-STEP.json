@@ -1,0 +1,24 @@
+{
+  "status": "PASS_FULL_OBSERVATION_AND_STEP",
+  "scope": "CPU-only reset and one-hold dynamics comparison. No optimization, training, GPU, heldout or model calls.",
+  "source_sha256": "5d3f18680080503dc1cc26b99f707ef61af8aba87df33df04d961ace00ee79c1",
+  "observation_shape": [
+    41
+  ],
+  "all_physical_and_solver_coordinates_exact": true,
+  "task_history_probe": [
+    0.3125,
+    1,
+    0,
+    1,
+    0.5
+  ],
+  "joint_resets_within_compiled_radian_limits": true,
+  "one_hold_versus_ten_standard_mjx_step_max_errors": {
+    "qpos": 0.0,
+    "qvel": 0.0,
+    "qacc_warmstart": 0.0
+  },
+  "temporary_contact_scoring_does_not_feed_extra_warmstarts": true,
+  "elapsed_seconds": 16.823842540965416
+}

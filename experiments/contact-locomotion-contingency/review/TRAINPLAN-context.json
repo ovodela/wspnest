@@ -1,0 +1,57 @@
+{
+  "frozen_utc": "2026-12-13T21:41:37.575637+00:00",
+  "scope": "Prospective contextual family reference construction. One visible-course policy across frozen 1024-course bank, warmstarted from complete flat Gaussian checkpoint. Original flat timeout and all transfer/head outcomes remain unchanged; no native calls.",
+  "packages": {
+    "brax": "0.12.1",
+    "flax": "0.10.4",
+    "optax": "0.2.4",
+    "orbax-checkpoint": "0.11.5",
+    "chex": "0.1.89",
+    "jax": "0.5.3",
+    "jaxlib": "0.5.3",
+    "mujoco": "3.3.0",
+    "mujoco-mjx": "3.3.0",
+    "numpy": "1.26.4"
+  },
+  "course_bank_size": 1024,
+  "course_bank_seed": 20261330,
+  "gaps": [
+    0.3,
+    0.8
+  ],
+  "middle_lengths": [
+    1.0,
+    1.6
+  ],
+  "num_timesteps": 30000000,
+  "wall_seconds": 1800,
+  "num_envs": 1024,
+  "num_eval_envs": 8,
+  "episode_length": 800,
+  "unroll_length": 20,
+  "batch_size": 256,
+  "num_minibatches": 16,
+  "num_updates_per_batch": 4,
+  "num_evals": 11,
+  "learning_rate": 0.0003,
+  "discounting": 0.99,
+  "gae_lambda": 0.95,
+  "entropy_cost": 0.001,
+  "clipping_epsilon": 0.2,
+  "seed": 20261350,
+  "restore_checkpoint_path": "/tmp/wspnest-contact-reference-20261213/context-prototype/prepared-flat-orbax",
+  "warmstart_sha256": "a1c8495390af2591a3b6317e6916c1d70f405eed770d718dc69b09c456d28a2c",
+  "selection": "Final-only completed schedule if within wall cap. Timeout remains incomplete; no intermediate score selection. Every callback checkpoint retained. Reference readiness requires independent fresh-course development and heldout scores >=.95 both cohorts, not stock prefix sums.",
+  "fairness": "Future native agents receive the same full Gaussian policy/value/normalizer checkpoint and loading recipe; mean-only NPZ is supplemental. Optimizer/evolving PRNG unavailable from stock API, no exact resume claimed.",
+  "retention": "Retain frozen course-bank packet, full checkpoint policy/value/normalizer, callback evaluation traces, all source hashes, actual callback counts, aggregate metrics and incomplete timeout receipt. No heldout course is read or generated during fitting.",
+  "source_sha256": {
+    "context_env.py": "0926915aabe51edd8fd94b98d862023ddeddd113f70ef4278a6960065d1fa48a",
+    "train_context_ppo.py": "484f96fa6b495a243f7e4a5f969a37d11b9fa8d1ce56d52602e005622fcf4124",
+    "../prototype/walker_env.py": "d3f91b8cf24ec69ac02bc95ed6db53de7a43d8a093b17ca39bb158e131394554",
+    "../prototype/model_builder.py": "1c5fa948f0b1594361e2a9bd47fd0a418b156384f39e2d606b94cd005512df7a",
+    "../prototype/numeric_actor.py": "3dcddee49bb141fca58cfe47e85182f7b5ee2c2b85511470a22a3ef5c7dba5c4",
+    "../prototype/prepared-flat-warmstart/policy-value-normalizer.msgpack": "a1c8495390af2591a3b6317e6916c1d70f405eed770d718dc69b09c456d28a2c"
+  },
+  "disk_budget_bytes": 700000000,
+  "free_disk_floor_bytes": 1000000000
+}

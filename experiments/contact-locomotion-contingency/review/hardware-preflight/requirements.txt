@@ -1,0 +1,8 @@
+jax[cuda12]==0.5.3
+jaxlib==0.5.3
+jax-cuda12-plugin==0.5.3
+jax-cuda12-pjrt==0.5.3
+mujoco==3.3.0
+mujoco-mjx==3.3.0
+numpy==1.26.4
+scipy==1.14.1

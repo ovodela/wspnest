@@ -1,0 +1,33 @@
+{
+  "frozen_utc": "2026-12-13T03:59:05.979430+00:00",
+  "scope": "Root-only actual4box/41-observation hardware/physics-instrumentation preflight with full56potentialcontacts. No policyoptimization/nativecalls/reference/hardnessclaim. Priorplaneprobe is not terrain resourceproof.",
+  "packages": {
+    "jax": "0.5.3",
+    "jaxlib": "0.5.3",
+    "mujoco": "3.3.0",
+    "mujoco-mjx": "3.3.0",
+    "brax": "0.12.1",
+    "flax": "0.10.4",
+    "numpy": "1.26.4"
+  },
+  "batch": 256,
+  "holds": 64,
+  "seed": 20261300,
+  "outer_wall_cap_seconds": 600,
+  "source_sha256": {
+    "model_builder.py": "1c5fa948f0b1594361e2a9bd47fd0a418b156384f39e2d606b94cd005512df7a",
+    "walker_env.py": "5d3f18680080503dc1cc26b99f707ef61af8aba87df33df04d961ace00ee79c1",
+    "probe_course.py": "15b8682ceec9cb5542ddf1d14c4dc6882cb412e05b6cb1b84df1f1e89151d161",
+    "assets/common/materials.xml": "83ee4f7d3f0c9b3003ad121c2c35169a32a922c437321278f27db60d577ccfac",
+    "assets/common/skybox.xml": "71db77c7c88dd4e1b54eb394deecfba673bbf539d110de68aa229dee00abf107",
+    "assets/common/visual.xml": "1e338ca511de35b902c4ca944d857c23fe4e7a5aea46a475cdc317dd454245b0",
+    "assets/walker-source.xml": "9cf4d0bf559ad59278330aa7ea251c53820c2d676c2b14eaf376c21d1a3b714b"
+  },
+  "physics_note": "All56potentialcontacts allocated; original4pair/4point sourcecapremoved, notallcontactsclippedtofitsmallbudget. Fullstaticcourse/numericalsolverstateknown. Scoreinstrumentationmustnotfeedadditionalwarmstartsintophysicalstep.",
+  "checks": [
+    "Instrumentationqpos/qvel/qaccwarmstartcompareagainststandard10MJXsteps.",
+    "CPU8contactseam acceptedwithinfullMJX56capacity; actualbackendstateerrorsretained.",
+    "256\u00d764fullenvholds withallphysicalscoreinstrumentation,finite41features; separatecompile/warmthroughputandboardmemory.",
+    "Fullenvironmentonehold18\u00d76forwardactionJacobianfiniteandnonzero."
+  ]
+}

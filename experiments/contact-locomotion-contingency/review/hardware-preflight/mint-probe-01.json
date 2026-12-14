@@ -1,0 +1,109 @@
+{
+  "scope": "Bounded root-owned standalone hardware feasibility probe only. No controller training, task reference, native model evaluation, paid API/GPU/cloud reservation or hardness claim.",
+  "plan_sha256": "d1e5f35f48e0591e9ed3e3cec1c069e86a58f6c34f381d809b92422182b1c64a",
+  "script_sha256": "97f8d3d410693a258b9c23d599ad9d7b36e2adbf2b69f5ed91642e70c525577c",
+  "asset_manifest_sha256": "7a02c82c9c9abe6eb979abcf9eac06670f5a15e7dc3b9273dbf8be5d557a28f5",
+  "events": [
+    {
+      "phase": "device",
+      "seconds": 0.7923529910003708,
+      "versions": {
+        "jax": "0.5.3",
+        "jaxlib": "0.5.3",
+        "jax-cuda12-plugin": "0.5.3",
+        "jax-cuda12-pjrt": "0.5.3",
+        "mujoco": "3.3.0",
+        "mujoco-mjx": "3.3.0",
+        "numpy": "1.26.4",
+        "scipy": "1.14.1"
+      },
+      "devices": [
+        "cuda:0"
+      ],
+      "memory": "NVIDIA GeForce RTX 3070, 595.99.02, 8192, 236, 7605"
+    },
+    {
+      "phase": "one_hold_parity",
+      "seconds": 10.595759214000282,
+      "cases": [
+        {
+          "case": "clearance",
+          "qpos_max_error": 3.592444258737615e-09,
+          "qvel_max_error": 5.184496313370701e-07,
+          "cpu_contacts": 0,
+          "compile_and_hold_seconds": 9.57625778700094
+        },
+        {
+          "case": "contact",
+          "qpos_max_error": 0.0007868297675826443,
+          "qvel_max_error": 0.010944240541597178,
+          "cpu_contacts": 4,
+          "compile_and_hold_seconds": 0.007817577999958303
+        }
+      ],
+      "memory": "NVIDIA GeForce RTX 3070, 595.99.02, 8192, 302, 7539",
+      "note": "Measured CPU/MJX discrepancies, not yet a contact-rich task parity certificate."
+    },
+    {
+      "phase": "batch_rollout",
+      "seconds": 25.741602205998788,
+      "batch": 256,
+      "holds": 64,
+      "integration_steps": 640,
+      "compile_and_rollout_seconds": 13.749880870000197,
+      "warm_rollout_seconds": 0.5104183869989356,
+      "physical_steps_per_second": 320991.5711761803,
+      "control_holds_per_second": 32099.157117618033,
+      "finite": true,
+      "memory": "NVIDIA GeForce RTX 3070, 595.99.02, 8192, 326, 7515",
+      "device_memory_stats": {
+        "num_allocs": 655,
+        "bytes_in_use": 20609024,
+        "peak_bytes_in_use": 23913728,
+        "largest_alloc_size": 16777216,
+        "bytes_limit": 6165676032,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 0,
+        "pool_bytes": 35651584,
+        "peak_pool_bytes": 35651584
+      }
+    },
+    {
+      "phase": "action_gradient",
+      "seconds": 62.745248988998355,
+      "shape": [
+        18,
+        6
+      ],
+      "finite": true,
+      "norm": 24.86735725402832,
+      "compile_and_gradient_seconds": 36.98525011800302,
+      "finite_difference_eps": 0.001,
+      "finite_difference_max_error": 0.013890743255615234,
+      "finite_difference_relative_l2": 0.0011575676035135984,
+      "mode": "forward AD through exact contact solver",
+      "memory": "NVIDIA GeForce RTX 3070, 595.99.02, 8192, 328, 7513",
+      "device_memory_stats": {
+        "num_allocs": 694,
+        "bytes_in_use": 20609536,
+        "peak_bytes_in_use": 23913728,
+        "largest_alloc_size": 16777216,
+        "bytes_limit": 6165676032,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 0,
+        "pool_bytes": 35651584,
+        "peak_pool_bytes": 35651584
+      }
+    },
+    {
+      "phase": "complete",
+      "seconds": 62.74560742600079,
+      "elapsed_seconds": 62.745606134998525
+    }
+  ],
+  "status": "hardware_forward_and_gradient_pass",
+  "task_reference_validated": false,
+  "hardness_measured": false
+}

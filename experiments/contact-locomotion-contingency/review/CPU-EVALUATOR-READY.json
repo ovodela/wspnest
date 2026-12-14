@@ -1,0 +1,38 @@
+{
+  "scope": "Independent canonicalCPU evaluator ready for ROOT-owned future finalartifact check; child only zero/small-control CPUmicrotests. No training/GPU/modelcalls or qualifiedreference/hardnessclaim.",
+  "source_sha256": {
+    "cpu_evaluator.py": "f741bf6ef77d845be17427c264e767c61ab9614017bd6f921197606c9b60c8f9",
+    "review_cpu_evaluator.py": "98f20aa507c6c1ee53f6ba424d78dfb3fb9d1444b6605e45198682625f6f2437",
+    "model_builder.py": "1c5fa948f0b1594361e2a9bd47fd0a418b156384f39e2d606b94cd005512df7a"
+  },
+  "plan_sha256": "d92882384551eb223adec9e0b93212ba3023cd107b71e9b10d8ac4c62ff6c3b9",
+  "frozen_input_sha256": "ea50935df523407a962e48e52137dac8371f1fa6821506a299d145ef1b1b2403",
+  "input_seed": 20261310,
+  "input_count": 128,
+  "independent_from_training_goal_history_helpers": true,
+  "no_jax_brax_or_walker_env_imports": true,
+  "review_receipt": "cpu-independent-evaluator-review-03/results.json",
+  "cli_micro_receipt": "cpu-reset-guard-cli-micro-01/results.json",
+  "inspection_actual_state_nonmutation": true,
+  "inspection20step_dynamics_bit_exact_with_uninspected_control_replay": true,
+  "seam_contacts": 8,
+  "positive_sidewall_force_rejected_newtons": 41.81097775174547,
+  "wrapped2pi_terminal_equivalent": true,
+  "dwell400interval_boundary_and_independent_quarter_credit_calibration": true,
+  "zero_and_small_control_microchecks_finite": true,
+  "raw_retention": "Every actualnodeqpos/qvel/qaccwarmstart/action; holdobservation/action; postinterval andseparate newcontrol holdstart support/goal/landing/dwell masks; numericalinvalidity/enginewarnings/firstepisodeholdendfall/rawminimumheight; allsource/input/artifact/XMLhashes.",
+  "launch": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 python cpu_evaluator.py --artifact FINAL_SCHEDULED_WEIGHTS.npz --output NEW_EMPTY_CANONICAL_CPU_RUN",
+  "portability": "Copy cpu-inputs unchanged acrosshosts; canonicalresetforward reruns and reportsactualwarmstart differenceversusfrozenCPUdiagnostic. Do notregeneratecohortorselectartifactusingthisdiagnostic silently.",
+  "original_before_reset_guard_sha256": "64d98a19390fa8a51e77e8b55675b9094094a787c66029215602903b774130a6",
+  "reset_guard_plan_sha256": "0a27834da270febfeee884b08d01811c171f13adb70d6feee9f7e600c1c406e2",
+  "reset_guard_review": "cpu-reset-guard-review-01/results.json",
+  "real_finite_MuJoCo_autoresets_detected": true,
+  "first_step_reset_detected_by_warning_when_clock_matches": true,
+  "all_actual_engine_warning_counters_and_time_errors_retained_per_node": true,
+  "physical_diagnostics_without_score_ceilings": [
+    "maximum_absolute_qvel",
+    "maximum_contact_penetration",
+    "maximum_abs_contact_normal_force"
+  ],
+  "external_visible_clock_unchanged": "41inputcontract alreadyincludeselapsedholdclock; autonomousstaticmodeldoesnotreadengine time. Engine time anomalyisverification/reset detection, notanextra controllerinput."
+}

@@ -1,0 +1,36 @@
+{
+  "pin": "5b407ae3cf9c84d77ff4fac4503ef0e1c1846c8f",
+  "archive_url": "https://codeload.github.com/google-deepmind/mujoco_playground/tar.gz/5b407ae3cf9c84d77ff4fac4503ef0e1c1846c8f",
+  "archive_root": "mujoco_playground-5b407ae3cf9c84d77ff4fac4503ef0e1c1846c8f/",
+  "files": [
+    {
+      "path": "assets/xmls/walker.xml",
+      "upstream_path": "rss2025/mujoco_playground/_src/dm_control_suite/xmls/walker.xml",
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_playground/5b407ae3cf9c84d77ff4fac4503ef0e1c1846c8f/rss2025/mujoco_playground/_src/dm_control_suite/xmls/walker.xml",
+      "bytes": 3156,
+      "sha256": "9cf4d0bf559ad59278330aa7ea251c53820c2d676c2b14eaf376c21d1a3b714b"
+    },
+    {
+      "path": "assets/xmls/common/materials.xml",
+      "upstream_path": "rss2025/mujoco_playground/_src/dm_control_suite/xmls/common/materials.xml",
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_playground/5b407ae3cf9c84d77ff4fac4503ef0e1c1846c8f/rss2025/mujoco_playground/_src/dm_control_suite/xmls/common/materials.xml",
+      "bytes": 1109,
+      "sha256": "83ee4f7d3f0c9b3003ad121c2c35169a32a922c437321278f27db60d577ccfac"
+    },
+    {
+      "path": "assets/xmls/common/skybox.xml",
+      "upstream_path": "rss2025/mujoco_playground/_src/dm_control_suite/xmls/common/skybox.xml",
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_playground/5b407ae3cf9c84d77ff4fac4503ef0e1c1846c8f/rss2025/mujoco_playground/_src/dm_control_suite/xmls/common/skybox.xml",
+      "bytes": 203,
+      "sha256": "71db77c7c88dd4e1b54eb394deecfba673bbf539d110de68aa229dee00abf107"
+    },
+    {
+      "path": "assets/xmls/common/visual.xml",
+      "upstream_path": "rss2025/mujoco_playground/_src/dm_control_suite/xmls/common/visual.xml",
+      "url": "https://raw.githubusercontent.com/google-deepmind/mujoco_playground/5b407ae3cf9c84d77ff4fac4503ef0e1c1846c8f/rss2025/mujoco_playground/_src/dm_control_suite/xmls/common/visual.xml",
+      "bytes": 176,
+      "sha256": "1e338ca511de35b902c4ca944d857c23fe4e7a5aea46a475cdc317dd454245b0"
+    }
+  ],
+  "scope": "Only four official staticXMLassets; no source package installation/import, model checkpoints, Menagerie, texture files or downloaded code execution."
+}

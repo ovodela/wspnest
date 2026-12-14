@@ -1,0 +1,63 @@
+{
+  "frozen_utc": "2026-12-14T00:00:06.288557+00:00",
+  "scope": "Prospective geometry-envelope feasibility screen only. Three predeclared visible-course ranges; no range selection from hidden data and no native hardness claim.",
+  "ranges": [
+    {
+      "name": "easy",
+      "lower": [
+        0.05,
+        0.05,
+        0.05,
+        1.3,
+        1.3
+      ],
+      "upper": [
+        0.15,
+        0.15,
+        0.15,
+        1.8,
+        1.8
+      ],
+      "seed": 20261360
+    },
+    {
+      "name": "moderate",
+      "lower": [
+        0.15,
+        0.15,
+        0.15,
+        1.2,
+        1.2
+      ],
+      "upper": [
+        0.35,
+        0.35,
+        0.35,
+        1.8,
+        1.8
+      ],
+      "seed": 20261361
+    },
+    {
+      "name": "hard",
+      "lower": [
+        0.3,
+        0.3,
+        0.3,
+        1.0,
+        1.0
+      ],
+      "upper": [
+        0.8,
+        0.8,
+        0.8,
+        1.6,
+        1.6
+      ],
+      "seed": 20261362
+    }
+  ],
+  "count": 128,
+  "standing_source_sha256": "ea50935df523407a962e48e52137dac8371f1fa6821506a299d145ef1b1b2403",
+  "screen_artifact": "Latest contextual checkpoint weights from context-train-30m-01; all three ranges scored with same artifact, no selection/retraining."
+}

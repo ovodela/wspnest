@@ -1,0 +1,96 @@
+{
+  "scope": "CPU-only independent XML/model checks, no learned policy or GPU/training/heldout/model calls.",
+  "model_builder_sha256": "1c5fa948f0b1594361e2a9bd47fd0a418b156384f39e2d606b94cd005512df7a",
+  "cases": [
+    {
+      "gaps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edges": [
+        [
+          -4.0,
+          1.5
+        ],
+        [
+          1.5,
+          2.8
+        ],
+        [
+          2.8,
+          4.1
+        ],
+        [
+          4.1,
+          7.1
+        ]
+      ],
+      "goal_x": 6.5,
+      "geometry_and_robot_invariants": true
+    },
+    {
+      "gaps": [
+        0.3,
+        0.8,
+        0.5
+      ],
+      "edges": [
+        [
+          -4.0,
+          1.5
+        ],
+        [
+          1.7999999999999998,
+          2.8
+        ],
+        [
+          3.5999999999999996,
+          5.199999999999999
+        ],
+        [
+          5.699999999999999,
+          8.7
+        ]
+      ],
+      "goal_x": 8.1,
+      "geometry_and_robot_invariants": true
+    },
+    {
+      "gaps": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "edges": [
+        [
+          -4.0,
+          1.5
+        ],
+        [
+          2.3,
+          3.8999999999999995
+        ],
+        [
+          4.699999999999999,
+          6.300000000000001
+        ],
+        [
+          7.100000000000001,
+          10.100000000000001
+        ]
+      ],
+      "goal_x": 9.500000000000002,
+      "geometry_and_robot_invariants": true
+    }
+  ],
+  "no_underfloor_freefall": {
+    "start_root_x": 1.8399999999999999,
+    "final_root_z": -0.0033721875000000015,
+    "final_root_vertical_velocity": -0.2452500000000001,
+    "contacts": 0
+  },
+  "status": "PASS_GEOMETRY",
+  "source_resource_caps_removed": true,
+  "all_three_course_cases_rerun_after_contact_capacity_fix": true
+}

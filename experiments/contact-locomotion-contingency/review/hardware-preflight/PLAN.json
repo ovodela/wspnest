@@ -1,0 +1,34 @@
+{
+  "scope": "Bounded root-owned standalone hardware feasibility probe only. No controller training, task reference, native model evaluation, paid API/GPU/cloud reservation or hardness claim.",
+  "source_pin": "5b407ae3cf9c84d77ff4fac4503ef0e1c1846c8f",
+  "source_use": "Only pinned four XML assets. Do not import/install currentRSS2025Playground: its pyproject requiresPython>=3.12 and recentBrax/Warp. This is an explicitly separate directMuJoCo/MJX3.3.0 hardwareprobe onPython3.11.",
+  "packages": {
+    "jax": "0.5.3",
+    "jaxlib": "0.5.3",
+    "jax-cuda12-plugin": "0.5.3",
+    "jax-cuda12-pjrt": "0.5.3",
+    "mujoco": "3.3.0",
+    "mujoco-mjx": "3.3.0",
+    "numpy": "1.26.4",
+    "scipy": "1.14.1"
+  },
+  "device": "MintRTX3070/8GB,driver595.99.02,approximately7.1GBfree beforeprobe; actualqueryretained",
+  "batch": 256,
+  "throughput_holds": 64,
+  "control_hold": 0.025,
+  "simulation_dt": 0.0025,
+  "seed": 20261280,
+  "preallocation": false,
+  "memory_fraction": 0.75,
+  "matmul_precision": "highest",
+  "outer_wall_cap_seconds": 600,
+  "checks": [
+    "VerifyallXMLhashesandruntimeversions,CUDAnocpufallback",
+    "CPU/MJXoneholdparityclearanceandcontactcases,reporterrorswithoutclaimingfulltaskparity",
+    "256parallelstates\u00d764holdsfiniteforward;separatecompilationfromwarmthroughput",
+    "Single-state18\u00d76actionJacobianviajacfwdthroughunchangedcontactsolver;finite/nonzero andfinite-differencecomparison",
+    "nvidia-smimemoryandJAXallocatorstatsbefore/afterphases;incrementalreceiptretained"
+  ],
+  "gradient_note": "MJX3.3.0solverusesdynamiclax.while_loop. Forward-modeADsupportsitsiterations; reverse-modegradmaynot. Thisprobedoesnotdisablecontactsorreducethephysicsforthesakeofgradientavailability.",
+  "stop": "Root600secondexternalwallcap;OOM/compile/import/gradientfailuresarehardware/compatibilityresults,neverhardness. NoPPOlaunchfromthisprobe."
+}

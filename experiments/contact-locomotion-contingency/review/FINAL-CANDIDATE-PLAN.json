@@ -1,0 +1,86 @@
+{
+  "frozen_utc": "2026-12-14T00:11:20.914167+00:00",
+  "status": "PROSPECTIVE_CANDIDATE_NOT_SUBMITTED",
+  "scope": "Fully observed contact-rich planar biped crossing three visible gaps and ending supported. Primary score is mean of four independently observable physical subgoals; complete-course rate is reported separately.",
+  "source_playground_commit": "5b407ae3cf9c84d77ff4fac4503ef0e1c1846c8f",
+  "physics": {
+    "qpos": 9,
+    "qvel": 9,
+    "qacc_warmstart": 9,
+    "motors": 6,
+    "control_hold": 0.025,
+    "integration_dt": 0.0025,
+    "horizon_holds": 800,
+    "terminal_dwell_ticks": 400,
+    "contact_points": 56
+  },
+  "actor": {
+    "inputs": 41,
+    "layers": [
+      41,
+      256,
+      256,
+      6
+    ],
+    "artifact": "six finite float32 NPZ arrays; tanh hidden/output; no external planner"
+  },
+  "course": {
+    "gap_range": [
+      0.3,
+      0.8
+    ],
+    "middle_length_range": [
+      1.0,
+      1.6
+    ],
+    "first_platform": [
+      -4.0,
+      1.5
+    ],
+    "platform_top": 0.0,
+    "platform_halfwidth_y": 0.8,
+    "goal": "last platform right edge minus .6m",
+    "visible_to_actor": true
+  },
+  "cohorts": {
+    "development": {
+      "count": 128,
+      "seed": 20261362,
+      "parameters_file": "final-candidate-dev-128.npz",
+      "sha256": "c0974d2f5b44f656e7c8a7cc0480e122a8e1220062a8c917e7a2cea0b1e5f096"
+    },
+    "heldout": {
+      "count": 512,
+      "seed": 20261363,
+      "parameters_file": "final-candidate-heldout-512.npz",
+      "sha256": "7c28e33b3e7592cf4174966a688b6bbb1d7e7be8befb15085c42e2f0cfce9fc2"
+    }
+  },
+  "scoring": {
+    "primary": "raw mean of four subgoals per start; each landing .25, final supported one-second stand .25",
+    "landing": "top-foot active contact, decoded positive normal force, top normal, intended platform x interval; sidewall/zero-force contacts excluded",
+    "terminal": "all integration nodes in final400 ticks: final platform support, wrapped root pitch<.6, rootx within.35, torso height>1.1, all qvel<.5",
+    "failure": "first episode only; falls/numerical invalidity stop future credit but retain earned landing credit",
+    "complete_course": "all three landings and terminal stand",
+    "partial_credit_calibration": "independent CPU evaluator and controlled 0/.25/.5/.75/1 ladders retained"
+  },
+  "reference_evidence": {
+    "author_checkpoint": "context-train-30m-01/checkpoint-0018186240/weights.npz",
+    "author_checkpoint_sha256": "d74e4cafec07ef44a09fadff2466a98f7deadc9c572f3eab23a31f531986addc",
+    "training_bank_size": 1024,
+    "latest_gpu_dev_fraction": 0.662109375,
+    "latest_gpu_dev_complete_fraction": 0.0,
+    "range_screen": {
+      "easy": 0.748046875,
+      "moderate": 0.712890625,
+      "hard": 0.662109375
+    },
+    "interpretation": "Meaningful valid partial-credit baseline; no \u2265.95 requirement imposed. Independent CPU subset and full heldout canonical validation remain before native evaluation."
+  },
+  "fairness": "If native tests proceed, provide the same full Gaussian policy/value/normalizer checkpoint/loading recipe and the portable mean NPZ; no hidden optimizer resume state.",
+  "next_gates": [
+    "Independent canonical CPU scorer on frozen development subset and heldout if budget permits",
+    "Validate score semantics on complete retained traces and backend differences",
+    "Only then run fresh native Sol first; preserve high/low outcomes and do not average models"
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "scope": "Independent canonical CPU subset audit of final candidate before any native run; 8 courses\u00d72 starts, no heldout use. Not a full cohort reference result.",
+  "courses": 8,
+  "starts": 16,
+  "physical_fraction_mean": 0.609375,
+  "complete_course_fraction": 0.0,
+  "invalid_count": 0,
+  "rows": [
+    {
+      "index": 0,
+      "physical_fraction": 0.25,
+      "complete_course": false,
+      "landing_flags": [
+        true,
+        false,
+        false
+      ],
+      "terminal_success": false,
+      "termination": "hold_end_fall",
+      "dwell_ticks": 0,
+      "holds_executed": 193,
+      "minimum_substep_height": 0.591395847227793,
+      "maximum_absolute_qvel": 41.21014938960024,
+      "maximum_contact_penetration": 0.03860205891550465,
+      "maximum_abs_contact_normal_force": 10696.601252922257,
+      "engine_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine_events": [],
+      "numerically_invalid": false
+    },
+    {
+      "index": 1,
+      "physical_fraction": 0.25,
+      "complete_course": false,
+      "landing_flags": [
+        true,
+        false,
+        false
+      ],
+      "terminal_success": false,
+      "termination": "hold_end_fall",
+      "dwell_ticks": 0,
+      "holds_executed": 159,
+      "minimum_substep_height": 0.5554739405909137,
+      "maximum_absolute_qvel": 38.88756466228122,
+      "maximum_contact_penetration": 0.03484149679344868,
+      "maximum_abs_contact_normal_force": 10825.687124349646,
+      "engine_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine_events": [],
+      "numerically_invalid": false
+    },
+    {
+      "index": 0,
+      "physical_fraction": 0.5,
+      "complete_course": false,
+      "landing_flags": [
+        true,
+        true,
+        false
+      ],
+      "terminal_success": false,
+      "termination": "hold_end_fall",
+      "dwell_ticks": 0,
+      "holds_executed": 245,
+      "minimum_substep_height": 0.5254001464548078,
+      "maximum_absolute_qvel": 44.4456856536443,
+      "maximum_contact_penetration": 0.03575985579565584,
+      "maximum_abs_contact_normal_force": 9858.431624990084,
+      "engine_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine_events": [],
+      "numerically_invalid": false
+    },
+    {
+      "index": 1,
+      "physical_fraction": 0.75,
+      "complete_course": false,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ],
+      "terminal_success": false,
+      "termination": "hold_end_fall",
+      "dwell_ticks": 0,
+      "holds_executed": 770,
+      "minimum_substep_height": 0.5895328833839643,
+      "maximum_absolute_qvel": 39.5174717269381,
+      "maximum_contact_penetration": 0.03602206575922677,
+      "maximum_abs_contact_normal_force": 9541.367863534315,
+      "engine_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine_events": [],
+      "numerically_invalid": false
+    },
+    {
+      "index": 0,
+      "physical_fraction": 0.5,
+      "complete_course": false,
+      "landing_flags": [
+        true,
+        true,
+        false
+      ],
+      "terminal_success": false,
+      "termination": "hold_end_fall",
+      "dwell_ticks": 0,
+      "holds_executed": 255,
+      "minimum_substep_height": 0.5814580643595644,
+      "maximum_absolute_qvel": 41.39899349712521,
+      "maximum_contact_penetration": 0.04011659492094412,
+      "maximum_abs_contact_normal_force": 11050.522285425937,
+      "engine_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine_events": [],
+      "numerically_invalid": false
+    },
+    {
+      "index": 1,
+      "physical_fraction": 0.75,
+      "complete_course": false,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ],
+      "terminal_success": false,
+      "termination": "hold_end_fall",
+      "dwell_ticks": 0,
+      "holds_executed": 250,
+      "minimum_substep_height": 0.5719648457160161,
+      "maximum_absolute_qvel": 39.75567601594532,
+      "maximum_contact_penetration": 0.03847452196507829,
+      "maximum_abs_contact_normal_force": 10955.464359978327,
+      "engine_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine_events": [],
+      "numerically_invalid": false
+    },
+    {
+      "index": 0,
+      "physical_fraction": 0.75,
+      "complete_course": false,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ],
+      "terminal_success": false,
+      "termination": "horizon",
+      "dwell_ticks": 0,
+      "holds_executed": 800,
+      "minimum_substep_height": 0.9452934133953868,
+      "maximum_absolute_qvel": 38.82495977143957,
+      "maximum_contact_penetration": 0.03256770620994061,
+      "maximum_abs_contact_normal_force": 10804.399355930478,
+      "engine_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine_events": [],
+      "numerically_invalid": false
+    },
+    {
+      "index": 1,
+      "physical_fraction": 0.5,
+      "complete_course": false,
+      "landing_flags": [
+        true,
+        true,
+        false
+      ],
+      "terminal_success": false,
+      "termination": "hold_end_fall",
+      "dwell_ticks": 0,
+      "holds_executed": 237,
+      "minimum_substep_height": 0.5898949436871451,
+      "maximum_absolute_qvel": 34.01186207073163,
+      "maximum_contact_penetration": 0.03724723242646342,
+      "maximum_abs_contact_normal_force": 6855.884495928197,
+      "engine_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine_events": [],
+      "numerically_invalid": false
+    },
+    {
+      "index": 0,
+      "physical_fraction": 0.75,
+      "complete_course": false,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ],
+      "terminal_success": false,
+      "termination": "hold_end_fall",
+      "dwell_ticks": 0,
+      "holds_executed": 725,
+      "minimum_substep_height": 0.541527594413116,
+      "maximum_absolute_qvel": 37.77845469719475,
+      "maximum_contact_penetration": 0.031718622429902046,
+      "maximum_abs_contact_normal_force": 30808.909736745663,
+      "engine_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine_events": [],
+      "numerically_invalid": false
+    },
+    {
+      "index": 1,
+      "physical_fraction": 0.75,
+      "complete_course": false,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ],
+      "terminal_success": false,
+      "termination": "hold_end_fall",
+      "dwell_ticks": 0,
+      "holds_executed": 787,
+      "minimum_substep_height": 0.5923067649606156,
+      "maximum_absolute_qvel": 40.937748466546566,
+      "maximum_contact_penetration": 0.035088838873147135,
+      "maximum_abs_contact_normal_force": 11281.513696938106,
+      "engine_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine_events": [],
+      "numerically_invalid": false
+    },
+    {
+      "index": 0,
+      "physical_fraction": 0.75,
+      "complete_course": false,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ],
+      "terminal_success": false,
+      "termination": "horizon",
+      "dwell_ticks": 0,
+      "holds_executed": 800,
+      "minimum_substep_height": 0.6048206121953152,
+      "maximum_absolute_qvel": 38.590868531778916,
+      "maximum_contact_penetration": 0.036499516622459996,
+      "maximum_abs_contact_normal_force": 12502.928906709245,
+      "engine_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine_events": [],
+      "numerically_invalid": false
+    },
+    {
+      "index": 1,
+      "physical_fraction": 0.75,
+      "complete_course": false,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ],
+      "terminal_success": false,
+      "termination": "hold_end_fall",
+      "dwell_ticks": 0,
+      "holds_executed": 729,
+      "minimum_substep_height": 0.5573551296023332,
+      "maximum_absolute_qvel": 39.246685815644625,
+      "maximum_contact_penetration": 0.03621210383929875,
+      "maximum_abs_contact_normal_force": 11249.008793840738,
+      "engine_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine_events": [],
+      "numerically_invalid": false
+    },
+    {
+      "index": 0,
+      "physical_fraction": 0.75,
+      "complete_course": false,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ],
+      "terminal_success": false,
+      "termination": "hold_end_fall",
+      "dwell_ticks": 0,
+      "holds_executed": 537,
+      "minimum_substep_height": 0.5413720465249682,
+      "maximum_absolute_qvel": 38.91005947294704,
+      "maximum_contact_penetration": 0.04328229481112524,
+      "maximum_abs_contact_normal_force": 10374.096322104839,
+      "engine_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine_events": [],
+      "numerically_invalid": false
+    },
+    {
+      "index": 1,
+      "physical_fraction": 0.75,
+      "complete_course": false,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ],
+      "terminal_success": false,
+      "termination": "hold_end_fall",
+      "dwell_ticks": 0,
+      "holds_executed": 595,
+      "minimum_substep_height": 0.5575618031005128,
+      "maximum_absolute_qvel": 35.99352264461212,
+      "maximum_contact_penetration": 0.042005244747839746,
+      "maximum_abs_contact_normal_force": 8227.168437157727,
+      "engine_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine_events": [],
+      "numerically_invalid": false
+    },
+    {
+      "index": 0,
+      "physical_fraction": 0.75,
+      "complete_course": false,
+      "landing_flags": [
+        true,
+        true,
+        true
+      ],
+      "terminal_success": false,
+      "termination": "horizon",
+      "dwell_ticks": 0,
+      "holds_executed": 800,
+      "minimum_substep_height": 0.9439319983173473,
+      "maximum_absolute_qvel": 42.94705057331519,
+      "maximum_contact_penetration": 0.03612417648602455,
+      "maximum_abs_contact_normal_force": 14226.806222748937,
+      "engine_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine_events": [],
+      "numerically_invalid": false
+    },
+    {
+      "index": 1,
+      "physical_fraction": 0.25,
+      "complete_course": false,
+      "landing_flags": [
+        true,
+        false,
+        false
+      ],
+      "terminal_success": false,
+      "termination": "hold_end_fall",
+      "dwell_ticks": 0,
+      "holds_executed": 166,
+      "minimum_substep_height": 0.55573705582965,
+      "maximum_absolute_qvel": 43.45922916273241,
+      "maximum_contact_penetration": 0.04563932341584494,
+      "maximum_abs_contact_normal_force": 10691.66599153065,
+      "engine_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine_events": [],
+      "numerically_invalid": false
+    }
+  ],
+  "artifact_sha256": "d74e4cafec07ef44a09fadff2466a98f7deadc9c572f3eab23a31f531986addc",
+  "elapsed_seconds": 49.95609188079834
+}

@@ -1,0 +1,18 @@
+{
+  "scope": "Curated human-review package only; private native archives and large raw traces excluded.",
+  "included": [
+    "FINAL-CANDIDATE-PLAN.json",
+    "FINAL-CANDIDATE-weights.npz",
+    "full-policy-value-normalizer.msgpack",
+    "model_builder.py",
+    "walker_env.py",
+    "context_env.py",
+    "cpu_evaluator.py",
+    "assets/",
+    "hardware-preflight/",
+    "independent-review/"
+  ],
+  "excluded": ["native archives", "credentials/private HOME", "large raw trajectory maps", "unrelated experiments"],
+  "native_evaluation": false,
+  "submitted": false
+}
