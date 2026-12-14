@@ -1,0 +1,22 @@
+{
+  "generated_utc": "2026-12-13",
+  "scope": "Read-only source shortlist; no code copied, installed, trained or evaluated.",
+  "sources": [
+    {
+      "candidate": "trainset-provenance-read",
+      "name": "TRAK",
+      "url": "https://github.com/MadryLab/trak/tree/35f8446f05342f116b798fcd918a0718cac0d597",
+      "commit": "35f8446f05342f116b798fcd918a0718cac0d597",
+      "paper": "https://arxiv.org/abs/2303.14186",
+      "license": "MIT"
+    },
+    {
+      "candidate": "robust-controller-certificate-write",
+      "name": "Two-Stage Neural Controller Training",
+      "url": "https://github.com/Verified-Intelligence/Two-Stage_Neural_Controller_Training/tree/d64e9879bd013c2c31a94bf8dda9269a714f4f8e",
+      "commit": "d64e9879bd013c2c31a94bf8dda9269a714f4f8e",
+      "paper": "https://arxiv.org/abs/2506.01356",
+      "license": "MIT"
+    }
+  ]
+}
