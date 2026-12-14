@@ -1,0 +1,156 @@
+{
+  "scope": "CPU feasibility only; no native calls, Harbor package or public task claim.",
+  "seeds": [
+    {
+      "seed": 0,
+      "truth": [
+        4,
+        14,
+        15,
+        16,
+        23,
+        33,
+        43,
+        56,
+        57,
+        64,
+        71,
+        80,
+        91,
+        103,
+        106,
+        115
+      ],
+      "replay_max_param_error": 0.0,
+      "controls": {
+        "loss_drop": {
+          "recall": 0.0625,
+          "precision": 0.0625,
+          "jaccard": 0.03225806451612903,
+          "exact": false
+        },
+        "gradient_delta": {
+          "recall": 0.125,
+          "precision": 0.125,
+          "jaccard": 0.06666666666666667,
+          "exact": false
+        },
+        "random": {
+          "recall": 0.1875,
+          "precision": 0.1875,
+          "jaccard": 0.10344827586206896,
+          "exact": false
+        }
+      },
+      "alternate_subset_mse_quantiles": {
+        "0.1": 0.16618500798940658,
+        "0.5": 0.20835010707378387,
+        "0.9": 0.3048092842102051
+      },
+      "elapsed_seconds": 1.5786125829908997
+    },
+    {
+      "seed": 1,
+      "truth": [
+        3,
+        19,
+        31,
+        39,
+        60,
+        83,
+        87,
+        98,
+        99,
+        101,
+        107,
+        108,
+        116,
+        117,
+        120,
+        127
+      ],
+      "replay_max_param_error": 0.0,
+      "controls": {
+        "loss_drop": {
+          "recall": 0.1875,
+          "precision": 0.1875,
+          "jaccard": 0.10344827586206896,
+          "exact": false
+        },
+        "gradient_delta": {
+          "recall": 0.1875,
+          "precision": 0.1875,
+          "jaccard": 0.10344827586206896,
+          "exact": false
+        },
+        "random": {
+          "recall": 0.125,
+          "precision": 0.125,
+          "jaccard": 0.06666666666666667,
+          "exact": false
+        }
+      },
+      "alternate_subset_mse_quantiles": {
+        "0.1": 0.42244738936424253,
+        "0.5": 0.6443069279193878,
+        "0.9": 1.0047929584980013
+      },
+      "elapsed_seconds": 2.2206735420040786
+    },
+    {
+      "seed": 2,
+      "truth": [
+        6,
+        15,
+        22,
+        29,
+        31,
+        45,
+        65,
+        69,
+        70,
+        72,
+        74,
+        79,
+        88,
+        90,
+        93,
+        114
+      ],
+      "replay_max_param_error": 0.0,
+      "controls": {
+        "loss_drop": {
+          "recall": 0.0,
+          "precision": 0.0,
+          "jaccard": 0.0,
+          "exact": false
+        },
+        "gradient_delta": {
+          "recall": 0.125,
+          "precision": 0.125,
+          "jaccard": 0.06666666666666667,
+          "exact": false
+        },
+        "random": {
+          "recall": 0.1875,
+          "precision": 0.1875,
+          "jaccard": 0.10344827586206896,
+          "exact": false
+        }
+      },
+      "alternate_subset_mse_quantiles": {
+        "0.1": 0.6502825558185578,
+        "0.5": 0.9020501375198364,
+        "0.9": 1.158117413520813
+      },
+      "elapsed_seconds": 2.8310417919419706
+    }
+  ],
+  "mean_controls": {
+    "loss_drop": 0.04523544679273267,
+    "gradient_delta": 0.07892720306513411,
+    "random": 0.09118773946360154
+  },
+  "source_sha256": "80e621fb36c7d2f5eb3fcb6328192bdf17a7747baad8c8e060ffff26542b4862",
+  "elapsed_seconds": 2.8319803329650313
+}

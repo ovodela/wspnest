@@ -36,3 +36,19 @@ Main risks: nominal control is easy; a poorly chosen uncertainty family can be i
 - Run fresh Sol first. Launch Opus only if the task is valid and the first model result warrants it. Preserve every high and low result; never average model scores.
 
 The biped branch remains review-only and separate. It is not a substitute for either prospective task.
+
+## Current feasibility decision
+
+The provenance family is rejected for this sprint. The newly implemented three-seed pilot has exact replay, but random ranking outperforms both simple attribution controls, and the repository already contains an exhaustive synthetic membership screen that recovers every hidden subset exactly. A larger pool or more rows would repeat the same algebraic shortcut risk.
+
+The controller/certificate direction remains deferred because the prior nominal small-controller study was easy for LQR and its certificate path was not yet valid under uncertainty. It needs a new uncertainty contract and a real certificate-feasibility experiment before task work.
+
+## New research direction: cross-model functional circuit transfer
+
+Give the agent a source model, a separately trained target model, a behavioral description of a source subcomputation, and a bounded output format for a sparse edge mapping or target-model intervention. The source and target implement the same task but have independent initialization, channel permutations, residual gauges and mild width/layout differences. The verifier measures the target model's behavior after applying the proposed mapping/intervention on held-out inputs, plus guard-task preservation.
+
+This is distinct from PR23/PR24 neuron localization: the target is a cross-model functional transfer, not identifying a sparse subset in one model. It is also distinct from Edge Pruning's published clean/corrupted activation-mixing protocol; the task must define standalone target-model behavior and disclose whether interventions are runtime masks or written parameters.
+
+Feasibility pilot: tiny 2-layer Transformer or MLP pair, 4 operations/tasks, fresh seeds and gauge disguises. Compare cosine matching, activation correlation, gradient/Jacobian matching, exhaustive small edge search and a causal oracle. Reject if a raw cosine or layer-index heuristic solves it, if source/target mechanisms are not identifiable, or if guard preservation is unstable. Use continuous mapping precision/recall plus behavioral recovery and guard score. No native spend until the strongest public control trails the oracle on fresh seeds.
+
+Source leads: Auto-WSP Part 1 cross-layer reading discussion (https://atharva-naik.github.io/blog/awsp-part-1/) and Edge Pruning (https://github.com/princeton-nlp/Edge-Pruning, https://arxiv.org/abs/2406.16778). These are attribution and method foundations only; do not copy their task or artifacts. Check consent and licenses before any adapter or vendored code.
