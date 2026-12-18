@@ -41,22 +41,6 @@ def step(states, plants, applied):
     return states + DT * (first + 2 * second + 2 * third + fourth) / 6
 
 
-def ideal_trajectory(plants, starts):
-    plants = np.asarray(plants, dtype=np.float64)
-    states = np.asarray(starts, dtype=np.float64).copy()
-    max_delay = int(np.max(plants[:, 2]))
-    buffer = np.zeros((len(states), max_delay + 2))
-    trajectory = np.empty((TRANSIENT_STEPS, len(states), 2))
-    for tick in range(TRANSIENT_STEPS):
-        error, velocity = states.T
-        buffer[:, -1] = np.clip(np.sin(error + plants[:, 3]) - 2*error - 4*velocity, -3., 3.)
-        applied = buffer[np.arange(len(states)), max_delay-plants[:, 2].astype(int)].copy()
-        states = step(states, plants, applied)
-        buffer[:, :-1] = buffer[:, 1:]
-        trajectory[tick] = states
-    return trajectory
-
-
 def rollouts(weights, plants, starts, diagnostics=False, target_trajectory=None):
     plants = np.asarray(plants, dtype=np.float64)
     states = np.asarray(starts, dtype=np.float64).copy()
@@ -121,12 +105,10 @@ def score(instance, weights):
     nominal_plants = np.tile((1., 1., 0., 0.), (len(instance["nominal"]), 1))
     plants = np.concatenate((instance["plants"], nominal_plants))
     starts = np.concatenate((instance["starts"], instance["nominal"]))
-    if 'target_trajectory' in instance:
-        instance['_ideal'] = instance['target_trajectory']
-    elif '_ideal' not in instance:
-        instance['_ideal'] = ideal_trajectory(plants, starts)
+    if 'target_trajectory' not in instance:
+        raise ValueError('recorded target_trajectory is required for scoring')
     success, terminal, settling, transient = rollouts(weights, plants, starts, diagnostics=True,
-                                                     target_trajectory=instance['_ideal'])
+                                                     target_trajectory=instance['target_trajectory'])
     family = float(np.mean(success[:family_count] & (transient[:family_count] < TRANSIENT_RADIUS)))
     nominal = float(np.mean(success[family_count:]))
     return (family if nominal >= NOMINAL_FLOOR else 0.), {

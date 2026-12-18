@@ -41,10 +41,7 @@ python "$task/train_reference.py" --output-dir /tmp/rc-training
 ```
 
 The standalone runner evaluates the unchanged network and the best of 32 random
-eight-scalar edits chosen on development items. The [full experimental suite](https://github.com/ovodela/wspnest/tree/81ccba9b82373bbee1e12fc071521aa5bc12e212/tasks/robust-controller-sparse-repair/baselines)
-and [per-instance results](https://github.com/ovodela/wspnest/blob/81ccba9b82373bbee1e12fc071521aa5bc12e212/tasks/robust-controller-sparse-repair/data/baseline-summary.json)
-are available separately at the original fork commit. Use that revision with
-its own pinned requirements and run_panel.py to reproduce the extended panel.
+eight-scalar edits chosen on development items. The committed [per-instance receipt](data/baseline-summary.json) contains all 117-control measurements, sample sizes and replay counts. The compact `baselines.py` reproduces the source and random-edit controls. The extended control implementations remain author-side archival evidence and are not required to run the contribution checks.
 
 ## Interpreting the controls
 

@@ -215,7 +215,7 @@ from runtime import load, evaluate
 
 try:
     reward, details = evaluate(load(sys.argv[2]), load(sys.argv[1]))
-except (OSError, ValueError, TypeError, KeyError, EOFError):
+except Exception:
     reward, details = 0., {{"reason": "missing or malformed answer"}}
 destination = Path(sys.argv[3])
 destination.mkdir(parents=True, exist_ok=True)

@@ -1,7 +1,7 @@
 {
  "task": "robust-controller-sparse-repair",
  "version": "0.6.0",
- "harness_commit": "be36d3220c78bd536cf24d55629a6f42d374da65",
+ "harness_commit": "83de9e8f2a997aebf71a28820811312de3b55ce8",
  "options": {
   "limit": 20
  },
