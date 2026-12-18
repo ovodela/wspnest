@@ -1,0 +1,12 @@
+{
+  "frozen_at_utc": "2026-12-16T09:37:45.008369+00:00",
+  "manifest_sha256": "431e3e2293fcafb7e6517b5ce8b1150447a24f582325ca84604cab73a48aee13",
+  "design_sha256": {
+    "runtime.py": "0a45c77e1f5c67a7c103ad67855e51b863319c94bbd97139e050bf298f0500aa",
+    "generate.py": "95f3db6cbc986a8c9bc17fe1554ac9943bc2c1106e6ac3a93916773d592eafee",
+    "data/variable-response-seed0.npz": "226a3f4e4b1f3e82254f407b9112cf6abd2f4d036f14eb6a1d789ed7cb1d921c"
+  },
+  "seed_count": 20,
+  "scoring_started": false,
+  "meaning": "scoring_started=false describes the pre-generation freeze, not live progress"
+}
